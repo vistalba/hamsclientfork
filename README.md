@@ -66,8 +66,11 @@ The synchronous `meteoSwissClient` of earlier versions, based on
 
 ## Development
 
+[CONTRIBUTING.md](CONTRIBUTING.md) explains how to set up, test and
+release; [AGENTS.md](AGENTS.md) holds the rules of the project and what
+to know about the MeteoSwiss services, for people and coding agents.
+
 ```bash
-pip install -e . pytest pytest-asyncio responses ruff mypy types-requests types-beautifulsoup4
 pytest                 # tests with recorded MeteoSwiss answers
 pytest -m live --live  # tests against the real services
 ruff check . && mypy
