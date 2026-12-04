@@ -3,6 +3,10 @@
 ## Unreleased
 
 ### Added
+- The typed forecast holds the weather warnings of the postal code
+  (`warningsOverview`, a list of `WeatherWarning` with `warnType` and
+  `warnLevel`) and the range of each day's precipitation
+  (`precipitationMin`, `precipitationMax`).  Based on #8 by psewar.
 - Local forecasts of the MeteoSwiss Open Government Data: global and
   diffuse radiation and sunshine duration per hour, nine days ahead, for
   weather stations and postal codes (`hamsclientfork.local_forecast`).
