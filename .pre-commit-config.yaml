@@ -1,0 +1,30 @@
+# Runs the checks of CI before each commit: `pre-commit install`.
+# The hooks use the tools of the development environment (see
+# CONTRIBUTING.md), so their versions are those CI installs.
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: ruff check --fix --force-exclude
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: ruff format (tests)
+        entry: ruff format --force-exclude
+        language: system
+        types: [python]
+        # As CI: the code of the original project is not reformatted.
+        files: ^tests/
+      - id: mypy
+        name: mypy
+        entry: mypy
+        language: system
+        pass_filenames: false
+        types: [python]
+      - id: check-json
+        name: JSON files parse
+        entry: python -c "import json, sys; [json.load(open(f, encoding='utf-8')) for f in sys.argv[1:]]"
+        language: system
+        types: [json]
+        exclude: ^tests/fixtures/

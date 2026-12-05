@@ -50,6 +50,43 @@ The measurement columns (`tre200s0`, `rre150z0`, …) are described by
 MeteoSwiss at
 https://data.geo.admin.ch/ch.meteoschweiz.messwerte-aktuell/info/VQHA80_en.txt.
 
+### Local forecasts (radiation)
+
+MeteoSwiss publishes a forecast for about 6000 points every hour, nine
+days ahead, as Open Government Data: weather stations, postal codes and
+mountain points.  The client reads the global and diffuse radiation
+(W/m², mean of the hour) and the sunshine duration (minutes in the hour):
+
+```python
+from hamsclientfork import AsyncMeteoSwissClient
+from hamsclientfork.local_forecast import GLOBAL_RADIATION, point_for_postcode
+
+
+async def radiation() -> None:
+    async with AsyncMeteoSwissClient() as client:
+        points = await client.get_forecast_points()  # keep it for a day
+        point = point_for_postcode(points, 4500)
+        forecast = await client.get_local_forecast(point, points=points)
+        for end_of_hour, watts in forecast["values"][GLOBAL_RADIATION].items():
+            print(end_of_hour, watts)
+```
+
+- Times are UTC.  A value belongs to the hour that **ends** at its time:
+  the value at 12:00 UTC is the mean from 11:00 to 12:00 UTC.
+- A forecast file holds one parameter for all points and is up to 33 MB.
+  `get_point_rows()` reads only the rows of one point with HTTP range
+  requests: with the list of points, a window around the estimated
+  position (two requests of about 50 KB); without it, a binary search
+  (about 15 small requests).  If the server ignores ranges, the file is
+  read line by line and only the point's rows are kept.
+- Only files sorted by point can be read this way: the radiation
+  parameters of `RADIATION_PARAMETERS`.  The temperature file, for
+  example, is sorted by time.
+- MeteoSwiss often publishes the same data in consecutive runs; the
+  `checksum` of a `ForecastAsset` tells whether a file changed.
+- `get_local_forecast()` returns `None` when neither today nor yesterday
+  (UTC) has a run with all parameters; an unknown point has no values.
+
 ### Errors
 
 - Network and HTTP errors are raised as `aiohttp.ClientError`, timeouts as
@@ -58,6 +95,8 @@ https://data.geo.admin.ch/ch.meteoschweiz.messwerte-aktuell/info/VQHA80_en.txt.
 - `MeteoSwissFormatError`, a `ValueError`, means MeteoSwiss answered with
   data in an unexpected format, usually because it changed a file or API.
 - A postal code without forecast gives `forecast` `None`.
+- Local forecast files are only read from `https://data.geo.admin.ch`;
+  other URLs in the catalogue raise `MeteoSwissFormatError`.
 - The forecast API answers some requests with XML instead of JSON; both
   clients read either and return the same data.
 
@@ -66,8 +105,11 @@ The synchronous `meteoSwissClient` of earlier versions, based on
 
 ## Development
 
+[CONTRIBUTING.md](CONTRIBUTING.md) explains how to set up, test and
+release; [AGENTS.md](AGENTS.md) holds the rules of the project and what
+to know about the MeteoSwiss services, for people and coding agents.
+
 ```bash
-pip install -e . pytest pytest-asyncio responses ruff mypy types-requests types-beautifulsoup4
 pytest                 # tests with recorded MeteoSwiss answers
 pytest -m live --live  # tests against the real services
 ruff check . && mypy

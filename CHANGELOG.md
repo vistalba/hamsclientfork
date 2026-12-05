@@ -12,6 +12,14 @@
   hours, from the detailed forecast of the MeteoSwiss app (`v2/plzDetail`).
   The symbols start at midnight, local time, like the hourly values.
   Based on #6 by swissmanu.
+- Local forecasts of the MeteoSwiss Open Government Data: global and
+  diffuse radiation and sunshine duration per hour, nine days ahead, for
+  weather stations and postal codes (`hamsclientfork.local_forecast`).
+  `AsyncMeteoSwissClient` gets `get_forecast_points()`,
+  `get_forecast_runs()`, `get_latest_run()`, `get_point_rows()` and
+  `get_local_forecast()`.  Each forecast file holds all points (up to
+  33 MB); the client reads only the rows of one point with HTTP range
+  requests, usually two small requests per parameter.
 
 ## 0.3.0
 
