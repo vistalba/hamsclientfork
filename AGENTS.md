@@ -16,6 +16,7 @@ version.
 |---|---|
 | `hamsclientfork/client.py` | the synchronous `meteoSwissClient` (requests), the TypedDicts of the data, and the parsing functions shared by both clients |
 | `hamsclientfork/aio.py` | `AsyncMeteoSwissClient` (aiohttp, injectable session) and the `parse_*` functions |
+| `hamsclientfork/local_forecast.py` | the TypedDicts and parsing functions of the local forecasts (Open Government Data) |
 | `tests/` | offline tests with recorded answers (`tests/fixtures`), live tests with `--live` |
 
 ## Rules
@@ -70,6 +71,18 @@ version.
 - **Station list** (`ch.meteoschweiz.messnetz-automatisch_fr.csv`):
   French column names; `Type de station` decides weather or
   precipitation station.
+- **Local forecasts** (`ch.meteoschweiz.ogd-local-forecasting`, STAC
+  catalogue on `data.geo.admin.ch`): one item per UTC day
+  (`items/YYYYMMDD-ch`), one asset per hourly run and parameter, each with
+  `file:checksum`.  Runs appear some minutes after the hour; consecutive
+  runs often have identical files (same checksum).  The files hold one
+  parameter for all points (up to 33 MB), times in UTC at the end of the
+  hour, LF line ends; the point list (`..._meta_point.csv`) is ISO-8859-1
+  with CRLF.  Radiation files (`gre000h0`, `ods000h0`, `sre000h0`) are
+  sorted by point type, then point ID **as text**, then time, which
+  allows range requests; the temperature file (`tre200h0`) is sorted by
+  time first.  Postal code points have the ID postal code × 100 plus a
+  counter.  The server answers range requests with 206.
 - **Nominatim** (OpenStreetMap) blocks fake browser user agents; identify
   the library and keep to one request per second.
 - Record test data from the real services into `tests/fixtures`; do not
