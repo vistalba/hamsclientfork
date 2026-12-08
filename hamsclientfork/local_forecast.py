@@ -43,10 +43,22 @@ DIFFUSE_RADIATION = "ods000h0"
 # Minutes of sunshine in the hour that ends at the time of the row.
 SUNSHINE_DURATION = "sre000h0"
 RADIATION_PARAMETERS = (GLOBAL_RADIATION, DIFFUSE_RADIATION, SUNSHINE_DURATION)
-# Files of these parameters are sorted by point, then time, so the rows of
-# one point can be read without downloading the whole file.  Others, such
-# as the temperature (tre200h0), are sorted by time first.
-POINT_SORTED_PARAMETERS = frozenset(RADIATION_PARAMETERS)
+# Share of the sky (0 to 1) covered by low clouds, such as fog and low
+# stratus, at the time of the row.
+LOW_CLOUD_COVER = "nprolohs"
+# MeteoSwiss weather symbol of the three hours before the time of the row
+# (the codes of the app; 1xx at night).
+WEATHER_SYMBOL = "jww003i0"
+# Files of these parameters are sorted by point type, then point ID as
+# text, then time.
+TYPE_SORTED_PARAMETERS = frozenset(RADIATION_PARAMETERS)
+# Files of these parameters are sorted by point ID as a number, then point
+# type, then time.
+ID_SORTED_PARAMETERS = frozenset({LOW_CLOUD_COVER, WEATHER_SYMBOL})
+# The rows of one point of these parameters can be read without
+# downloading the whole file.  Others, such as the temperature (tre200h0),
+# are sorted by time first.
+POINT_SORTED_PARAMETERS = TYPE_SORTED_PARAMETERS | ID_SORTED_PARAMETERS
 
 _ASSET_RE = re.compile(r"\.(\d{12})\.([a-z0-9]{8})\.csv$")
 _POINT_COLUMNS = (
@@ -59,9 +71,12 @@ _POINT_COLUMNS = (
     "point_coordinates_wgs84_lat",
     "point_coordinates_wgs84_lon",
 )
-# Bytes of a row besides the point ID and type: date, three semicolons,
-# newline and an average value.  Used to estimate where a point starts.
-_ROW_OVERHEAD = 12 + 3 + 1 + 1.5
+# Bytes of a row besides the point ID and type and the value: date, three
+# semicolons and newline.  With the average length of a value, used to
+# estimate where a point starts.
+_ROW_OVERHEAD = 12 + 3 + 1
+_VALUE_LENGTH = {LOW_CLOUD_COVER: 4.0, WEATHER_SYMBOL: 2.4}
+_DEFAULT_VALUE_LENGTH = 1.5
 
 
 class PointType(IntEnum):
@@ -235,34 +250,42 @@ def latest_complete_run(
     return max(complete, key=lambda run: run["time"]) if complete else None
 
 
-def point_key(point_id: int | str, point_type: int | str) -> tuple[int, str]:
-    """Return the key by which the forecast files are sorted."""
+def point_key(
+    point_id: int | str, point_type: int | str, parameter: str = GLOBAL_RADIATION
+) -> tuple[int, int | str]:
+    """Return the key by which the file of a parameter is sorted."""
+    if parameter in ID_SORTED_PARAMETERS:
+        return int(point_id), int(point_type)
     return int(point_type), str(point_id)
 
 
 def estimate_position(
-    points: Iterable[ForecastPoint], point_id: int, point_type: int
+    points: Iterable[ForecastPoint],
+    point_id: int,
+    point_type: int,
+    parameter: str = GLOBAL_RADIATION,
 ) -> float:
     """Return where the rows of a point start, as a fraction of the file.
 
     Every point has the same number of rows, whose length depends on the
     length of the point's ID and type.
     """
-    keys = sorted(
-        {point_key(p["point_id"], p["point_type"]) for p in points}
-        | {point_key(point_id, point_type)}
-    )
-    weights = [len(k[1]) + len(str(k[0])) + _ROW_OVERHEAD for k in keys]
-    index = bisect.bisect_left(keys, point_key(point_id, point_type))
+    pairs = {(p["point_id"], p["point_type"]) for p in points}
+    pairs.add((point_id, point_type))
+    keyed = sorted((point_key(i, t, parameter), i, t) for i, t in pairs)
+    keys = [key for key, _, _ in keyed]
+    overhead = _ROW_OVERHEAD + _VALUE_LENGTH.get(parameter, _DEFAULT_VALUE_LENGTH)
+    weights = [len(str(i)) + len(str(t)) + overhead for _, i, t in keyed]
+    index = bisect.bisect_left(keys, point_key(point_id, point_type, parameter))
     return sum(weights[:index]) / sum(weights)
 
 
-def row_key(line: str) -> tuple[int, str]:
-    """Return the point key of a row of a forecast file."""
+def row_key(line: str, parameter: str = GLOBAL_RADIATION) -> tuple[int, int | str]:
+    """Return the point key of a row of the file of a parameter."""
     parts = line.split(";", 2)
     if len(parts) < 3 or not parts[0].isdigit() or not parts[1].isdigit():
         raise MeteoSwissFormatError(f"Unexpected row in a forecast file: {line!r}")
-    return point_key(parts[0], parts[1])
+    return point_key(parts[0], parts[1], parameter)
 
 
 def expected_header(parameter: str) -> str:
@@ -284,12 +307,12 @@ def parse_point_values(
             f"Unexpected header of the {parameter} forecast: "
             f"{lines[0] if lines else ''!r}"
         )
-    key = point_key(point_id, point_type)
+    key = point_key(point_id, point_type, parameter)
     values: dict[datetime.datetime, float | None] = {}
     for line in lines[1:]:
         if not line.strip():
             continue
-        if row_key(line) != key:
+        if row_key(line, parameter) != key:
             continue
         try:
             _, _, date, value = line.split(";")
