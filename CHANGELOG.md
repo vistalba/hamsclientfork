@@ -11,6 +11,12 @@
   `get_local_forecast()`.  Each forecast file holds all points (up to
   33 MB); the client reads only the rows of one point with HTTP range
   requests, usually two small requests per parameter.
+- The low cloud cover (`LOW_CLOUD_COVER`, `nprolohs`) and the weather
+  symbol of three hours (`WEATHER_SYMBOL`, `jww003i0`) of the local
+  forecasts, read in parts like the radiation; their files are sorted by
+  point ID as a number, which `point_key()`, `row_key()` and
+  `estimate_position()` now take into account with their new
+  `parameter` argument.
 
 ## 0.3.0
 

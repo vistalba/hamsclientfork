@@ -79,10 +79,14 @@ version.
   parameter for all points (up to 33 MB), times in UTC at the end of the
   hour, LF line ends; the point list (`..._meta_point.csv`) is ISO-8859-1
   with CRLF.  Radiation files (`gre000h0`, `ods000h0`, `sre000h0`) are
-  sorted by point type, then point ID **as text**, then time, which
-  allows range requests; the temperature file (`tre200h0`) is sorted by
-  time first.  Postal code points have the ID postal code × 100 plus a
-  counter.  The server answers range requests with 206.
+  sorted by point type, then point ID **as text**, then time; the files
+  of the low cloud cover (`nprolohs`) and the weather symbol
+  (`jww003i0`) by point ID **as a number**, then point type, then time.
+  Both allow range requests (`point_key()` knows the order of each
+  parameter); the temperature file (`tre200h0`) and the zero degree level
+  (`zprfr0hs`) are sorted by time first.  All points have the same
+  number of rows in a file.  Postal code points have the ID postal
+  code × 100 plus a counter.  The server answers range requests with 206.
 - **Nominatim** (OpenStreetMap) blocks fake browser user agents; identify
   the library and keep to one request per second.
 - Record test data from the real services into `tests/fixtures`; do not

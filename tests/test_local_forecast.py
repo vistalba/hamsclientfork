@@ -2,7 +2,10 @@
 
 The fixtures were recorded on 2026-12-05 at 05:18 UTC: the STAC item of
 that day and the files of run 05:00 UTC, reduced to all stations and the
-postal codes of the test locations.
+postal codes of the test locations.  The files of the low cloud cover and
+the weather symbol of the same run were recorded on 2026-12-08 at 04:10
+UTC (their checksums equal those of the item) and reduced to the same
+points.
 """
 
 from __future__ import annotations
@@ -27,9 +30,13 @@ from hamsclientfork import (
 from hamsclientfork.local_forecast import (
     DIFFUSE_RADIATION,
     GLOBAL_RADIATION,
+    ID_SORTED_PARAMETERS,
     LOCAL_FORECAST_POINTS_URL,
+    LOW_CLOUD_COVER,
+    POINT_SORTED_PARAMETERS,
     RADIATION_PARAMETERS,
     SUNSHINE_DURATION,
+    WEATHER_SYMBOL,
     check_url,
     distance_km,
     estimate_position,
@@ -39,7 +46,9 @@ from hamsclientfork.local_forecast import (
     parse_forecast_runs,
     parse_point_values,
     point_for_postcode,
+    point_key,
     points_by_distance,
+    row_key,
 )
 
 from .conftest import FIXTURES, fixture_bytes
@@ -134,7 +143,7 @@ class FileServer:
     responses: list[FakeResponse] = field(default_factory=list)
 
     def __post_init__(self) -> None:
-        for parameter in RADIATION_PARAMETERS:
+        for parameter in POINT_SORTED_PARAMETERS:
             self.files[parameter] = forecast_file(parameter)
         self.items[ITEM_URL] = fixture_bytes("local_forecast_item_20261205.json")
 
@@ -791,7 +800,11 @@ async def test_live_local_forecast(location: str) -> None:
         points = await client.get_forecast_points()
         point = point_for_postcode(points, postcode)
         assert point is not None and point["point_id"] == point_id
-        forecast = await client.get_local_forecast(point, points=points)
+        forecast = await client.get_local_forecast(
+            point,
+            (*RADIATION_PARAMETERS, LOW_CLOUD_COVER, WEATHER_SYMBOL),
+            points=points,
+        )
     assert forecast is not None
     now = datetime.datetime.now(UTC)
     assert now - forecast["run"] < datetime.timedelta(hours=6)
@@ -799,6 +812,12 @@ async def test_live_local_forecast(location: str) -> None:
     assert len(values) > 200
     assert max(v or 0 for v in values.values()) > 0
     assert all(0 <= (v or 0) < 1400 for v in values.values())
+    clouds = forecast["values"][LOW_CLOUD_COVER]
+    assert len(clouds) > 200
+    assert all(0 <= (v or 0) <= 1 for v in clouds.values())
+    symbols = forecast["values"][WEATHER_SYMBOL]
+    assert len(symbols) > 200
+    assert all(1 <= (v or 0) < 200 for v in symbols.values())
 
 
 async def test_window_cutting_the_rows_of_a_point(
@@ -846,3 +865,122 @@ async def test_empty_lines_are_skipped() -> None:
         datetime.datetime(2026, 12, 5, 12, tzinfo=UTC): 5,
         datetime.datetime(2026, 12, 5, 13, tzinfo=UTC): 6,
     }
+
+
+# Low cloud cover and weather symbol: sorted by point ID as a number
+
+
+def test_sort_orders() -> None:
+    """Radiation files sort by type and ID as text, the others by ID."""
+    assert point_key(10, 1) < point_key(9, 1)
+    assert point_key(450000, 2) > point_key(774, 1)
+    for parameter in ID_SORTED_PARAMETERS:
+        assert point_key(9, 1, parameter) < point_key(10, 1, parameter)
+        assert point_key(436, 1, parameter) > point_key(435, 3, parameter)
+        assert row_key("10;1;202612050600;0.5", parameter) == (10, 1)
+    assert row_key("10;1;202612050600;0.5") == (1, "10")
+
+
+@pytest.mark.parametrize("parameter", sorted(ID_SORTED_PARAMETERS))
+def test_recorded_files_are_sorted(parameter: str) -> None:
+    lines = forecast_file(parameter).decode().splitlines()[1:]
+    keys = [row_key(line, parameter) for line in lines]
+    assert keys == sorted(keys)
+    # Not in the order of the radiation files.
+    assert [row_key(line) for line in lines] != sorted(row_key(line) for line in lines)
+
+
+def test_low_cloud_cover_values() -> None:
+    text = _expected_rows(LOW_CLOUD_COVER, 450000)
+    values = parse_point_values(text, LOW_CLOUD_COVER, 450000, 2)
+    assert len(values) == 219
+    assert all(0 <= (value or 0) <= 1 for value in values.values())
+    assert values[datetime.datetime(2026, 12, 5, 12, tzinfo=UTC)] is not None
+
+
+def test_weather_symbol_values() -> None:
+    text = _expected_rows(WEATHER_SYMBOL, 774, 1)
+    values = parse_point_values(text, WEATHER_SYMBOL, 774, 1)
+    assert len(values) == 217
+    assert all(value is not None and value == int(value) for value in values.values())
+    assert all(1 <= (value or 0) < 200 for value in values.values())
+
+
+@pytest.mark.parametrize("parameter", sorted(ID_SORTED_PARAMETERS))
+@pytest.mark.parametrize("location", sorted(LOCATIONS))
+async def test_id_sorted_point_rows_with_estimate(
+    server: FileServer, points: list[Any], location: str, parameter: str
+) -> None:
+    _, point_id, *_ = LOCATIONS[location]
+    text = await client_for(server).get_point_rows(
+        _url(parameter), parameter, point_id, 2, points
+    )
+    assert text == _expected_rows(parameter, point_id)
+    assert len(server.file_requests) == 2
+    assert sum(len(r.body) for r in server.responses) < 60 * 1024
+
+
+@pytest.mark.parametrize("parameter", sorted(ID_SORTED_PARAMETERS))
+@pytest.mark.parametrize("point", [(1, 1), (49, 1), (774, 1), (254000, 2)])
+async def test_id_sorted_point_rows_without_estimate(
+    server: FileServer, parameter: str, point: tuple[int, int]
+) -> None:
+    text = await client_for(server).get_point_rows(_url(parameter), parameter, *point)
+    assert text == _expected_rows(parameter, *point)
+    assert len(server.file_requests) < 25
+
+
+@pytest.mark.parametrize("parameter", sorted(ID_SORTED_PARAMETERS))
+async def test_id_sorted_first_last_and_unknown_points(
+    server: FileServer, points: list[Any], parameter: str
+) -> None:
+    body = server.files[parameter].splitlines()
+    first = [int(x) for x in body[1].decode().split(";", 2)[:2]]
+    last = [int(x) for x in body[-1].decode().split(";", 2)[:2]]
+    client = client_for(server)
+    for point_id, point_type in (first, last):
+        for hint in (points, None):
+            text = await client.get_point_rows(
+                _url(parameter), parameter, point_id, point_type, hint
+            )
+            assert text == _expected_rows(parameter, point_id, point_type)
+    for unknown in ((1000, 2), (999999, 2), (0, 1), (774, 3)):
+        text = await client.get_point_rows(_url(parameter), parameter, *unknown, points)
+        assert text == f"point_id;point_type_id;Date;{parameter}\n"
+
+
+@pytest.mark.parametrize("parameter", sorted(ID_SORTED_PARAMETERS))
+async def test_id_sorted_file_without_ranges(points: list[Any], parameter: str) -> None:
+    server = FileServer(ranges=False)
+    text = await client_for(server).get_point_rows(
+        _url(parameter), parameter, 450000, 2, points
+    )
+    assert text == _expected_rows(parameter, 450000)
+    assert server.responses[-1].content.bytes_read < len(server.files[parameter])
+
+
+@pytest.mark.parametrize("parameter", sorted(ID_SORTED_PARAMETERS))
+def test_id_sorted_estimate_is_close(points: list[Any], parameter: str) -> None:
+    body = forecast_file(parameter)
+    header = body.index(b"\n") + 1
+    for _, point_id, *_ in LOCATIONS.values():
+        actual = body.index(f"\n{point_id};2;".encode()) + 1
+        fraction = estimate_position(points, point_id, 2, parameter)
+        estimate = header + fraction * (len(body) - header)
+        assert abs(estimate - actual) < aio.WINDOW_BEFORE / 2
+
+
+async def test_local_forecast_with_clouds_and_symbols(
+    server: FileServer, points: list[Any]
+) -> None:
+    parameters = (*RADIATION_PARAMETERS, LOW_CLOUD_COVER, WEATHER_SYMBOL)
+    point = next(p for p in points if p["point_id"] == 650000)
+    forecast = await client_for(server).get_local_forecast(
+        point, parameters, points=points, now=RECORDED_AT
+    )
+    assert forecast is not None
+    assert set(forecast["values"]) == set(parameters)
+    for parameter in parameters:
+        assert forecast["values"][parameter] == parse_point_values(
+            _expected_rows(parameter, 650000), parameter, 650000, 2
+        )

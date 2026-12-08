@@ -113,12 +113,14 @@ class _Search:
         self,
         client: AsyncMeteoSwissClient,
         url: str,
-        key: tuple[int, str],
+        parameter: str,
+        key: tuple[int, int | str],
         body: int,
         size: int,
     ) -> None:
         self._client = client
         self._url = url
+        self._parameter = parameter
         self._key = key
         self.body = body  # Offset of the first row.
         self.size = size
@@ -162,7 +164,7 @@ class _Search:
         if guess is not None:
             start = max(self.body, guess - WINDOW_BEFORE)
             lines, _ = await self._lines(start, guess + WINDOW_AFTER)
-            keys = [row_key(line) for _, line in lines]
+            keys = [row_key(line, self._parameter) for _, line in lines]
             if self._key in keys:
                 first = keys.index(self._key)
                 last = len(keys) - 1 - keys[::-1].index(self._key)
@@ -189,7 +191,7 @@ class _Search:
             if not lines:
                 raise MeteoSwissFormatError(f"No complete row in {self._url}")
             offset, line = lines[0]
-            if row_key(line) < self._key:
+            if row_key(line, self._parameter) < self._key:
                 low = offset
             else:
                 high = offset
@@ -206,7 +208,7 @@ class _Search:
             if not lines:
                 raise MeteoSwissFormatError(f"No complete row in {self._url}")
             for _, line in lines:
-                key = row_key(line)
+                key = row_key(line, self._parameter)
                 if key == self._key:
                     rows.append(line)
                 elif key > self._key:
@@ -449,7 +451,7 @@ class AsyncMeteoSwissClient:
         if parameter not in POINT_SORTED_PARAMETERS:
             raise ValueError(f"{parameter} files are not sorted by point")
         check_url(url)
-        key = point_key(point_id, point_type)
+        key = point_key(point_id, point_type, parameter)
         first = await self._get_range(url, 0, RANGE_CHUNK - 1)
         if first is None:
             return await self._stream_point_rows(url, parameter, key)
@@ -462,10 +464,10 @@ class AsyncMeteoSwissClient:
             raise MeteoSwissFormatError(
                 f"Unexpected header of the {parameter} forecast: {header!r}"
             )
-        search = _Search(self, url, key, newline + 1, size)
+        search = _Search(self, url, parameter, key, newline + 1, size)
         start = None
         if points is not None:
-            fraction = estimate_position(points, point_id, point_type)
+            fraction = estimate_position(points, point_id, point_type, parameter)
             start = search.body + int(fraction * (size - search.body))
         rows = await search.find(start)
         return header + "\n" + "".join(rows)
@@ -534,7 +536,7 @@ class AsyncMeteoSwissClient:
             return data, int(match.group(3))
 
     async def _stream_point_rows(
-        self, url: str, parameter: str, key: tuple[int, str]
+        self, url: str, parameter: str, key: tuple[int, int | str]
     ) -> str:
         """Read a whole file line by line and return its header and point rows."""
         timeout = aiohttp.ClientTimeout(
@@ -554,7 +556,7 @@ class AsyncMeteoSwissClient:
                 line = line_bytes.decode(CSV_ENCODING)
                 if not line.strip():
                     continue
-                if row_key(line) == key:
+                if row_key(line, parameter) == key:
                     rows.append(line if line.endswith("\n") else line + "\n")
                 elif rows:
                     break  # The file is sorted: the point's rows are over.

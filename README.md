@@ -79,8 +79,12 @@ async def radiation() -> None:
   position (two requests of about 50 KB); without it, a binary search
   (about 15 small requests).  If the server ignores ranges, the file is
   read line by line and only the point's rows are kept.
-- Only files sorted by point can be read this way: the radiation
-  parameters of `RADIATION_PARAMETERS`.  The temperature file, for
+- Only files sorted by point can be read this way
+  (`POINT_SORTED_PARAMETERS`): the radiation parameters of
+  `RADIATION_PARAMETERS`, the low cloud cover (`LOW_CLOUD_COVER`, 0 to 1,
+  where fog and low stratus show) and the weather symbol of the three
+  hours before (`WEATHER_SYMBOL`, the codes of the app).  Pass them in
+  `parameters` of `get_local_forecast()`.  The temperature file, for
   example, is sorted by time.
 - MeteoSwiss often publishes the same data in consecutive runs; the
   `checksum` of a `ForecastAsset` tells whether a file changed.
