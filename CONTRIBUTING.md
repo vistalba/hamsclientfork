@@ -44,12 +44,15 @@ the same way.
 
 The integration can install this library from the archive of a commit;
 its CONTRIBUTING.md ("Test builds") explains how.  Do not publish a
-GitHub release for a test: every published release goes to PyPI.
+GitHub release for a test: every published release of the upstream
+repository goes to PyPI.
 
 ## Release
 
 1. Set `__version__` in `hamsclientfork/__init__.py` and move the changes
    in CHANGELOG.md under that version.
 2. Publish a GitHub release with the tag `vX.Y.Z`; the *Publish to PyPI*
-   workflow tests, builds and uploads it.  The README explains the
+   workflow tests, builds and uploads it, from the upstream repository
+   only.  A fork's release stays on GitHub; the integration of that fork
+   pins the archive of the release commit.  The README explains the
    one-time setup of trusted publishing.

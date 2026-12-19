@@ -7,6 +7,12 @@ powers the [MeteoSwiss integration for Home Assistant](https://github.com/Rudd-O
 
 This is a fork of https://github.com/websylv/hamsclient, whose author
 stopped maintaining it.  It is released on PyPI as `hamsclientfork`.
+Releases of other repositories, such as forks, are not uploaded to PyPI;
+install them from the archive of their tag:
+
+```bash
+pip install https://github.com/OWNER/hamsclientfork/archive/refs/tags/vX.Y.Z.zip
+```
 
 ## Installation
 
@@ -157,7 +163,8 @@ ruff check . && mypy
 1. Set `__version__` in `hamsclientfork/__init__.py` and add the changes
    to `CHANGELOG.md`.
 2. Publish a GitHub release with a tag such as `v0.3.0`.  The *Publish to
-   PyPI* workflow tests, builds and uploads the package.
+   PyPI* workflow tests, builds and uploads the package; it uploads only
+   from `Rudd-O/hamsclientfork`, the owner of the PyPI project.
 
 The workflow uses PyPI trusted publishing, so no token is stored in the
 repository.  Once, the maintainer registers it on pypi.org: project

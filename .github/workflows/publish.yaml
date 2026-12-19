@@ -28,6 +28,9 @@ jobs:
           path: dist/
 
   publish:
+    # Only the upstream repository owns the PyPI project; a release of a
+    # fork is installed from the archive of its tag instead.
+    if: github.repository == 'Rudd-O/hamsclientfork'
     needs: build
     runs-on: ubuntu-latest
     environment: pypi

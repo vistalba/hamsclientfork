@@ -109,7 +109,9 @@ version.
 
 ## Releasing
 
-A published GitHub release runs the PyPI workflow, which uploads to PyPI.
+A published GitHub release runs the PyPI workflow, which uploads to PyPI
+only from `Rudd-O/hamsclientfork`, the owner of the PyPI project; forks
+release on GitHub and their integration pins the archive of a commit.
 Release only versions meant for users.  To test unreleased library code
 in Home Assistant, point the integration's requirement to the archive of
 a commit instead (see the integration's CONTRIBUTING.md); do not publish

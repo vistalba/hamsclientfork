@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+- The *Publish to PyPI* workflow uploads only from `Rudd-O/hamsclientfork`,
+  which owns the PyPI project; a release of a fork no longer fails there.
+
 ### Added
 - Pollen measurements of MeteoSwiss (Open Government Data,
   `hamsclientfork.pollen`): `get_pollen_stations()` and `get_pollen()`
