@@ -8,9 +8,10 @@ commands.
 ## What this is
 
 A Python client for the public data of MeteoSwiss, used by the
-[MeteoSwiss integration for Home Assistant](https://github.com/Rudd-O/homeassistant-meteoswiss).
-Released on PyPI as `hamsclientfork`; the integration pins an exact
-version.
+[MeteoSwiss integration for Home Assistant](https://github.com/vistalba/homeassistant-meteoswiss).
+The upstream repository releases it on PyPI as `hamsclientfork`; this
+fork releases on GitHub, and the integration pins the archive of a
+release commit.
 
 | File | Role |
 |---|---|

@@ -1,17 +1,20 @@
 # hamsclientfork
 
 Python client for the public data of MeteoSwiss, the Swiss federal office
-of meteorology: forecasts by postal code, the latest measurements of the
-automatic weather and precipitation stations, and the station list.  It
-powers the [MeteoSwiss integration for Home Assistant](https://github.com/Rudd-O/homeassistant-meteoswiss).
+of meteorology: forecasts and warnings by postal code, the latest
+measurements of the automatic weather and precipitation stations, the
+station list, the local forecasts (radiation, low clouds, weather
+symbols) and the pollen measurements.  It powers the
+[MeteoSwiss integration for Home Assistant](https://github.com/vistalba/homeassistant-meteoswiss).
 
-This is a fork of https://github.com/websylv/hamsclient, whose author
-stopped maintaining it.  It is released on PyPI as `hamsclientfork`.
-Releases of other repositories, such as forks, are not uploaded to PyPI;
-install them from the archive of their tag:
+This is a fork of https://github.com/Rudd-O/hamsclientfork, itself a
+fork of https://github.com/websylv/hamsclient, whose author stopped
+maintaining it.  Rudd-O releases it on PyPI as `hamsclientfork` up to
+0.2.20.  Releases of other repositories, such as this fork, are not
+uploaded to PyPI; install them from the archive of their tag:
 
 ```bash
-pip install https://github.com/OWNER/hamsclientfork/archive/refs/tags/vX.Y.Z.zip
+pip install https://github.com/vistalba/hamsclientfork/archive/refs/tags/v0.4.0.zip
 ```
 
 ## Installation

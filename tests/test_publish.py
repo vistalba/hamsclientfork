@@ -45,3 +45,11 @@ def test_version_is_latest_release_of_changelog() -> None:
         if line.startswith("## ") and not line.startswith("## Unreleased")
     ]
     assert headings[0] == __version__
+
+
+def test_readme_installs_the_current_version() -> None:
+    """The README's command installs this version of the library."""
+    from hamsclientfork import __version__
+
+    readme = (WORKFLOW.parents[2] / "README.md").read_text(encoding="utf-8")
+    assert f"/archive/refs/tags/v{__version__}.zip" in readme
