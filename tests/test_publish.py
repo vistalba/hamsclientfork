@@ -32,3 +32,16 @@ def test_publish_only_from_upstream() -> None:
 def test_build_runs_everywhere() -> None:
     """The build and its tests still run for every release."""
     assert "if:" not in _job("build")
+
+
+def test_version_is_latest_release_of_changelog() -> None:
+    """__version__ names the newest release of the changelog."""
+    from hamsclientfork import __version__
+
+    changelog = WORKFLOW.parents[2] / "CHANGELOG.md"
+    headings = [
+        line[3:].split()[0]
+        for line in changelog.read_text(encoding="utf-8").splitlines()
+        if line.startswith("## ") and not line.startswith("## Unreleased")
+    ]
+    assert headings[0] == __version__
