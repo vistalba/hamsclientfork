@@ -17,6 +17,7 @@ version.
 | `hamsclientfork/client.py` | the synchronous `meteoSwissClient` (requests), the TypedDicts of the data, and the parsing functions shared by both clients |
 | `hamsclientfork/aio.py` | `AsyncMeteoSwissClient` (aiohttp, injectable session) and the `parse_*` functions |
 | `hamsclientfork/local_forecast.py` | the TypedDicts and parsing functions of the local forecasts (Open Government Data) |
+| `hamsclientfork/pollen.py` | the TypedDicts and parsing functions of the pollen measurements (Open Government Data) |
 | `tests/` | offline tests with recorded answers (`tests/fixtures`), live tests with `--live` |
 
 ## Rules
@@ -94,6 +95,12 @@ version.
   (`zprfr0hs`) are sorted by time first.  All points have the same
   number of rows in a file.  Postal code points have the ID postal
   code × 100 plus a counter.  The server answers range requests with 206.
+- **Pollen** (`ch.meteoschweiz.ogd-pollen`): 15 stations in
+  `ogd-pollen_meta_stations.csv` (ISO-8859-1, CRLF); per station
+  `<code>/ogd-pollen_<code>_h_now.csv` (code in lower case) with the hours
+  of the current UTC day, some hundred bytes, `dd.mm.yyyy HH:MM` in UTC at
+  the end of the hour; `h_recent` (300 kB) has the days before.  Unit
+  pollen/m³.  No forecast.
 - **Nominatim** (OpenStreetMap) blocks fake browser user agents; identify
   the library and keep to one request per second.
 - Record test data from the real services into `tests/fixtures`; do not

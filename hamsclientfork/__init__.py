@@ -9,6 +9,8 @@ __all__ = [
     "LocalForecast",
     "MeteoSwissFormatError",
     "PointType",
+    "PollenMeasurement",
+    "PollenStation",
     "StationType",
     "meteoSwissClient",
 ]
@@ -16,3 +18,4 @@ __all__ = [
 from .aio import AsyncMeteoSwissClient, LocalForecast
 from .client import MeteoSwissFormatError, StationType, meteoSwissClient
 from .local_forecast import ForecastPoint, ForecastRun, PointType
+from .pollen import PollenMeasurement, PollenStation

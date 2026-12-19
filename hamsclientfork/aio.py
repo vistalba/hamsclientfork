@@ -65,6 +65,15 @@ from .local_forecast import (
     point_key,
     row_key,
 )
+from .pollen import (
+    POLLEN_ENCODING,
+    POLLEN_STATIONS_URL,
+    PollenMeasurement,
+    PollenStation,
+    parse_pollen,
+    parse_pollen_stations,
+    pollen_url,
+)
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -424,6 +433,22 @@ class AsyncMeteoSwissClient:
         """Return the name of a station, or None if it does not exist."""
         station = (await self.get_all_stations()).get(code)
         return station["name"] if station else None
+
+    async def get_pollen_stations(self) -> list[PollenStation]:
+        """Return the stations of the pollen network; they change rarely."""
+        text = await self._get_text(POLLEN_STATIONS_URL, POLLEN_ENCODING)
+        return parse_pollen_stations(text)
+
+    async def get_pollen_rows(self, station: str) -> str:
+        """Return the file of the hours of today of a pollen station.
+
+        Read it with parse_pollen(); some hundred bytes.
+        """
+        return await self._get_text(pollen_url(station), POLLEN_ENCODING)
+
+    async def get_pollen(self, station: str) -> PollenMeasurement | None:
+        """Return the latest pollen of a station, None before the first hour."""
+        return parse_pollen(await self.get_pollen_rows(station), station)
 
     async def get_forecast_points(self) -> list[ForecastPoint]:
         """Return the points of the local forecasts.

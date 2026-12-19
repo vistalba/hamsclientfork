@@ -3,6 +3,10 @@
 ## Unreleased
 
 ### Added
+- Pollen measurements of MeteoSwiss (Open Government Data,
+  `hamsclientfork.pollen`): `get_pollen_stations()` and `get_pollen()`
+  give the stations and the latest hour of a station, pollen/m³ of seven
+  plants (`PollenStation`, `PollenMeasurement`).
 - The typed forecast holds the weather warnings of the postal code
   (`warningsOverview`, a list of `WeatherWarning` with `warnType` and
   `warnLevel`) and the range of each day's precipitation

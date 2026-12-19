@@ -98,6 +98,32 @@ async def radiation() -> None:
 - `get_local_forecast()` returns `None` when neither today nor yesterday
   (UTC) has a run with all parameters; an unknown point has no values.
 
+### Pollen
+
+MeteoSwiss measures the pollen of seven plants at 15 stations, hour by
+hour (Open Government Data, `hamsclientfork.pollen`).  There is no pollen
+forecast in the open data.
+
+```python
+from hamsclientfork import AsyncMeteoSwissClient
+
+
+async def pollen() -> None:
+    async with AsyncMeteoSwissClient() as client:
+        stations = await client.get_pollen_stations()  # keep it for a day
+        measurement = await client.get_pollen("PBE")
+        if measurement is not None:
+            print(measurement["time"], measurement["values"]["grasses"])
+```
+
+- `values` holds pollen/m³ by plant (`POLLEN_PARAMETERS`: hazel, alder,
+  birch, ash, beech, oak, grasses); a missing value is `None`.
+- `time` is UTC at the **end** of the hour measured.  The file holds
+  the hours of the current UTC day (a few hundred bytes); early in the
+  day it may have none, and `get_pollen()` returns `None`.
+- `parse_pollen_stations()` and `parse_pollen()` parse text fetched
+  elsewhere; the station list is ISO-8859-1 (`POLLEN_ENCODING`).
+
 ### Errors
 
 - Network and HTTP errors are raised as `aiohttp.ClientError`, timeouts as
