@@ -63,7 +63,14 @@ version.
 - **Detailed forecast** (`v2/plzDetail`): three-hour weather symbols
   (`weatherIcon3h`) and probabilities of precipitation.  They start at
   `graph.start`, local midnight, not at `startLowResolution`; night
-  symbols (1xx) fall on night hours.
+  symbols (1xx) fall on night hours.  `warnings` holds each warning of
+  `warningsOverview` with `validFrom`/`validTo`, `outlook`, the text
+  (`text`, and `htmlText`) and links; avalanche warnings (type 8) have no
+  text and link into the app of the SLF (`url`) with a web address in
+  `altUrl`.  The header `Accept-Language` (de, fr, it, en) chooses the
+  language of the texts; the URL stays the same.  In XML, `outlook` is
+  the word `true` or `false`.  A warning may start hours later; it is in
+  `warningsOverview` already.
 - **Measurements** (`data.geo.admin.ch`, `VQHA80.csv` weather network,
   `VQHA98.csv` precipitation network): semicolon separated, ISO-8859-1,
   one row per station, missing values as `-`, times in UTC.  Stations of

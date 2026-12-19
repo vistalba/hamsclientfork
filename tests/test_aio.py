@@ -23,6 +23,7 @@ from hamsclientfork.aio import (
     parse_conditions,
     parse_forecast,
     parse_hourly_conditions,
+    parse_warnings,
 )
 from hamsclientfork.client import (
     CURRENT_CONDITION_URL,
@@ -459,3 +460,134 @@ async def test_live_hourly_conditions(location: str) -> None:
     for day in range(len(conditions) // 8):
         icons = [c["icon"] for c in conditions[day * 8 : day * 8 + 8]]
         assert icons[0] > 100 and icons[4] < 100, icons
+
+
+# Warnings of the detailed forecast, recorded on 2026-12-19 at 11:03 UTC:
+# for 6900 (Lugano) a snow warning from the evening and an avalanche
+# warning, as JSON and, from another URL, as XML; for 4500 a rain warning
+# in German (11:04 UTC).
+UTC = datetime.timezone.utc
+
+
+def test_warnings() -> None:
+    data = json.loads(fixture_bytes("plzdetail_6900_warnings.json"))
+    snow, avalanche = parse_warnings(data)
+    assert snow["warnType"] == 3
+    assert snow["warnLevel"] == 2
+    assert snow["validFrom"] == datetime.datetime(2026, 12, 19, 17, tzinfo=UTC)
+    assert snow["validTo"] == datetime.datetime(2026, 12, 20, 11, tzinfo=UTC)
+    assert snow["outlook"] is False
+    assert snow["text"] is not None
+    assert snow["text"].startswith("- Warning valid above 1400 m a.s.l.\n")
+    assert "<b>" not in snow["text"]
+    assert [link["url"] for link in snow["links"]] == [
+        "https://www.natural-hazards.ch/home/dealing-with-natural-hazards/snow.html"
+        "?utm_source=app&utm_medium=referral&utm_campaign=warning#during-snow",
+        "https://www.meteoswiss.admin.ch/home/weather/hazards.html",
+    ]
+    # Avalanche warnings have no text, and a link into the app of the SLF:
+    # its web address stands in.
+    assert avalanche["warnType"] == 8
+    assert avalanche["text"] is None
+    assert avalanche["links"][0] == {
+        "text": "Avalanche bulletin © WSL Institute for Snow and Avalanche "
+        "Research SLF",
+        "url": "https://www.slf.ch/qr/wr",
+    }
+    assert data["warningsOverview"] == [
+        {"warnType": w["warnType"], "warnLevel": w["warnLevel"]}
+        for w in (snow, avalanche)
+    ]
+
+
+def test_warnings_from_xml() -> None:
+    """The XML answer gives the same warnings: times as text, flags as words."""
+    data = forecast_from_xml(fixture_bytes("plzdetail_6900_warnings.xml").decode())
+    snow, avalanche = parse_warnings(data)
+    assert snow["validFrom"] == datetime.datetime(2026, 12, 19, 17, tzinfo=UTC)
+    assert snow["outlook"] is False
+    assert snow["text"] is not None and "10 - 20 cm" in snow["text"]
+    assert len(snow["links"]) == 2
+    assert avalanche["links"][0]["url"] == "https://www.slf.ch/qr/wr"
+
+
+def test_warnings_in_german() -> None:
+    (rain,) = parse_warnings(json.loads(fixture_bytes("plzdetail_4500_de.json")))
+    assert rain["warnType"] == 2
+    assert rain["text"] is not None
+    assert rain["text"].startswith("- Mögliche Auswirkungen:")
+    assert rain["links"][0]["text"] == "Verhaltensempfehlungen"
+
+
+@pytest.mark.parametrize(
+    "data",
+    [{}, {"warnings": None}, {"warnings": []}],
+)
+def test_no_warnings(data: dict[str, Any]) -> None:
+    assert parse_warnings(data) == []
+
+
+def test_warning_with_missing_fields() -> None:
+    """Only type and level are needed; an outlook may say so as a word."""
+    (warning,) = parse_warnings(
+        {
+            "warnings": [
+                {
+                    "warnType": "1",
+                    "warnLevel": 3,
+                    "validFrom": None,
+                    "outlook": "true",
+                    "text": "  ",
+                    "links": [{"url": "http://insecure.example"}, {"text": "none"}],
+                }
+            ]
+        }
+    )
+    assert warning == {
+        "warnType": 1,
+        "warnLevel": 3,
+        "validFrom": None,
+        "validTo": None,
+        "outlook": True,
+        "text": None,
+        "links": [],
+    }
+
+
+@pytest.mark.parametrize(
+    "warning",
+    [{"warnLevel": 2}, {"warnType": "wind", "warnLevel": 2}, {"warnType": 0}],
+)
+def test_warnings_in_unknown_format(warning: dict[str, Any]) -> None:
+    with pytest.raises(MeteoSwissFormatError, match="warnings"):
+        parse_warnings({"warnings": [warning]})
+
+
+async def test_plz_detail_in_a_language() -> None:
+    session = FakeSession()
+    session.add(
+        re.compile(
+            r"https://app-prod-ws\.meteoswiss-app\.ch/v2/plzDetail\?plz=450000$"
+        ),
+        lambda url: FakeResponse(
+            url, fixture_bytes("plzdetail_4500_de.json"), "application/json"
+        ),
+    )
+    client = client_for(session)
+    await client.get_plz_detail(4500, "de")
+    assert session.calls[0][1]["headers"]["Accept-Language"] == "de"
+    await client.get_plz_detail(4500)
+    assert "Accept-Language" not in session.calls[1][1]["headers"]
+
+
+@pytest.mark.live
+@pytest.mark.parametrize("language", ["de", "fr", "it", "en"])
+async def test_live_warnings(language: str) -> None:
+    """Warnings come and go: check the format of those there are."""
+    async with AsyncMeteoSwissClient() as client:
+        data = await client.get_plz_detail(LOCATIONS["ulrichen"][0], language)
+    warnings = parse_warnings(data)
+    assert len(warnings) == len(data.get("warningsOverview") or [])
+    for warning in warnings:
+        assert 1 <= warning["warnLevel"] <= 5
+        assert all(link["url"].startswith("https://") for link in warning["links"])

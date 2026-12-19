@@ -12,6 +12,10 @@
   hours, from the detailed forecast of the MeteoSwiss app (`v2/plzDetail`).
   The symbols start at midnight, local time, like the hourly values.
   Based on #6 by swissmanu.
+- `parse_warnings()`: the warnings of the detailed forecast, each with
+  `validFrom`, `validTo`, `outlook`, the plain `text` and the web
+  `links` (`WarningDetail`).  `get_plz_detail()` takes a `language`
+  (`de`, `fr`, `it` or `en`) for the texts, sent as `Accept-Language`.
 - Local forecasts of the MeteoSwiss Open Government Data: global and
   diffuse radiation and sunshine duration per hour, nine days ahead, for
   weather stations and postal codes (`hamsclientfork.local_forecast`).

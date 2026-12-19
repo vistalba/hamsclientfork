@@ -36,6 +36,8 @@ from .client import (
     MeteoSwissFormatError,
     Station,
     StationType,
+    WarningDetail,
+    WarningDetails_from_plz_detail,
     closest_station,
     filter_stations,
     forecast_from_xml,
@@ -253,6 +255,12 @@ def parse_hourly_conditions(data: dict[str, Any]) -> list[HourlyCondition]:
         return HourlyConditions_from_plz_detail(data)
 
 
+def parse_warnings(data: dict[str, Any]) -> list[WarningDetail]:
+    """Return the warnings, with time and text, of get_plz_detail()."""
+    with _expect_format("warnings"):
+        return WarningDetails_from_plz_detail(data)
+
+
 def parse_conditions(
     weather_rows: list[dict[str, str]],
     rain_rows: list[dict[str, str]],
@@ -317,8 +325,12 @@ class AsyncMeteoSwissClient:
             response.raise_for_status()
             return await response.text(encoding=encoding)
 
-    async def _get_json_or_xml(self, url: str, what: str) -> dict[str, Any]:
+    async def _get_json_or_xml(
+        self, url: str, what: str, language: str | None = None
+    ) -> dict[str, Any]:
         headers = {"Accept": "application/json"}
+        if language:
+            headers["Accept-Language"] = language
         _LOGGER.debug("Fetching %s from %s", what, url)
         async with self.session.get(
             url, headers=headers, timeout=self._timeout
@@ -336,13 +348,17 @@ class AsyncMeteoSwissClient:
         """Return the raw forecast for a postal code."""
         return await self._get_json_or_xml(forecast_url(postcode), "forecast")
 
-    async def get_plz_detail(self, postcode: int | str) -> dict[str, Any]:
+    async def get_plz_detail(
+        self, postcode: int | str, language: str | None = None
+    ) -> dict[str, Any]:
         """Return the raw detailed forecast for a postal code.
 
-        Turn it into three-hour weather symbols with parse_hourly_conditions().
+        Turn it into three-hour weather symbols with parse_hourly_conditions()
+        and into warnings with parse_warnings().  language (de, fr, it or
+        en, the default) is the language of the texts of the warnings.
         """
         return await self._get_json_or_xml(
-            plz_detail_url(postcode), "detailed forecast"
+            plz_detail_url(postcode), "detailed forecast", language
         )
 
     async def get_current_conditions(

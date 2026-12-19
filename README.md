@@ -46,6 +46,13 @@ To share downloads between callers, fetch the parts separately:
 `get_forecast()` with `parse_forecast()`, and `get_measurement_rows()`,
 the same for all stations, with `parse_conditions()`.
 
+The detailed forecast, `get_plz_detail(postcode, language=None)`, gives
+the weather symbol of every three hours (`parse_hourly_conditions()`)
+and the warnings with their time, text and links (`parse_warnings()`);
+`language` (`de`, `fr`, `it`, or `en` by default) is the language of
+the texts.  The forecast itself lists only type and level of each
+warning (`warningsOverview`).
+
 The measurement columns (`tre200s0`, `rre150z0`, …) are described by
 MeteoSwiss at
 https://data.geo.admin.ch/ch.meteoschweiz.messwerte-aktuell/info/VQHA80_en.txt.

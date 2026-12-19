@@ -309,6 +309,77 @@ def HourlyConditions_from_plz_detail(data: dict[str, Any]) -> list[HourlyConditi
     ]
 
 
+class WarningLink(TypedDict):
+    """A link of a warning to more information."""
+
+    text: str
+    url: str
+
+
+class WarningDetail(TypedDict):
+    """A warning of the detailed forecast, with its time and text.
+
+    Levels go from 1 (no or minimal danger) to 5 (very great danger).  The
+    text is in the language asked for (English by default); avalanche
+    warnings have none, only a link to the bulletin of the SLF.
+    """
+
+    warnType: int
+    warnLevel: int
+    validFrom: datetime.datetime | None
+    validTo: datetime.datetime | None
+    # An early notice of a warning to come (Vorabinformation).
+    outlook: bool
+    text: str | None
+    links: list[WarningLink]
+
+
+def _moment(value: Any) -> datetime.datetime | None:
+    if value is None or value == "":
+        return None
+    return datetime.datetime.fromtimestamp(int(value) / 1000, tz=datetime.timezone.utc)
+
+
+def _flag(value: Any) -> bool:
+    if isinstance(value, str):
+        return value.strip().lower() == "true"
+    return bool(value)
+
+
+def _links(values: Any) -> list[WarningLink]:
+    """Return the web links; links into apps give their web address instead."""
+    links = []
+    for value in values or []:
+        text = str(value.get("text") or "").strip()
+        for url in (value.get("url"), value.get("altUrl")):
+            if isinstance(url, str) and url.startswith("https://"):
+                links.append(WarningLink(text=text, url=url))
+                break
+    return links
+
+
+def WarningDetails_from_plz_detail(data: dict[str, Any]) -> list[WarningDetail]:
+    """Return the warnings of a detailed forecast, in the order of the API.
+
+    A detailed forecast without warnings, or with null, gives an empty list.
+    """
+    details = []
+    for warning in data.get("warnings") or []:
+        text = warning.get("text")
+        details.append(
+            WarningDetail(
+                warnType=int(warning["warnType"]),
+                warnLevel=int(warning["warnLevel"]),
+                validFrom=_moment(warning.get("validFrom")),
+                validTo=_moment(warning.get("validTo")),
+                outlook=_flag(warning.get("outlook")),
+                text=str(text).strip() or None if text is not None else None,
+                links=_links(warning.get("links")),
+            )
+        )
+    return details
+
+
 def plz_detail_url(postcode: int | str) -> str:
     """Return the detailed forecast API URL for a Swiss postal code."""
     return PLZ_DETAIL_URL.format(postcode)
@@ -437,9 +508,7 @@ def filter_stations(
     }
 
 
-def closest_station(
-    stations: dict[str, Station], lat: float, lon: float
-) -> str | None:
+def closest_station(stations: dict[str, Station], lat: float, lon: float) -> str | None:
     """Return the code of the station closest to a position."""
     hPoint = geopy.Point(lat, lon)
     data = []
@@ -557,7 +626,9 @@ class meteoSwissClient:
             response.raise_for_status()
             response.encoding = "iso_8859_1"
             data = parse_csv(response.text)
-        with requests.get(CURRENT_PRECIPITATION_URL, timeout=REQUEST_TIMEOUT) as response:
+        with requests.get(
+            CURRENT_PRECIPITATION_URL, timeout=REQUEST_TIMEOUT
+        ) as response:
             response.raise_for_status()
             response.encoding = "iso_8859_1"
             rain_data = parse_csv(response.text)
