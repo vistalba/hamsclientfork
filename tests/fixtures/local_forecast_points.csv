@@ -1,0 +1,1121 @@
+point_id;point_type_id;station_abbr;postal_code;point_name;point_type_de;point_type_fr;point_type_it;point_type_en;point_height_masl;point_coordinates_lv95_east;point_coordinates_lv95_north;point_coordinates_wgs84_lat;point_coordinates_wgs84_lon
+1;1;ARO;;Arosa;Station;Station;Stazione;Station;1878.0;2771031.0;1184830.0;46.792661;9.679014
+2;1;RAG;;Bad Ragaz;Station;Station;Stazione;Station;497.0;2756911.0;1209351.0;47.016631;9.502594
+3;1;HAI;;Salen-Reutenen;Station;Station;Stazione;Station;719.0;2719100.0;1279047.0;47.651242;9.023911
+4;1;HLL;;Hallau;Station;Station;Stazione;Station;419.0;2677457.0;1283472.0;47.697278;8.470464
+6;1;DEM;;Delémont;Station;Station;Stazione;Station;439.0;2593270.0;1244543.0;47.351706;7.349567
+7;1;EBK;;Ebnat-Kappel;Station;Station;Stazione;Station;623.0;2726348.0;1237176.0;47.273389;9.108494
+8;1;ELM;;Elm;Station;Station;Stazione;Station;958.0;2732266.0;1198424.0;46.923742;9.175347
+9;1;EIN;;Einsiedeln;Station;Station;Stazione;Station;911.0;2699984.0;1221068.0;47.133042;8.756556
+10;1;ANT;;Andermatt;Station;Station;Stazione;Station;1435.0;2687445.0;1165044.0;46.630914;8.580553
+11;1;MER;;Meiringen;Station;Station;Stazione;Station;589.0;2655844.0;1175930.0;46.732222;8.169247
+13;1;CHD;;Château-d'Oex;Station;Station;Stazione;Station;1028.0;2577040.0;1147655.0;46.479819;7.139656
+14;1;GRA;;Fribourg / Grangeneuve;Station;Station;Stazione;Station;651.0;2575184.0;1180076.0;46.7714;7.113736
+15;1;CHM;;Chaumont;Station;Station;Stazione;Station;1136.0;2565060.0;1211007.0;47.049169;6.978825
+17;1;LAG;;Langnau i.E.;Station;Station;Stazione;Station;744.0;2628004.0;1198793.0;46.939633;7.806425
+18;1;KOP;;Koppigen;Station;Station;Stazione;Station;485.0;2612663.0;1218665.0;47.11885;7.605503
+19;1;GRC;;Grächen;Station;Station;Stazione;Station;1605.0;2630738.0;1116062.0;46.195314;7.836822
+20;1;BLA;;Blatten, Lötschental;Station;Station;Stazione;Station;1548.0;2629772.0;1141286.0;46.422261;7.825914
+22;1;GRO;;Grono;Station;Station;Stazione;Station;324.0;2733018.0;1124089.0;46.255075;9.163758
+23;1;BEH;;Passo del Bernina;Station;Station;Stazione;Station;2260.0;2798423.0;1143020.0;46.409158;10.019567
+24;1;SIA;;Segl-Maria;Station;Station;Stazione;Station;1804.0;2778576.0;1144976.0;46.432331;9.762325
+25;1;SMM;;Sta. Maria, Val Müstair;Station;Station;Stazione;Station;1386.0;2828862.0;1165580.0;46.602256;10.426314
+26;1;DAV;;Davos;Station;Station;Stazione;Station;1594.0;2783519.0;1187459.0;46.812969;9.843558
+27;1;CHU;;Chur;Station;Station;Stazione;Station;556.0;2759485.0;1193176.0;46.870572;9.530761
+28;1;ROB;;Poschiavo / Robbia;Station;Station;Stazione;Station;1078.0;2801994.0;1136249.0;46.347217;10.063031
+29;1;SAM;;Samedan;Station;Station;Stazione;Station;1709.0;2787251.0;1155685.0;46.526247;9.879469
+30;1;SCU;;Scuol;Station;Station;Stazione;Station;1304.0;2817139.0;1186393.0;46.793275;10.283267
+31;1;DOL;;La Dôle;Station;Station;Stazione;Station;1670.0;2497059.0;1142373.0;46.424794;6.099453
+32;1;PAY;;Payerne;Station;Station;Stazione;Station;490.0;2562131.0;1184612.0;46.811581;6.942469
+33;1;JUN;;Jungfraujoch;Station;Station;Stazione;Station;3571.0;2641939.0;1155287.0;46.547556;7.985444
+34;1;WYN;;Wynau;Station;Station;Stazione;Station;422.0;2626405.0;1233849.0;47.255025;7.787475
+35;1;SAE;;Säntis;Station;Station;Stazione;Station;2501.0;2744188.0;1234920.0;47.249447;9.343469
+36;1;VAD;;Vaduz;Station;Station;Stazione;Station;457.0;2757724.0;1221699.0;47.127472;9.517578
+37;1;AIG;;Aigle;Station;Station;Stazione;Station;381.0;2560404.0;1130713.0;46.326647;6.924472
+38;1;MLS;;Le Moléson;Station;Station;Stazione;Station;1974.0;2567718.0;1155077.0;46.546197;7.017753
+39;1;FAH;;Fahy;Station;Station;Stazione;Station;596.0;2562465.0;1252676.0;47.423814;6.941194
+40;1;MVE;;Montana;Station;Station;Stazione;Station;1423.0;2601709.0;1127489.0;46.298806;7.460814
+41;1;ZER;;Zermatt;Station;Station;Stazione;Station;1638.0;2624298.0;1097574.0;46.029272;7.752433
+42;1;CHA;;Chasseral;Station;Station;Stazione;Station;1594.0;2570845.0;1220158.0;47.131761;7.054367
+43;1;PIL;;Pilatus;Station;Station;Stazione;Station;2105.0;2661905.0;1203410.0;46.978869;8.252256
+44;1;ALT;;Altdorf;Station;Station;Stazione;Station;438.0;2690181.0;1193564.0;46.887069;8.621894
+45;1;ULR;;Ulrichen;Station;Station;Stazione;Station;1346.0;2666748.0;1150767.0;46.504881;8.308236
+46;1;PIO;;Piotta;Station;Station;Stazione;Station;990.0;2695881.0;1152264.0;46.514811;8.688039
+47;1;LUG;;Lugano;Station;Station;Stazione;Station;273.0;2717874.0;1095883.0;46.004217;8.960322
+48;1;NAP;;Napf;Station;Station;Stazione;Station;1404.0;2638137.0;1206079.0;47.004667;7.940117
+49;1;SIO;;Sion;Station;Station;Stazione;Station;482.0;2591633.0;1118584.0;46.21865;7.330203
+50;1;MAG;;Magadino / Cadenazzo;Station;Station;Stazione;Station;203.0;2715480.0;1113161.0;46.160025;8.933672
+51;1;NEU;;Neuchâtel;Station;Station;Stazione;Station;485.0;2563087.0;1205560.0;47.000067;6.953297
+52;1;SBO;;Stabio;Station;Station;Stazione;Station;351.0;2716049.0;1077972.0;45.843444;8.932364
+53;1;INT;;Interlaken;Station;Station;Stazione;Station;578.0;2633043.0;1169070.0;46.672033;7.87045
+54;1;DIS;;Disentis;Station;Station;Stazione;Station;1197.0;2708191.0;1173793.0;46.706569;8.853478
+56;1;STG;;St. Gallen;Station;Station;Stazione;Station;776.0;2747866.0;1254588.0;47.425475;9.398528
+58;1;GVE;;Genève / Cointrin;Station;Station;Stazione;Station;411.0;2498904.0;1122632.0;46.247519;6.127742
+59;1;KLO;;Zürich / Kloten;Station;Station;Stazione;Station;426.0;2682711.0;1259339.0;47.479611;8.535961
+60;1;GUE;;Gütsch, Andermatt;Station;Station;Stazione;Station;2286.0;2690087.0;1167480.0;46.652475;8.615531
+61;1;PUY;;Pully;Station;Station;Stazione;Station;456.0;2540819.0;1151511.0;46.512283;6.667517
+62;1;GSB;;Col du Grand St-Bernard;Station;Station;Stazione;Station;2472.0;2579191.0;1079754.0;45.869092;7.170683
+63;1;ABO;;Adelboden;Station;Station;Stazione;Station;1321.0;2609372.0;1148939.0;46.491703;7.560703
+64;1;VIS;;Visp;Station;Station;Stazione;Station;639.0;2631151.0;1128024.0;46.3029;7.842958
+65;1;CDF;;La Chaux-de-Fonds;Station;Station;Stazione;Station;1017.0;2550919.0;1214862.0;47.082947;6.792314
+66;1;RUE;;Rünenberg;Station;Station;Stazione;Station;611.0;2633253.0;1253846.0;47.434572;7.879414
+67;1;BUS;;Buchs / Aarau;Station;Station;Stazione;Station;387.0;2648396.0;1248370.0;47.384381;8.07955
+68;1;LUZ;;Luzern;Station;Station;Stazione;Station;454.0;2665545.0;1209850.0;47.036439;8.301022
+69;1;ENG;;Engelberg;Station;Station;Stazione;Station;1036.0;2674162.0;1186069.0;46.821639;8.410514
+70;1;SHA;;Schaffhausen;Station;Station;Stazione;Station;438.0;2688704.0;1282803.0;47.689842;8.620142
+71;1;SMA;;Zürich / Fluntern;Station;Station;Stazione;Station;604.0;2685223.0;1248410.0;47.381003;8.567194
+72;1;SBE;;S. Bernardino;Station;Station;Stazione;Station;1639.0;2734116.0;1147294.0;46.463542;9.1847
+73;1;WFJ;;Weissfluhjoch;Station;Station;Stazione;Station;2691.0;2780616.0;1189636.0;46.833342;9.806397
+74;1;COV;;Piz Corvatsch;Station;Station;Stazione;Station;3294.0;2783156.0;1143524.0;46.418039;9.821308
+75;1;BAS;;Basel / Binningen;Station;Station;Stazione;Station;316.0;2610909.0;1265612.0;47.541142;7.583525
+76;1;CGI;;Nyon / Changins;Station;Station;Stazione;Station;458.0;2506878.0;1139574.0;46.401053;6.227722
+77;1;FRE;;Bullet / La Frétaz;Station;Station;Stazione;Station;1205.0;2534225.0;1188082.0;46.840622;6.576369
+78;1;BER;;Bern / Zollikofen;Station;Station;Stazione;Station;553.0;2601934.0;1204410.0;46.990744;7.464061
+79;1;GUT;;Güttingen;Station;Station;Stazione;Station;440.0;2738423.0;1273962.0;47.601733;9.279428
+80;1;GOE;;Gösgen;Station;Station;Stazione;Station;380.0;2640422.0;1245949.0;47.363147;7.973733
+81;1;WAE;;Wädenswil;Station;Station;Stazione;Station;485.0;2693848.0;1230744.0;47.220958;8.677706
+82;1;TAE;;Aadorf / Tänikon;Station;Station;Stazione;Station;539.0;2710518.0;1259824.0;47.479892;8.904928
+83;1;REH;;Zürich / Affoltern;Station;Station;Stazione;Station;444.0;2681433.0;1253548.0;47.427694;8.517953
+84;1;OTL;;Locarno / Monti;Station;Station;Stazione;Station;367.0;2704167.0;1114316.0;46.172256;8.787494
+85;1;BEZ;;Beznau;Station;Station;Stazione;Station;326.0;2659813.0;1267696.0;47.557256;8.233325
+86;1;MUB;;Mühleberg;Station;Station;Stazione;Station;480.0;2587793.0;1202480.0;46.973278;7.278217
+87;1;CIM;;Cimetta;Station;Station;Stazione;Station;1661.0;2704434.0;1117457.0;46.200467;8.79165
+88;1;EVO;;Evolène / Villa;Station;Station;Stazione;Station;1825.0;2605412.0;1106748.0;46.112211;7.508631
+89;1;LEI;;Leibstadt;Station;Station;Stazione;Station;341.0;2656375.0;1272122.0;47.597361;8.1882
+91;1;GRH;;Grimsel Hospiz;Station;Station;Stazione;Station;1980.0;2668583.0;1158215.0;46.571689;8.333256
+92;1;COM;;Acquarossa / Comprovasco;Station;Station;Stazione;Station;575.0;2714985.0;1146451.0;46.459517;8.935486
+93;1;LAE;;Lägern;Station;Station;Stazione;Station;845.0;2672251.0;1259460.0;47.481933;8.397222
+94;1;HOE;;Hörnli;Station;Station;Stazione;Station;1133.0;2713517.0;1247756.0;47.370864;8.941644
+95;1;PLF;;Plaffeien;Station;Station;Stazione;Station;1042.0;2586828.0;1177407.0;46.747717;7.266264
+96;1;ROE;;Robièi;Station;Station;Stazione;Station;1898.0;2682588.0;1144091.0;46.443067;8.513389
+97;1;PSI;;Würenlingen / PSI;Station;Station;Stazione;Station;334.0;2659356.0;1265381.0;47.536475;8.226944
+103;1;BEP;;Belp;Station;Station;Stazione;Station;510.0;2605082.0;1195001.0;46.906094;7.505339
+106;1;LOH;;Lohn, SH;Station;Station;Stazione;Station;585.0;2692911.0;1289775.0;47.751944;8.677636
+118;1;STB;;Starkenbach;Station;Station;Stazione;Station;897.0;2737314.0;1227576.0;47.184867;9.250447
+123;1;SNG;;Seengen;Station;Station;Stazione;Station;445.0;2656680.0;1242100.0;47.327328;8.18845
+123;1;SNG;;Seengen;Station;Station;Stazione;Station;445.0;2656680.0;1242100.0;47.327328;8.18845
+129;1;AFI;;Andelfingen;Station;Station;Stazione;Station;360.0;2692617.0;1273392.0;47.604669;8.670289
+131;1;BIN;;Binn;Station;Station;Stazione;Station;1479.0;2657996.0;1135421.0;46.367661;8.192306
+140;1;MAB;;Martigny;Station;Station;Stazione;Station;461.0;2570919.0;1106546.0;46.109789;7.062517
+141;1;SIE;;Siebnen;Station;Station;Stazione;Station;452.0;2710822.0;1225538.0;47.171511;8.900483
+143;1;MAR;;Les Marécottes;Station;Station;Stazione;Station;990.0;2567374.0;1107577.0;46.118903;7.016597
+146;1;JON;;Jona;Station;Station;Stazione;Station;410.0;2706761.0;1231290.0;47.223908;8.848289
+152;1;SAG;;Sattel, SZ;Station;Station;Stazione;Station;790.0;2691000.0;1215145.0;47.081064;8.636967
+162;1;CHZ;;Cham;Station;Station;Stazione;Station;443.0;2677759.0;1226878.0;47.188278;8.464642
+165;1;GTT;;Guttannen;Station;Station;Stazione;Station;1055.0;2665297.0;1167601.0;46.656444;8.291717
+167;1;GAD;;Gadmen;Station;Station;Stazione;Station;1190.0;2669741.0;1176590.0;46.73685;8.351136
+167;1;GAD;;Gadmen;Station;Station;Stazione;Station;1190.0;2669741.0;1176590.0;46.73685;8.351136
+172;1;SUS;;Susch;Station;Station;Stazione;Station;1416.0;2802003.0;1181593.0;46.754883;10.083011
+178;1;KAI;;Kaiserstuhl, AG;Station;Station;Stazione;Station;361.0;2673335.0;1269333.0;47.570603;8.413231
+181;1;STC;;St. Chrischona;Station;Station;Stazione;Station;493.0;2618696.0;1269037.0;47.571767;7.687094
+182;1;COY;;Courtelary;Station;Station;Stazione;Station;695.0;2573623.0;1225598.0;47.180811;7.090656
+186;1;NEB;;Nesselboden;Station;Station;Stazione;Station;1055.0;2605295.0;1232697.0;47.245169;7.508581
+192;1;WIN;;Winterthur / Seen;Station;Station;Stazione;Station;506.0;2699846.0;1259054.0;47.474672;8.763189
+204;1;AVA;;Les Avants;Station;Station;Stazione;Station;1036.0;2561880.0;1145178.0;46.45685;6.942444
+205;1;VEV;;Vevey / Corseaux;Station;Station;Stazione;Station;405.0;2552106.0;1146847.0;46.471239;6.815056
+211;1;SAI;;Saignelégier;Station;Station;Stazione;Station;883.0;2565349.0;1234101.0;47.256906;6.980856
+224;1;SAN;;St. Antönien;Station;Station;Stazione;Station;1456.0;2781635.0;1205103.0;46.972131;9.825917
+229;1;COL;;Coldrerio;Station;Station;Stazione;Station;347.0;2721080.0;1079234.0;45.853914;8.997431
+233;1;LTB;;Lauterbrunnen;Station;Station;Stazione;Station;815.0;2635851.0;1160291.0;46.592917;7.906464
+239;1;LAP;;Laupen;Station;Station;Stazione;Station;483.0;2584905.0;1196204.0;46.916764;7.240475
+240;1;WIT;;Wittnau;Station;Station;Stazione;Station;462.0;2639947.0;1258973.0;47.480311;7.968606
+244;1;FLW;;Flawil;Station;Station;Stazione;Station;571.0;2733137.0;1252978.0;47.414142;9.202886
+247;1;URN;;Urnäsch;Station;Station;Stazione;Station;825.0;2739206.0;1241761.0;47.312028;9.279797
+255;1;HIW;;Hinwil;Station;Station;Stazione;Station;539.0;2703874.0;1240717.0;47.309147;8.812358
+256;1;UST;;Uster;Station;Station;Stazione;Station;438.0;2694767.0;1245189.0;47.350736;8.692883
+257;1;LEU;;Leukerbad;Station;Station;Stazione;Station;1286.0;2614083.0;1135090.0;46.367036;7.621639
+266;1;KUE;;Küsnacht, ZH;Station;Station;Stazione;Station;413.0;2686703.0;1240572.0;47.310325;8.585281
+268;1;BOU;;Bouveret;Station;Station;Stazione;Station;374.0;2555263.0;1138175.0;46.393447;6.857006
+270;1;LSN;;Lausanne;Station;Station;Stazione;Station;601.0;2538976.0;1153256.0;46.527819;6.643267
+272;1;COS;;Cossonay;Station;Station;Stazione;Station;590.0;2527563.0;1162466.0;46.609519;6.493083
+273;1;TIT;;Titlis;Station;Station;Stazione;Station;3045.0;2675413.0;1180411.0;46.770608;8.425981
+274;1;TRU;;Trun;Station;Station;Stazione;Station;834.0;2719986.0;1178224.0;46.744397;9.008842
+280;1;VRI;;Vrin;Station;Station;Stazione;Station;1384.0;2727425.0;1168525.0;46.655797;9.103472
+281;1;ZEV;;Zervreila;Station;Station;Stazione;Station;1738.0;2728781.0;1159993.0;46.578797;9.118797
+290;1;CTO;;Torricella / Crana;Station;Station;Stazione;Station;1002.0;2712695.0;1103745.0;46.075808;8.895367
+294;1;FRU;;Frutigen;Station;Station;Stazione;Station;756.0;2616773.0;1160884.0;46.599003;7.657542
+297;1;ABE;;Aarberg;Station;Station;Stazione;Station;444.0;2588354.0;1211894.0;47.057969;7.28535
+301;1;MOE;;Möhlin;Station;Station;Stazione;Station;343.0;2633054.0;1269147.0;47.572197;7.877911
+308;1;MAH;;Mathod;Station;Station;Stazione;Station;435.0;2533458.0;1176568.0;46.736978;6.567983
+309;1;CHB;;Les Charbonnières;Station;Station;Stazione;Station;1045.0;2513821.0;1169388.0;46.67015;6.312428
+311;1;HUT;;Huttwil;Station;Station;Stazione;Station;633.0;2630261.0;1218189.0;47.114003;7.837364
+316;1;BUE;;Bülach;Station;Station;Stazione;Station;403.0;2682029.0;1263775.0;47.519594;8.527731
+317;1;MTE;;Mottec;Station;Station;Stazione;Station;1580.0;2614324.0;1110730.0;46.147897;7.624033
+321;1;BRW;;Braunwald;Station;Station;Stazione;Station;1299.0;2717943.0;1199651.0;46.937469;8.98765
+326;1;OBI;;Oberiberg;Station;Station;Stazione;Station;1075.0;2701842.0;1210464.0;47.037383;8.778656
+331;1;PRE;;St-Prex;Station;Station;Stazione;Station;425.0;2523549.0;1148526.0;46.483683;6.443
+332;1;LON;;Longirod;Station;Station;Stazione;Station;900.0;2509387.0;1150107.0;46.496139;6.258281
+338;1;VLS;;Vals;Station;Station;Stazione;Station;1242.0;2734017.0;1165551.0;46.627758;9.188711
+341;1;SAP;;Safien Platz;Station;Station;Stazione;Station;1296.0;2743557.0;1171437.0;46.678703;9.315078
+342;1;STP;;Stöckalp;Station;Station;Stazione;Station;1070.0;2664321.0;1183550.0;46.8;8.281203
+355;1;SAX;;Salez / Saxerriet;Station;Station;Stazione;Station;436.0;2755559.0;1233374.0;47.232961;9.493086
+358;1;KIE;;Kiental;Station;Station;Stazione;Station;930.0;2622110.0;1159075.0;46.582575;7.727097
+358;1;KIE;;Kiental;Station;Station;Stazione;Station;930.0;2622110.0;1159075.0;46.582575;7.727097
+359;1;ARH;;Altenrhein;Station;Station;Stazione;Station;398.0;2760387.0;1261382.0;47.483631;9.56685
+361;1;EGR;;Eggersriet;Station;Station;Stazione;Station;770.0;2753061.0;1256197.0;47.438753;9.467903
+379;1;LAB;;Langenbruck;Station;Station;Stazione;Station;731.0;2624250.0;1244720.0;47.352886;7.759594
+384;1;FIO;;Fionnay;Station;Station;Stazione;Station;1500.0;2589959.0;1097765.0;46.03135;7.308961
+385;1;WEE;;Weesen;Station;Station;Stazione;Station;425.0;2724984.0;1221383.0;47.131619;9.086092
+388;1;SIH;;Sihlbrugg;Station;Station;Stazione;Station;549.0;2686319.0;1230586.0;47.220561;8.578283
+389;1;LGA;;Langnau am Albis;Station;Station;Stazione;Station;535.0;2682763.0;1238014.0;47.287825;8.532708
+392;1;UEB;;Uetliberg;Station;Station;Stazione;Station;854.0;2679455.0;1245034.0;47.351364;8.490225
+396;1;GOS;;Göschenen;Station;Station;Stazione;Station;950.0;2688477.0;1171926.0;46.692678;8.595364
+404;1;ENT;;Entlebuch;Station;Station;Stazione;Station;768.0;2647936.0;1204165.0;46.986814;8.068747
+405;1;AND;;Andeer;Station;Station;Stazione;Station;987.0;2752692.0;1164038.0;46.610139;9.431981
+407;1;THS;;Thusis;Station;Station;Stazione;Station;672.0;2753156.0;1175089.0;46.709411;9.441711
+409;1;BIV;;Bivio;Station;Station;Stazione;Station;1856.0;2771283.0;1148119.0;46.462494;9.668639
+414;1;MTR;;Matro;Station;Station;Stazione;Station;2171.0;2714264.0;1140943.0;46.410103;8.924742
+415;1;BIA;;Biasca;Station;Station;Stazione;Station;278.0;2718535.0;1132792.0;46.336053;8.978197
+417;1;MAL;;Malbun;Station;Station;Stazione;Station;1610.0;2764703.0;1219184.0;47.103161;9.608608
+419;1;BRP;;Brusio;Station;Station;Stazione;Station;856.0;2806479.0;1127184.0;46.264358;10.117231
+423;1;SOG;;Soglio;Station;Station;Stazione;Station;1088.0;2761418.0;1134510.0;46.342567;9.535533
+426;1;ESZ;;Eschenz;Station;Station;Stazione;Station;414.0;2707844.0;1278214.0;47.645703;8.873914
+429;1;KIS;;Kiesen;Station;Station;Stazione;Station;535.0;2610256.0;1185527.0;46.820811;7.573036
+432;1;MEV;;Mervelier;Station;Station;Stazione;Station;540.0;2603884.0;1243975.0;47.346619;7.490042
+433;1;BEY;;Bellelay;Station;Station;Stazione;Station;923.0;2579603.0;1234881.0;47.264514;7.169133
+436;1;COU;;Couvet;Station;Station;Stazione;Station;728.0;2540607.0;1198345.0;46.933542;6.658683
+451;1;DOB;;Benken / Doggen;Station;Station;Stazione;Station;408.0;2715388.0;1227540.0;47.188733;8.961211
+454;1;SCM;;Schmerikon;Station;Station;Stazione;Station;408.0;2713726.0;1231533.0;47.224933;8.9403
+455;1;WAG;;Waldegg;Station;Station;Stazione;Station;545.0;2676762.0;1246211.0;47.362269;8.454789
+456;1;DIT;;Dietikon;Station;Station;Stazione;Station;384.0;2672891.0;1251865.0;47.413558;8.404472
+462;1;BRT;;Bristen;Station;Station;Stazione;Station;784.0;2696224.0;1180373.0;46.767578;8.698389
+464;1;AEG;;Oberägeri;Station;Station;Stazione;Station;724.0;2688729.0;1220956.0;47.133636;8.608206
+465;1;SVG;;Savognin;Station;Station;Stazione;Station;1172.0;2765388.0;1162663.0;46.594753;9.597142
+468;1;LAT;;Bergün / Latsch;Station;Station;Stazione;Station;1408.0;2777274.0;1166618.0;46.627275;9.753706
+472;1;BLZ;;Bellinzona;Station;Station;Stazione;Station;224.0;2720913.0;1116587.0;46.189886;9.004881
+506;1;MOB;;Montagnier, Bagnes;Station;Station;Stazione;Station;839.0;2583491.0;1102189.0;46.071019;7.225272
+510;1;ORS;;Orsières;Station;Station;Stazione;Station;929.0;2577021.0;1096695.0;46.021411;7.141919
+516;1;BEX;;Bex;Station;Station;Stazione;Station;402.0;2565805.0;1121511.0;46.244167;6.995286
+521;1;CDM;;Col des Mosses;Station;Station;Stazione;Station;1412.0;2573817.0;1137853.0;46.391525;7.098239
+534;1;MMO;;Mormont;Station;Station;Stazione;Station;535.0;2569727.0;1254224.0;47.438111;7.037333
+536;1;AIR;;Airolo;Station;Station;Stazione;Station;1139.0;2688910.0;1153417.0;46.526142;8.597444
+540;1;FAI;;Faido;Station;Station;Stazione;Station;747.0;2704950.0;1148266.0;46.477486;8.805294
+557;1;BOS;;Bosco/Gurin;Station;Station;Stazione;Station;1486.0;2680880.0;1130029.0;46.316789;8.488719
+560;1;MSG;;Mosogno;Station;Station;Stazione;Station;775.0;2692799.0;1117054.0;46.198544;8.640861
+571;1;SIM;;Simplon-Dorf;Station;Station;Stazione;Station;1465.0;2647683.0;1116340.0;46.196825;8.056336
+606;1;BUF;;Buffalora;Station;Station;Stazione;Station;1971.0;2816494.0;1170255.0;46.648408;10.2672
+612;1;MAT;;Martina;Station;Station;Stazione;Station;1041.0;2830465.0;1196986.0;46.884011;10.463031
+630;1;ILZ;;Ilanz;Station;Station;Stazione;Station;698.0;2735686.0;1181965.0;46.775039;9.215353
+636;1;ROT;;Rothenbrunnen;Station;Station;Stazione;Station;620.0;2751221.0;1181292.0;46.765636;9.418467
+638;1;TST;;Tschiertschen;Station;Station;Stazione;Station;1273.0;2765539.0;1187679.0;46.819664;9.608142
+641;1;KLA;;Klosters;Station;Station;Stazione;Station;1186.0;2786858.0;1193366.0;46.865153;9.889703
+645;1;VAE;;Vättis;Station;Station;Stazione;Station;939.0;2752733.0;1197282.0;46.909078;9.4436
+647;1;SUA;;Schaan;Station;Station;Stazione;Station;444.0;2755511.0;1228260.0;47.186989;9.490686
+649;1;ALS;;Altstätten, SG;Station;Station;Stazione;Station;430.0;2759910.0;1250202.0;47.383225;9.556531
+655;1;AMW;;Amriswil;Station;Station;Stazione;Station;420.0;2741797.0;1268304.0;47.550136;9.322475
+665;1;APP;;Appenzell;Station;Station;Stazione;Station;750.0;2748013.0;1245040.0;47.339592;9.397314
+666;1;BIZ;;Bischofszell / Sitterdorf;Station;Station;Stazione;Station;507.0;2737714.0;1263613.0;47.508828;9.266797
+668;1;PFA;;Pfäffikon, ZH;Station;Station;Stazione;Station;537.0;2699401.0;1248165.0;47.376817;8.754864
+669;1;OPF;;Opfikon;Station;Station;Stazione;Station;424.0;2684615.0;1254698.0;47.437633;8.560339
+687;1;INN;;Innerthal;Station;Station;Stazione;Station;903.0;2712080.0;1218326.0;47.106439;8.915283
+694;1;REM;;Rempen;Station;Station;Stazione;Station;650.0;2710611.0;1221850.0;47.138378;8.896797
+695;1;LAC;;Lachen / Galgenen;Station;Station;Stazione;Station;468.0;2707638.0;1226334.0;47.179197;8.858686
+700;1;GOA;;Göscheneralp;Station;Station;Stazione;Station;1745.0;2681253.0;1166804.0;46.647525;8.500025
+711;1;FLU;;Flühli, LU;Station;Station;Stazione;Station;940.0;2644333.0;1193311.0;46.889436;8.020336
+714;1;ZWK;;Zwillikon;Station;Station;Stazione;Station;461.0;2675139.0;1238165.0;47.290092;8.431958
+723;1;KAS;;Kandersteg;Station;Station;Stazione;Station;1178.0;2618313.0;1149198.0;46.493842;7.677167
+729;1;ZWE;;Zweisimmen;Station;Station;Stazione;Station;936.0;2595880.0;1155471.0;46.550511;7.384917
+729;1;ZWE;;Zweisimmen;Station;Station;Stazione;Station;936.0;2595880.0;1155471.0;46.550511;7.384917
+731;1;BOL;;Boltigen;Station;Station;Stazione;Station;820.0;2595831.0;1163587.0;46.623519;7.384206
+738;1;THU;;Thun;Station;Station;Stazione;Station;570.0;2611201.0;1177640.0;46.749853;7.585222
+743;1;GSG;;Gsteig, Gstaad;Station;Station;Stazione;Station;1196.0;2587686.0;1136142.0;46.376533;7.278592
+746;1;VST;;La Valsainte;Station;Station;Stazione;Station;1044.0;2580090.0;1166314.0;46.647767;7.178561
+748;1;MAS;;Marsens;Station;Station;Stazione;Station;715.0;2571758.0;1167317.0;46.656486;7.069669
+749;1;ROM;;Romont;Station;Station;Stazione;Station;692.0;2561476.0;1172622.0;46.703694;6.934894
+762;1;VIT;;Villars-Tiercelin;Station;Station;Stazione;Station;859.0;2544198.0;1163651.0;46.621778;6.710069
+765;1;AUB;;L'Auberson;Station;Station;Stazione;Station;1096.0;2523852.0;1186296.0;46.82345;6.440692
+771;1;MGL;;Magglingen;Station;Station;Stazione;Station;883.0;2583037.0;1221116.0;47.1408;7.215022
+774;1;GRE;;Grenchen;Station;Station;Stazione;Station;428.0;2598219.0;1225350.0;47.179097;7.415144
+779;1;AIE;;Affoltern i. E.;Station;Station;Stazione;Station;755.0;2622940.0;1212500.0;47.063125;7.740614
+782;1;WHF;;Riedholz / Wallierhof;Station;Station;Stazione;Station;518.0;2609394.0;1231491.0;47.234278;7.562697
+795;1;BAW;;Barmelweid;Station;Station;Stazione;Station;777.0;2640058.0;1252430.0;47.421456;7.969492
+797;1;UNK;;Unterkulm;Station;Station;Stazione;Station;454.0;2650839.0;1241212.0;47.319819;8.111081
+799;1;MUR;;Muri, AG;Station;Station;Stazione;Station;577.0;2667277.0;1235323.0;47.265381;8.327608
+800;1;UBB;;Bözberg;Station;Station;Stazione;Station;536.0;2652250.0;1259223.0;47.481697;8.131847
+803;1;OED;;Ehrendingen;Station;Station;Stazione;Station;428.0;2667833.0;1262320.0;47.508125;8.339047
+806;1;BRI;;Brig;Station;Station;Stazione;Station;665.0;2640567.0;1129069.0;46.311794;7.965264
+835;1;BEC;;Bernina / Curtinatsch;Station;Station;Stazione;Station;2090.0;2795796.0;1146486.0;46.441094;9.986886
+842;1;MOA;;Mosen;Station;Station;Stazione;Station;453.0;2660129.0;1232852.0;47.243847;8.232831
+843;1;CEV;;Cevio;Station;Station;Stazione;Station;417.0;2689688.0;1130564.0;46.320486;8.603161
+844;1;CRM;;Cressier;Station;Station;Stazione;Station;430.0;2571163.0;1210798.0;47.047581;7.059147
+847;1;CMA;;Crap Masegn;Station;Station;Stazione;Station;2468.0;2732824.0;1189378.0;46.842275;9.180042
+848;1;GEN;;Monte Generoso;Station;Station;Stazione;Station;1600.0;2722503.0;1087455.0;45.927592;9.017875
+849;1;BIE;;Bière;Station;Station;Stazione;Station;684.0;2515887.0;1153211.0;46.524908;6.342386
+850;1;ORO;;Oron;Station;Station;Stazione;Station;828.0;2555505.0;1158053.0;46.572269;6.858239
+852;1;BRL;;La Brévine;Station;Station;Stazione;Station;1050.0;2536981.0;1203975.0;46.983844;6.610297
+853;1;BAN;;Bantiger;Station;Station;Stazione;Station;942.0;2606850.0;1202975.0;46.977806;7.528667
+854;1;EGO;;Egolzwil;Station;Station;Stazione;Station;522.0;2642913.0;1225541.0;47.179428;8.004758
+855;1;STK;;Steckborn;Station;Station;Stazione;Station;397.0;2715872.0;1280916.0;47.668628;8.981433
+856;1;DIA;;Les Diablerets;Station;Station;Stazione;Station;2964.0;2581913.0;1130622.0;46.32675;7.203781
+857;1;BRZ;;Brienz;Station;Station;Stazione;Station;567.0;2647553.0;1176803.0;46.740719;8.060864
+859;1;SPF;;Schüpfheim;Station;Station;Stazione;Station;744.0;2643684.0;1199711.0;46.947042;8.012442
+860;1;QUI;;Quinten;Station;Station;Stazione;Station;419.0;2734849.0;1221278.0;47.128739;9.21605
+861;1;VAB;;Valbella;Station;Station;Stazione;Station;1568.0;2761636.0;1180385.0;46.755039;9.554433
+862;1;PMA;;Piz Martegnas;Station;Station;Stazione;Station;2668.0;2760262.0;1160570.0;46.577181;9.529544
+863;1;NAS;;Naluns / Schlivera;Station;Station;Stazione;Station;2380.0;2815375.0;1188987.0;46.817164;10.2614
+864;1;ATT;;Les Attelas;Station;Station;Stazione;Station;2734.0;2586854.0;1105302.0;46.0991;7.26865
+865;1;EVI;;Evionnaz;Station;Station;Stazione;Station;482.0;2568196.0;1114693.0;46.182953;7.026747
+866;1;GOR;;Gornergrat;Station;Station;Stazione;Station;3129.0;2626915.0;1092513.0;45.983644;7.785944
+867;1;EGH;;Eggishorn;Station;Station;Stazione;Station;2892.0;2650279.0;1141897.0;46.426528;8.092728
+915;1;GIH;;Giswil;Station;Station;Stazione;Station;471.0;2657323.0;1188976.0;46.849447;8.190225
+952;1;GES;;Gersau;Station;Station;Stazione;Station;521.0;2682510.0;1205572.0;46.996069;8.523442
+955;1;FIT;;Fieschertal;Station;Station;Stazione;Station;1203.0;2654028.0;1142172.0;46.428711;8.141528
+958;1;ALP;;Alpnach;Station;Station;Stazione;Station;445.0;2664205.0;1198694.0;46.936231;8.281817
+1024;1;SRS;;Schiers;Station;Station;Stazione;Station;626.0;2769618.0;1205125.0;46.975506;9.668075
+1040;1;DUB;;Dübendorf;Station;Station;Stazione;Station;435.0;2690211.0;1250775.0;47.401611;8.633719
+1118;1;VIO;;Vicosoprano;Station;Station;Stazione;Station;1089.0;2768487.0;1135866.0;46.353019;9.6278
+1435;1;OBR;;Oberriet / Kriessern;Station;Station;Stazione;Station;409.0;2764171.0;1249582.0;47.376608;9.612706
+1472;1;EMM;;Emmen;Station;Station;Stazione;Station;426.0;2665103.0;1215165.0;47.084292;8.295975
+1728;1;ZELUWI;;Wiggen;Station;Station;Stazione;Station;796.0;2636014.0;1193238.0;46.889281;7.911186
+1730;1;ZELUZI;;Zinggen;Station;Station;Stazione;Station;698.0;2645419.0;1202081.0;46.968247;8.035456
+1731;1;ZELUDB;;Dürrenbach;Station;Station;Stazione;Station;751.0;2632905.0;1196009.0;46.914367;7.870592
+1732;1;ZELUSM;;Schüpfheim;Station;Station;Stazione;Station;726.0;2643239.0;1199246.0;46.942892;8.006547
+1733;1;ZELUSB;;Schwarzenberg;Station;Station;Stazione;Station;803.0;2655582.0;1207866.0;47.019508;8.169708
+1734;1;ZELUSO;;Sörenberg / Schwändelibrücke;Station;Station;Stazione;Station;1215.0;2646985.0;1184779.0;46.812506;8.054253
+1735;1;ZELUGE;;Gettnau;Station;Station;Stazione;Station;554.0;2639386.0;1220778.0;47.136808;7.957806
+1736;1;ZELURW;;Roggliswil;Station;Station;Stazione;Station;550.0;2633463.0;1230139.0;47.221333;7.880428
+1737;1;ZELUUF;;Ufhusen;Station;Station;Stazione;Station;621.0;2633453.0;1219521.0;47.125831;7.879508
+1738;1;ZELUHW;;Hergiswil;Station;Station;Stazione;Station;637.0;2639709.0;1215653.0;47.090692;7.961614
+1739;1;ZELUSH;;Schwanderholz;Station;Station;Stazione;Station;688.0;2648352.0;1208991.0;47.030194;8.074736
+1740;1;ZELUFT;;Romoos;Station;Station;Stazione;Station;718.0;2645062.0;1207133.0;47.013714;8.031272
+1741;1;ZELUME;;Menznau;Station;Station;Stazione;Station;579.0;2644360.0;1215720.0;47.091;8.022881
+1742;1;ZELUMB;;Menzberg;Station;Station;Stazione;Station;990.0;2642552.0;1211286.0;47.051233;7.99865
+1743;1;ZELUBH;;Buttisholz;Station;Station;Stazione;Station;601.0;2650677.0;1219221.0;47.122036;8.106461
+1744;1;ZELUWK;;Wikon;Station;Station;Stazione;Station;454.0;2639948.0;1234508.0;47.260272;7.966431
+1745;1;ZELUKH;;Knutwilerhöhe;Station;Station;Stazione;Station;540.0;2648353.0;1226839.0;47.190731;8.076658
+1746;1;ZELUBU;;Buchs;Station;Station;Stazione;Station;515.0;2645599.0;1228503.0;47.205894;8.040483
+1748;1;ZELUTG;;Truttigen;Station;Station;Stazione;Station;558.0;2659321.0;1219681.0;47.125456;8.220428
+1749;1;ZELUKW;;Kottwil;Station;Station;Stazione;Station;507.0;2646557.0;1224189.0;47.167025;8.052683
+1750;1;ZELUNK;;Neuenkirch;Station;Station;Stazione;Station;513.0;2656584.0;1218604.0;47.116008;8.184225
+1751;1;ZELURU;;Ruswil;Station;Station;Stazione;Station;670.0;2654514.0;1213594.0;47.071117;8.156347
+1752;1;ZELUUM;;Malters / Umfahrung;Station;Station;Stazione;Station;532.0;2651828.0;1210776.0;47.045986;8.120661
+1753;1;ZELUTR;;Triengen;Station;Station;Stazione;Station;494.0;2647679.0;1233270.0;47.248622;8.068442
+1754;1;ZELUAW;;Alberswil;Station;Station;Stazione;Station;512.0;2642581.0;1223048.0;47.157028;8.000136
+1755;1;ZELUST;;Stängelmatten;Station;Station;Stazione;Station;485.0;2640781.0;1229151.0;47.212036;7.976953
+1756;1;ZELUOK;;Oberkirch;Station;Station;Stazione;Station;515.0;2650498.0;1223510.0;47.160628;8.104583
+1757;1;ZELURI;;Rickenbach;Station;Station;Stazione;Station;706.0;2654623.0;1229752.0;47.216442;8.159736
+1758;1;ZELUHR;;Hildisrieden;Station;Station;Stazione;Station;710.0;2659054.0;1224318.0;47.167186;8.217519
+1759;1;ZELUHE;;Herlisberg;Station;Station;Stazione;Station;739.0;2660422.0;1226839.0;47.189736;8.2359
+1760;1;ZELUEB;;Eschenbach;Station;Station;Stazione;Station;499.0;2666846.0;1221568.0;47.141708;8.319872
+1761;1;ZELUAE;;Aesch;Station;Station;Stazione;Station;487.0;2660532.0;1235073.0;47.263786;8.238453
+1762;1;ZELUHB;;Hämikon Berg;Station;Station;Stazione;Station;823.0;2665230.0;1232749.0;47.242436;8.300189
+1763;1;ZELUSG;;Schongau;Station;Station;Stazione;Station;656.0;2661592.0;1235470.0;47.267258;8.252514
+1764;1;ZELUMK;;Meierskappel;Station;Station;Stazione;Station;627.0;2674738.0;1217873.0;47.107631;8.423292
+1767;1;ZELURB;;Reussbrücke;Station;Station;Stazione;Station;427.0;2668542.0;1216929.0;47.099811;8.341525
+1768;1;ZELULB;;Littauerboden;Station;Station;Stazione;Station;458.0;2661459.0;1211526.0;47.051908;8.247494
+1770;1;ZELUSC;;Schlund;Station;Station;Stazione;Station;458.0;2665330.0;1207833.0;47.018322;8.297906
+1772;1;ZELUBD;;Bermudadreieck;Station;Station;Stazione;Station;447.0;2665176.0;1213685.0;47.070972;8.296722
+1773;1;ZELUGB;;Luzern / Grosshof;Station;Station;Stazione;Station;466.0;2665111.0;1209975.0;47.037611;8.295333
+1774;1;ZELUWE;;Weggis;Station;Station;Stazione;Station;507.0;2674924.0;1210861.0;47.044542;8.424581
+1775;1;ZELUVI;;Vitznau;Station;Station;Stazione;Station;457.0;2679272.0;1205971.0;47.000056;8.480942
+1776;1;ZELURK;;Rotbach;Station;Station;Stazione;Station;510.0;2662385.0;1214973.0;47.082828;8.260161
+1780;1;ZHAAT;;Aathal;Station;Station;Stazione;Station;496.0;2700252.0;1243788.0;47.337325;8.76515
+1784;1;ZHRU1;;Bubikon / Barenberg;Station;Station;Stazione;Station;493.0;2705307.0;1235184.0;47.259161;8.830006
+1790;1;ZHHIW;;Hinwil;Station;Station;Stazione;Station;552.0;2705520.0;1239728.0;47.299992;8.833886
+1795;1;ZHZBR;;Zürich Wollishofen / Sihlhochstrasse;Station;Station;Stazione;Station;429.0;2682059.0;1245256.0;47.353042;8.524728
+1796;1;ZHZHB;;Zürich Wollishofen / Höcklerbrücke;Station;Station;Stazione;Station;430.0;2681712.0;1244541.0;47.346656;8.520003
+1797;1;ZHTWL;;Thalwil;Station;Station;Stazione;Station;508.0;2683994.0;1239044.0;47.296931;8.549169
+1798;1;ZHHRG;;Horgen / Horgener Höhe;Station;Station;Stazione;Station;587.0;2685935.0;1235582.0;47.265544;8.574167
+1799;1;ZHAU;;Arn / Abachweiherbrücke;Station;Station;Stazione;Station;557.0;2689670.0;1231900.0;47.231933;8.622781
+1800;1;ZHWAE;;Wädenswil / Herrlisberg;Station;Station;Stazione;Station;585.0;2692337.0;1230860.0;47.222214;8.657781
+1801;1;ZHWOL;;Richterswil / Mühlebachtobelbrücke;Station;Station;Stazione;Station;540.0;2695633.0;1228173.0;47.197578;8.700719
+1802;1;ZHFRB;;Wollerau / Fuchsberg;Station;Station;Stazione;Station;505.0;2699287.0;1228007.0;47.195547;8.748897
+1803;1;ZHPFA;;Pfäffikon, SZ / Etzelstrasse;Station;Station;Stazione;Station;467.0;2702122.0;1228243.0;47.197239;8.786358
+1804;1;ZHLAC;;Lachen;Station;Station;Stazione;Station;417.0;2707734.0;1227115.0;47.186203;8.860133
+1805;1;ZHWAN;;Wangen, SZ;Station;Station;Stazione;Station;420.0;2710428.0;1227937.0;47.19315;8.895875
+1806;1;ZHSHU;;Schübelbach / Mülenen;Station;Station;Stazione;Station;413.0;2715187.0;1226987.0;47.183794;8.958417
+1807;1;ZHREI;;Reichenburg;Station;Station;Stazione;Station;412.0;2716635.0;1227047.0;47.184081;8.977533
+1815;1;ZHUHW;;Flurlingen / Rastplatz Buchhalde;Station;Station;Stazione;Station;464.0;2689407.0;1281339.0;47.676575;8.629211
+1816;1;ZHOER;;Oerlingen;Station;Station;Stazione;Station;417.0;2692804.0;1276057.0;47.628606;8.673333
+1818;1;ZHAFI;;Kleinandelfingen / Thurbrücke;Station;Station;Stazione;Station;392.0;2694134.0;1272556.0;47.596933;8.690283
+1819;1;ZHAAD;;Aawangen / Lützelmurgbrücke;Station;Station;Stazione;Station;500.0;2710416.0;1263734.0;47.515067;8.904539
+1820;1;ZHATT;;Attikon / Oberweiher;Station;Station;Stazione;Station;544.0;2704965.0;1265183.0;47.528989;8.832528
+1821;1;ZHOWI;;Oberwinterthur;Station;Station;Stazione;Station;486.0;2700923.0;1265371.0;47.531314;8.778903
+1822;1;ZHWLF;;Winterthur / Wülfingen;Station;Station;Stazione;Station;432.0;2694098.0;1262253.0;47.504289;8.687625
+1823;1;ZHKPT;;Kemptthal / Hammermühlebrücke;Station;Station;Stazione;Station;460.0;2695580.0;1256795.0;47.454992;8.706122
+1824;1;ZHEFF;;Kemptthal / Rampe Illnau;Station;Station;Stazione;Station;523.0;2694670.0;1255423.0;47.442783;8.693767
+1825;1;ZHBAL;;Baltenswil / Süd;Station;Station;Stazione;Station;488.0;2691697.0;1253181.0;47.423042;8.653894
+1826;1;ZHZOE;;Zürich Schwamendingen / HKW Aubrugg;Station;Station;Stazione;Station;436.0;2685700.0;1251856.0;47.411936;8.574175
+1827;1;ZHWLS;;Wallisellen / Neugut;Station;Station;Stazione;Station;437.0;2687577.0;1251245.0;47.406192;8.598922
+1829;1;ZHBUL;;Bülach / Nord;Station;Station;Stazione;Station;438.0;2682335.0;1264658.0;47.527494;8.531958
+1830;1;ZHUST;;Uster / Aatal Höhe;Station;Station;Stazione;Station;490.0;2698613.0;1244769.0;47.346394;8.743683
+1831;1;ZHDIE;;Dietikon / Limmatbrücke;Station;Station;Stazione;Station;394.0;2674146.0;1250391.0;47.400161;8.420856
+1832;1;ZHWEI;;Weiningen / Limmatthaler-Kreuz;Station;Station;Stazione;Station;407.0;2674844.0;1251648.0;47.411389;8.430311
+1833;1;ZHGER;;Geroldswil / Limmatbrücke;Station;Station;Stazione;Station;394.0;2672719.0;1252749.0;47.421528;8.402339
+1835;1;ZHZSE;;Zürich / Seebach;Station;Station;Stazione;Station;465.0;2682539.0;1254250.0;47.433869;8.532739
+1836;1;ZHOPF;;Opfikon / Zürich Nord;Station;Station;Stazione;Station;433.0;2685534.0;1253182.0;47.423881;8.572228
+2518;1;BEGTH;;Untere Gantrischhütte, Rüschegg;Station;Station;Stazione;Station;1513.0;2600132.0;1174076.0;46.717886;7.440361
+2521;1;BEVIL;;Villeret;Station;Station;Stazione;Station;725.0;2569451.0;1223730.0;47.163825;7.035747
+2522;1;BEKRL;;Krauchthal / Lindenfeld;Station;Station;Stazione;Station;572.0;2611396.0;1206509.0;47.009533;7.5885
+2523;1;BEKRA;;Krauchthal / Dieterswald;Station;Station;Stazione;Station;737.0;2611299.0;1206530.0;47.009725;7.587228
+2524;1;BERIF;;Guggisberg / Riffenmatt;Station;Station;Stazione;Station;1128.0;2593798.0;1178775.0;46.760128;7.357456
+2525;1;BEINS;;Ins;Station;Station;Stazione;Station;450.0;2574900.0;1205308.0;46.998356;7.108631
+3932;1;PAA;;Payerne;Station;Station;Stazione;Station;446.0;2559070.0;1187289.0;46.835483;6.902128
+3935;1;LMA;;Locarno / Magadino;Station;Station;Stazione;Station;198.0;2710890.0;1113609.0;46.164828;8.874372
+3952;1;NABBER;;Bern / Bollwerk;Station;Station;Stazione;Station;536.0;2600137.0;1199985.0;46.950947;7.440439
+3954;1;NABDAV;;Davos / Seehornwald;Station;Station;Stazione;Station;1637.0;2784461.0;1187745.0;46.815283;9.856006
+3955;1;NABDUE;;Dübendorf;Station;Station;Stazione;Station;432.0;2688691.0;1250880.0;47.402761;8.613606
+3956;1;NABHAE;;Härkingen;Station;Station;Stazione;Station;431.0;2628865.0;1240180.0;47.311867;7.820381
+3958;1;NABLAU;;Lausanne;Station;Station;Stazione;Station;538.0;2538690.0;1152624.0;46.522108;6.639625
+3959;1;NABRIG;;Rigi / Seebodenalp;Station;Station;Stazione;Station;1032.0;2677836.0;1213440.0;47.067403;8.463339
+3960;1;NABZUE;;Zürich / Kaserne;Station;Station;Stazione;Station;409.0;2682451.0;1247990.0;47.377581;8.530417
+3963;1;INNEBI;;Ebikon;Station;Station;Stazione;Station;484.0;2665479.0;1213381.0;47.068208;8.300667
+3967;1;ZHWEA;;Weiach;Station;Station;Stazione;Station;360.0;2676111.0;1268980.0;47.567114;8.450058
+3968;1;INNESF;;Erstfeld;Station;Station;Stazione;Station;460.0;2691391.0;1188470.0;46.841086;8.636744
+3969;1;ZHMEM;;Mettmenstetten;Station;Station;Stazione;Station;452.0;2677145.0;1232194.0;47.236158;8.45745
+3970;1;ZHBAM;;Bauma;Station;Station;Stazione;Station;621.0;2707751.0;1248010.0;47.374111;8.865369
+3971;1;ZHZEL;;Zell / Rämismühle;Station;Station;Stazione;Station;524.0;2703796.0;1255605.0;47.443044;8.814778
+3972;1;ZHRAT;;Räterschen;Station;Station;Stazione;Station;470.0;2702391.0;1261740.0;47.498436;8.797561
+3973;1;ZHMON;;Mönchaltorf;Station;Station;Stazione;Station;440.0;2696926.0;1240800.0;47.31095;8.720503
+3974;1;ZHBID;;Birmensdorf;Station;Station;Stazione;Station;466.0;2675661.0;1245430.0;47.355372;8.440083
+3975;1;ZHNIE;;Niederglatt;Station;Station;Stazione;Station;410.0;2678171.0;1260580.0;47.491331;8.475956
+3976;1;ZHTUR;;Turbenthal;Station;Station;Stazione;Station;570.0;2707341.0;1254670.0;47.434069;8.861542
+3977;1;ZHNUR;;Nürensdorf;Station;Station;Stazione;Station;540.0;2691181.0;1256560.0;47.453503;8.647747
+3978;1;ZHHOF;;Hofstetten / Schümberg;Station;Station;Stazione;Station;737.0;2707241.0;1258315.0;47.466861;8.861092
+3979;1;ZHWIN;;Winterthur;Station;Station;Stazione;Station;455.0;2697736.0;1261315.0;47.495322;8.735697
+3982;1;ZEOWLU;;Lungern ;Station;Station;Stazione;Station;697.0;2655811.0;1183703.0;46.802147;8.169758
+3985;1;BOSOTB;;Teufelsbrücke;Station;Station;Stazione;Station;567.0;2629661.0;1243130.0;47.338364;7.831089
+3988;1;BOSONB;;Niederbipp;Station;Station;Stazione;Station;460.0;2620175.0;1234350.0;47.25975;7.705194
+3992;1;BOSOHU;;Hunnenberg;Station;Station;Stazione;Station;430.0;2606260.0;1227130.0;47.195089;7.521247
+3996;1;BOSOLE;;Lengnau;Station;Station;Stazione;Station;430.0;2594951.0;1224050.0;47.167397;7.37205
+3998;1;BOBEKI;;Kiesen;Station;Station;Stazione;Station;550.0;2610784.0;1184211.0;46.808967;7.579922
+3999;1;BOBEWI;;Wimmis;Station;Station;Stazione;Station;634.0;2614698.0;1169342.0;46.675136;7.630725
+4002;1;BOBED1;;Därligen 1;Station;Station;Stazione;Station;570.0;2627860.0;1168147.0;46.663967;7.802667
+4004;1;BOBERG;;Rugen;Station;Station;Stazione;Station;570.0;2630689.0;1168944.0;46.671014;7.839683
+4025;1;AGFAW;;Fahrwangen;Station;Station;Stazione;Station;535.0;2660756.0;1239101.0;47.299992;8.241961
+4026;1;AGBRW;;Birrwil;Station;Station;Stazione;Station;480.0;2657815.0;1237345.0;47.284464;8.20285
+4037;1;TIBIO;;Bioggio;Station;Station;Stazione;Station;285.0;2714170.0;1096524.0;46.010617;8.912672
+4038;1;TICAM;;Camignolo;Station;Station;Stazione;Station;435.0;2715430.0;1106904.0;46.103758;8.931486
+4040;1;TIMOL;;Moleno;Station;Station;Stazione;Station;255.0;2719940.0;1126559.0;46.279747;8.994842
+4041;1;BOVDCH;;Chandel M/13;Station;Station;Stazione;Station;680.0;2541432.0;1153882.0;46.533672;6.675197
+4042;1;BOFROB;;Outre-Broye;Station;Station;Stazione;Station;828.0;2560070.0;1157372.0;46.566433;6.917833
+4043;1;BOFREL;;Elswil;Station;Station;Stazione;Station;640.0;2585800.0;1191183.0;46.871619;7.252381
+4044;1;BOVDBA;;Ballaigues;Station;Station;Stazione;Station;850.0;2520698.0;1175402.0;46.725097;6.401247
+4045;1;GRCAS;;Castaneda;Station;Station;Stazione;Station;770.0;2731321.0;1124229.0;46.256667;9.141797
+4046;1;GRCHI;;Chur / A13;Station;Station;Stazione;Station;562.0;2757726.0;1191375.0;46.854794;9.507072
+4047;1;GRCHK;;Chur / Kantonsspital;Station;Station;Stazione;Station;655.0;2760281.0;1192390.0;46.863311;9.540919
+4048;1;GRDAP;;Davos Platz / Promenade;Station;Station;Stazione;Station;1558.0;2781971.0;1185540.0;46.796142;9.822517
+4050;1;GRROT;;Rothenbrunnen;Station;Station;Stazione;Station;623.0;2751521.0;1181100.0;46.763839;9.422328
+4190;1;ZHBD1;;Birmensdorf / Reppischtalbrücke;Station;Station;Stazione;Station;480.0;2674385.0;1246117.0;47.361697;8.423311
+4191;1;ZHBD2;;Birmensdorf / Lunnerentalbrücke;Station;Station;Stazione;Station;520.0;2674644.0;1244643.0;47.348411;8.426494
+4192;1;ZHWW1;;Birmensdorf / Täntenholz;Station;Station;Stazione;Station;535.0;2676731.0;1243952.0;47.341956;8.453992
+4193;1;ZHWW2;;Birmensdorf / Zürich West;Station;Station;Stazione;Station;540.0;2676941.0;1243957.0;47.341978;8.456772
+4194;1;ZHZMA;;Zürich Wollishofen / Gänziloo;Station;Station;Stazione;Station;445.0;2681434.0;1244271.0;47.344261;8.516275
+4195;1;ZHHED;;Zwillikon / Jonentobelbrücke;Station;Station;Stazione;Station;467.0;2674801.0;1238664.0;47.294619;8.427575
+4196;1;ZHAFF;;Zwillikon / Isenberg;Station;Station;Stazione;Station;490.0;2674761.0;1237154.0;47.281042;8.426794
+4197;1;ZHMET;;Mettmenstetten;Station;Station;Stazione;Station;453.0;2676860.0;1233086.0;47.244214;8.453839
+4198;1;BEHAK;;Habkern;Station;Station;Stazione;Station;1245.0;2631670.0;1175245.0;46.727647;7.852939
+4199;1;BEHAB;;Hasliberg;Station;Station;Stazione;Station;1270.0;2657550.0;1177890.0;46.749708;8.191814
+4259;1;ZHSTH;;Knonau / Bibersee;Station;Station;Stazione;Station;437.0;2678051.0;1230078.0;47.217022;8.469047
+4270;1;BEKSE;;Kleine Scheidegg;Station;Station;Stazione;Station;2060.0;2639896.0;1159346.0;46.584189;7.959164
+4271;1;BEGWA;;Grindelwald / Oberläger;Station;Station;Stazione;Station;1980.0;2649185.0;1168380.0;46.664833;8.081322
+4281;1;BOGEPE;;Perly;Station;Station;Stazione;Station;410.0;2496498.0;1113451.0;46.164578;6.098581
+4282;1;BOTGTB;;Thurbrücke, Frauenfeld;Station;Station;Stazione;Station;404.0;2716807.0;1272039.0;47.588644;8.991542
+4284;1;BOTGEN;;Engwilen, Frauenfeld;Station;Station;Stazione;Station;513.0;2725497.0;1275318.0;47.616522;9.107978
+4288;1;BOSGSS;;Sitenstuden 2, Mels;Station;Station;Stazione;Station;501.0;2735131.0;1219279.0;47.110711;9.219169
+4290;1;BOSGRB;;Rheinbrücke;Station;Station;Stazione;Station;506.0;2757351.0;1209048.0;47.013806;9.508272
+4291;1;VSSIM;;Simplonpass;Station;Station;Stazione;Station;1955.0;2644835.0;1121100.0;46.239839;8.0199
+4292;1;VSRBR;;Brig / Ried;Station;Station;Stazione;Station;920.0;2644075.0;1128530.0;46.306725;8.010753
+4293;1;VSBST;;Brig / Stafel;Station;Station;Stazione;Station;2065.0;2648365.0;1128460.0;46.3058;8.066431
+4294;1;VSBWA;;Brig / Wase;Station;Station;Stazione;Station;1945.0;2647485.0;1125950.0;46.283283;8.05475
+4295;1;VSBUN;;Brig / Unners Nesseltal;Station;Station;Stazione;Station;1505.0;2644380.0;1125340.0;46.278008;8.014408
+4297;1;TIBIA;;Biasca / Pontirone;Station;Station;Stazione;Station;1358.0;2723876.0;1137862.0;46.380692;9.048894
+4298;1;TICMD;;Camedo;Station;Station;Stazione;Station;558.0;2690050.0;1112109.0;46.154442;8.6043
+4299;1;TIARO;;Arosio ;Station;Station;Stazione;Station;860.0;2713130.0;1100609.0;46.047531;8.900233
+4300;1;TICIA;;Chiasso;Station;Station;Stazione;Station;240.0;2722690.0;1077088.0;45.834333;9.017597
+4301;1;TIGIU;;Giubiasco;Station;Station;Stazione;Station;215.0;2719130.0;1114799.0;46.174122;8.981336
+4302;1;TIGNO;;Gnosca;Station;Station;Stazione;Station;247.0;2721940.0;1121959.0;46.238017;9.019581
+4304;1;TIMAG;;Maggia;Station;Station;Stazione;Station;327.0;2697620.0;1122189.0;46.244053;8.704381
+4305;1;TIMEN;;Mendrisio;Station;Station;Stazione;Station;290.0;2719210.0;1082999.0;45.888106;8.974311
+4306;1;TIOLV;;Olivone ;Station;Station;Stazione;Station;930.0;2715411.0;1154120.0;46.528417;8.942939
+4309;1;VSARO;;Arolla;Station;Station;Stazione;Station;2005.0;2603507.0;1095832.0;46.014028;7.483919
+4310;1;VSGDX;;Barrage Grande Dixence;Station;Station;Stazione;Station;2162.0;2597254.0;1103580.0;46.083728;7.403142
+4311;1;VSBRI;;Bricola;Station;Station;Stazione;Station;2431.0;2609886.0;1099430.0;46.046328;7.566356
+4312;1;VSFIN;;Findelen;Station;Station;Stazione;Station;2170.0;2626316.0;1095547.0;46.010958;7.778389
+4313;1;VSSTA;;Stafel;Station;Station;Stazione;Station;2183.0;2618600.0;1094808.0;46.004569;7.678739
+4314;1;VSFLY;;La Fouly;Station;Station;Stazione;Station;1564.0;2573452.0;1087284.0;45.936628;7.096361
+4315;1;VSEMO;;Emosson;Station;Station;Stazione;Station;1923.0;2560663.0;1101691.0;46.0656;6.930278
+4316;1;VSTUR;;Turtmann;Station;Station;Stazione;Station;2180.0;2619599.0;1113183.0;46.169831;7.692408
+4317;1;VSMOI;;Moiry;Station;Station;Stazione;Station;2127.0;2610168.0;1109590.0;46.137717;7.570217
+4319;1;VSSFE;;Salanfe;Station;Station;Stazione;Station;1965.0;2564019.0;1110569.0;46.145647;6.972969
+4320;1;VSCLU;;Clusanfe;Station;Station;Stazione;Station;1926.0;2557236.0;1109533.0;46.135931;6.885281
+4321;1;BOAGAB;;Aarebrücke 5;Station;Station;Stazione;Station;355.0;2654382.0;1256990.0;47.461442;8.159858
+4322;1;BOAGEF;;Effingen / Bözberg;Station;Station;Stazione;Station;448.0;2649798.0;1258892.0;47.478908;8.099283
+4323;1;BOAGLB;;Lenzburg;Station;Station;Stazione;Station;421.0;2656498.0;1249844.0;47.396994;8.187017
+4325;1;BOAGRE;;Reiden;Station;Station;Stazione;Station;451.0;2639101.0;1233300.0;47.249456;7.955136
+4326;1;BOAGZB;;Zeiniger Brücke;Station;Station;Stazione;Station;344.0;2632436.0;1266353.0;47.5471;7.869494
+4327;1;BOBENW;;Niederwangen;Station;Station;Stazione;Station;576.0;2596273.0;1197916.0;46.932325;7.389697
+4330;1;BOBERU;;Rüfenacht;Station;Station;Stazione;Station;572.0;2605055.0;1196991.0;46.923994;7.505008
+4331;1;BOBEKB;;Kirchberg;Station;Station;Stazione;Station;507.0;2610053.0;1214229.0;47.078997;7.571014
+4332;1;BOBETH;;Thörishaus;Station;Station;Stazione;Station;554.0;2592872.0;1193258.0;46.890397;7.345108
+4335;1;BOBEGH;;Grauholz;Station;Station;Stazione;Station;599.0;2603772.0;1205297.0;46.998719;7.488231
+4336;1;BOBEKO;;Koppigen;Station;Station;Stazione;Station;468.0;2611590.0;1221931.0;47.148253;7.59145
+4337;1;BOBERS;;Raimeux Sud;Station;Station;Stazione;Station;547.0;2596511.0;1236560.0;47.279928;7.392528
+4339;1;BOBESV;;Saanenviadukt;Station;Station;Stazione;Station;467.0;2585447.0;1201286.0;46.962492;7.247428
+4340;1;BOBLSH;;Schweizerhalle;Station;Station;Stazione;Station;277.0;2618201.0;1264152.0;47.527844;7.680314
+4342;1;BOBLBE;;Belchen;Station;Station;Stazione;Station;599.0;2628551.0;1247901.0;47.381322;7.816706
+4346;1;BOBLWH;;Weierhaus;Station;Station;Stazione;Station;399.0;2624701.0;1260700.0;47.496594;7.766433
+4347;1;BOFRFL;;Flamatt;Station;Station;Stazione;Station;541.0;2591143.0;1193052.0;46.888525;7.322428
+4350;1;BOFRMO;;Moncor;Station;Station;Stazione;Station;700.0;2575005.0;1183229.0;46.799753;7.111219
+4352;1;BOFRSE;;Sevaz Jura/Alpes;Station;Station;Stazione;Station;464.0;2557011.0;1186661.0;46.829706;6.875194
+4354;1;BOFRVG;;V. Gruyère;Station;Station;Stazione;Station;740.0;2573565.0;1171204.0;46.691528;7.09305
+4356;1;BOGECA;;Genève Aiges-Verte;Station;Station;Stazione;Station;382.0;2494751.0;1117866.0;46.204019;6.074972
+4357;1;BONECR;;Cressier;Station;Station;Stazione;Station;432.0;2569021.0;1210078.0;47.041006;7.031011
+4359;1;BONECO;;Convers;Station;Station;Stazione;Station;1054.0;2556484.0;1214917.0;47.083828;6.865586
+4360;1;BONEPA;;Pont de l'Arnon 1;Station;Station;Stazione;Station;448.0;2540622.0;1186017.0;46.822647;6.660489
+4361;1;BONEPS;;Pont de Sorges;Station;Station;Stazione;Station;702.0;2558902.0;1207684.0;47.018931;6.898083
+4362;1;BONEPN;;Pont Noir;Station;Station;Stazione;Station;630.0;2559225.0;1206607.0;47.009264;6.902428
+4363;1;BONETH;;Thielle;Station;Station;Stazione;Station;434.0;2569081.0;1207860.0;47.021067;7.031953
+4365;1;BOSGBV;;Bergbachviadukt 1;Station;Station;Stazione;Station;630.0;2749301.0;1256599.0;47.443233;9.418208
+4366;1;BOSGBH;;Buchen;Station;Station;Stazione;Station;465.0;2758201.0;1260440.0;47.475686;9.537522
+4367;1;BOSGBU;;Buchs SG;Station;Station;Stazione;Station;449.0;2755176.0;1226649.0;47.172581;9.485711
+4370;1;BOSGSV;;Seezviadukt 1;Station;Station;Stazione;Station;462.0;2741901.0;1219845.0;47.114378;9.308519
+4372;1;BOSGSG;;Stadtergasse;Station;Station;Stazione;Station;491.0;2751455.0;1212569.0;47.046836;9.431928
+4373;1;BOSGTB;;Trübbach;Station;Station;Stazione;Station;481.0;2754341.0;1214700.0;47.065333;9.470622
+4374;1;BOSGVS;;Viscosuisse;Station;Station;Stazione;Station;409.0;2766700.0;1253749.0;47.413433;9.647733
+4375;1;BOSGGA;;Gams;Station;Station;Stazione;Station;473.0;2751933.0;1229469.0;47.198692;9.4439
+4377;1;BOSGST;;Altstätten / Stossberg;Station;Station;Stazione;Station;843.0;2756000.0;1248030.0;47.364633;9.504011
+4378;1;BOSHBA;;Bargen 1;Station;Station;Stazione;Station;620.0;2687321.0;1294315.0;47.793536;8.604003
+4379;1;BOSHBE;;Beringen;Station;Station;Stazione;Station;457.0;2687722.0;1283107.0;47.6927;8.607128
+4380;1;BOSZBL;;Brücke Linde;Station;Station;Stazione;Station;500.0;2683382.0;1211593.0;47.050117;8.536003
+4381;1;BOSZMN;;Mosi-Nord;Station;Station;Stazione;Station;445.0;2689951.0;1205850.0;46.997606;8.621306
+4382;1;BOSZMB;;Muotabrücke;Station;Station;Stazione;Station;448.0;2690201.0;1207450.0;47.011961;8.624911
+4383;1;BOTGAS;;Arbon Süd;Station;Station;Stazione;Station;410.0;2748925.0;1262641.0;47.497642;9.415242
+4385;1;BOTGKS;;Kreuzlingen Süd;Station;Station;Stazione;Station;539.0;2728121.0;1276859.0;47.629875;9.143311
+4387;1;BOTIBS;;Biasca Sud;Station;Station;Stazione;Station;295.0;2717121.0;1134619.0;46.352736;8.960303
+4389;1;BOTIMS;;Moesa;Station;Station;Stazione;Station;276.0;2728705.0;1121387.0;46.231611;9.1071
+4390;1;BOTIML;;Moleno;Station;Station;Stazione;Station;252.0;2720480.0;1125558.0;46.270647;9.001586
+4391;1;BOTIMC;;Monte Ceneri Süd;Station;Station;Stazione;Station;481.0;2714340.0;1109771.0;46.129731;8.918089
+4392;1;BOTIRU;;Ruina;Station;Station;Stazione;Station;584.0;2708400.0;1143079.0;46.430283;8.848997
+4393;1;BOTIST;;Stalvedro B;Station;Station;Stazione;Station;1105.0;2690869.0;1153387.0;46.525606;8.622969
+4394;1;BOURAM;;Amsteg;Station;Station;Stazione;Station;508.0;2693701.0;1181399.0;46.777167;8.665572
+4395;1;BOURFE;;Felli;Station;Station;Stazione;Station;658.0;2691750.0;1177349.0;46.741011;8.639231
+4396;1;BOURTB;;Taubach;Station;Station;Stazione;Station;472.0;2691901.0;1185850.0;46.81745;8.642903
+4401;1;BOVDCR;;Centre Rennaz;Station;Station;Stazione;Station;379.0;2560349.0;1136310.0;46.376992;6.923275
+4404;1;BOVDGR;;Grandsonnet;Station;Station;Stazione;Station;482.0;2538311.0;1184382.0;46.807731;6.630425
+4405;1;BOVDMO;;Montreux;Station;Station;Stazione;Station;465.0;2560160.0;1142671.0;46.4342;6.920275
+4406;1;BOVDOU;;Oulens;Station;Station;Stazione;Station;588.0;2533069.0;1166172.0;46.643428;6.564408
+4407;1;BOVDPS;;Pont de Saumont;Station;Station;Stazione;Station;828.0;2558731.0;1150555.0;46.505033;6.900978
+4409;1;BOVDRA;;Raffinerie;Station;Station;Stazione;Station;393.0;2562843.0;1127642.0;46.299161;6.956394
+4412;1;BOVSIF;;Ile Falcon;Station;Station;Stazione;Station;544.0;2608940.0;1126079.0;46.286064;7.554633
+4413;1;BOVSNE;;Neuvilles;Station;Station;Stazione;Station;470.0;2572633.0;1105286.0;46.098528;7.084758
+4415;1;BOVSPL;;Pt. Lizerne;Station;Station;Stazione;Station;488.0;2587168.0;1117395.0;46.207886;7.272381
+4416;1;BOVSUV;;Pont Uvrier;Station;Station;Stazione;Station;499.0;2597598.0;1121330.0;46.2434;7.4075
+4418;1;BOSGRO;;Reichenburg Ost;Station;Station;Stazione;Station;416.0;2717315.0;1226850.0;47.182189;8.986453
+4419;1;BOGLOF;;Ofenegg;Station;Station;Stazione;Station;436.0;2727225.0;1220774.0;47.125717;9.11545
+4420;1;BOZHFH;;Flughafen Zürich;Station;Station;Stazione;Station;420.0;2682987.0;1259328.0;47.479481;8.539622
+4431;1;ROG;;Rossberg;Station;Station;Stazione;Station;1129.0;2684238.0;1214223.0;47.073664;8.547761
+4433;1;WSLBAB;;Beatenberg Bestand;Station;Station;Stazione;Station;1523.0;2624846.0;1172153.0;46.700122;7.763494
+4434;1;WSLBAF;;Beatenberg Freiland;Station;Station;Stazione;Station;1560.0;2625510.0;1172199.0;46.700517;7.772181
+4435;1;WSLBTB;;Bettlachstock Bestand;Station;Station;Stazione;Station;1101.0;2598397.0;1230398.0;47.224511;7.417467
+4436;1;WSLBTF;;Bettlachstock Freiland;Station;Station;Stazione;Station;1076.0;2597896.0;1230150.0;47.222281;7.410864
+4437;1;WSLCLB;;Celerina Bestand;Station;Station;Stazione;Station;1866.0;2788053.0;1151960.0;46.492531;9.8884
+4438;1;WSLCLF;;Celerina Freiland;Station;Station;Stazione;Station;1760.0;2787044.0;1153436.0;46.506081;9.875867
+4441;1;WSLJUB;;Jussy Bestand;Station;Station;Stazione;Station;497.0;2511140.0;1120341.0;46.228647;6.286814
+4442;1;WSLJUF;;Jussy Freiland;Station;Station;Stazione;Station;501.0;2511633.0;1120632.0;46.231319;6.293139
+4443;1;WSLLAB;;Lausanne Bestand;Station;Station;Stazione;Station;806.0;2540175.0;1159459.0;46.583719;6.658094
+4444;1;WSLLAF;;Lausanne Freiland;Station;Station;Stazione;Station;795.0;2539386.0;1156702.0;46.558856;6.648167
+4446;1;WSLNAB;;Nationalpark Bestand;Station;Station;Stazione;Station;1899.0;2813589.0;1171704.0;46.662372;10.229956
+4447;1;WSLNAF;;Nationalpark Freiland;Station;Station;Stazione;Station;1914.0;2814455.0;1171381.0;46.659192;10.241111
+4450;1;WSLNOB;;Novaggio Bestand;Station;Station;Stazione;Station;929.0;2708091.0;1097688.0;46.022086;8.834464
+4451;1;WSLNOF;;Novaggio Freiland;Station;Station;Stazione;Station;1075.0;2708159.0;1097952.0;46.024447;8.835411
+4452;1;WSLOTB;;Othmarsingen Bestand;Station;Station;Stazione;Station;475.0;2659517.0;1250059.0;47.398658;8.227031
+4453;1;WSLOTF;;Othmarsingen Freiland;Station;Station;Stazione;Station;462.0;2659219.0;1250228.0;47.400211;8.223103
+4456;1;WSLVOB;;Vordemwald Bestand;Station;Station;Stazione;Station;482.0;2633934.0;1235984.0;47.273883;7.887086
+4457;1;WSLVOF;;Vordemwald Freiland;Station;Station;Stazione;Station;486.0;2635733.0;1235431.0;47.268814;7.910828
+4459;1;MFOFKP;;Furkapass;Station;Station;Stazione;Station;2425.0;2675330.0;1158850.0;46.576675;8.421361
+4461;1;MMSTA;;Stans;Station;Station;Stazione;Station;438.0;2669026.0;1202416.0;46.969225;8.345694
+4462;1;MMBIS;;Bisisthal;Station;Station;Stazione;Station;795.0;2705748.0;1200459.0;46.946792;8.827711
+4463;1;MMBOY;;Boudry;Station;Station;Stazione;Station;502.0;2553210.0;1200630.0;46.9551;6.823947
+4464;1;MMDAS;;Därstetten;Station;Station;Stazione;Station;755.0;2604225.0;1167400.0;46.657819;7.493836
+4465;1;MMERZ;;Eriz;Station;Station;Stazione;Station;1015.0;2625983.0;1181980.0;46.788478;7.778922
+4467;1;MMHIW;;Hinwil;Station;Station;Stazione;Station;569.0;2705592.0;1240470.0;47.306656;8.835017
+4468;1;MMIBG;;Isole di Brissago;Station;Station;Stazione;Station;200.0;2700239.0;1109856.0;46.132739;8.735689
+4469;1;MMJUF;;Juf;Station;Station;Stazione;Station;2050.0;2762870.0;1146361.0;46.448783;9.558547
+4471;1;MMLAF;;Laufen / Dittingen;Station;Station;Stazione;Station;536.0;2603951.0;1254169.0;47.438306;7.491019
+4472;1;MMNOI;;Le Noirmont;Station;Station;Stazione;Station;974.0;2563465.0;1230613.0;47.225433;6.956244
+4473;1;MMLEN;;Lenk;Station;Station;Stazione;Station;1075.0;2601369.0;1143396.0;46.4419;7.456453
+4474;1;MMLOP;;Lopagno;Station;Station;Stazione;Station;620.0;2719001.0;1103122.0;46.069125;8.976697
+4476;1;MMMAT;;Marthalen;Station;Station;Stazione;Station;411.0;2691307.0;1275566.0;47.624403;8.653317
+4477;1;MMMEL;;Mels / Heiligkreuz;Station;Station;Stazione;Station;482.0;2749713.0;1214107.0;47.061064;9.409525
+4478;1;MMMES;;Mesocco;Station;Station;Stazione;Station;832.0;2737807.0;1139868.0;46.396011;9.230522
+4479;1;MMMOU;;Moutier;Station;Station;Stazione;Station;537.0;2594521.0;1235986.0;47.27475;7.366228
+4480;1;MMOBE;;Oberthal;Station;Station;Stazione;Station;853.0;2617980.0;1196061.0;46.915406;7.674669
+4481;1;MMRAF;;Rafz;Station;Station;Stazione;Station;432.0;2684040.0;1272684.0;47.599456;8.556111
+4482;1;MMRIC;;Ricken;Station;Station;Stazione;Station;797.0;2721669.0;1236300.0;47.266386;9.046439
+4483;1;MMSAP;;Safien / Thalkirch;Station;Station;Stazione;Station;1700.0;2740748.0;1166142.0;46.631686;9.276756
+4484;1;MMSAX;;Sax;Station;Station;Stazione;Station;475.0;2752932.0;1233330.0;47.233181;9.458397
+4485;1;MMSRL;;S-charl;Station;Station;Stazione;Station;1800.0;2821272.0;1177868.0;46.715278;10.333239
+4486;1;MMSSE;;Schwyz / Seewen;Station;Station;Stazione;Station;452.0;2690119.0;1209677.0;47.032003;8.624278
+4489;1;MMTIT;;Titterten;Station;Station;Stazione;Station;669.0;2620855.0;1250262.0;47.402844;7.714911
+4490;1;MMUNS;;Unterschächen;Station;Station;Stazione;Station;997.0;2701431.0;1191053.0;46.862867;8.768922
+4491;1;MMWET;;Weisstannen;Station;Station;Stazione;Station;1012.0;2744951.0;1206130.0;46.990394;9.344308
+4492;1;MMBIR;;Lupfig / Flugplatz Birrfeld;Station;Station;Stazione;Station;393.0;2659675.0;1255090.0;47.443894;8.2298
+4493;1;MMZNZ;;Zernez;Station;Station;Stazione;Station;1474.0;2803244.0;1175347.0;46.698353;10.096475
+4494;1;VSDUR;;Durnand;Station;Station;Stazione;Station;1214.0;2572571.0;1100083.0;46.051722;7.084258
+4495;1;VSTRI;;Trient;Station;Station;Stazione;Station;1329.0;2565633.0;1099517.0;46.046314;6.994664
+4496;1;VSSOR;;Sorniot / Lac Inférieur;Station;Station;Stazione;Station;1990.0;2573829.0;1112848.0;46.1666;7.099803
+4497;1;VSDER;;Derborence;Station;Station;Stazione;Station;1366.0;2584114.0;1126364.0;46.288503;7.232506
+4498;1;VSTSN;;Tsanfleuron;Station;Station;Stazione;Station;2052.0;2589460.0;1129932.0;46.320703;7.301794
+4499;1;VSNEN;;Nendaz;Station;Station;Stazione;Station;1938.0;2590165.0;1107852.0;46.122092;7.311411
+4500;1;VSISE;;Isérables;Station;Station;Stazione;Station;1237.0;2585331.0;1112179.0;46.160928;7.248742
+4501;1;VSBRU;;Bruchji;Station;Station;Stazione;Station;2300.0;2640999.0;1136585.0;46.379378;7.971533
+4615;1;VSSAX;;Saxon;Station;Station;Stazione;Station;460.0;2577565.0;1109764.0;46.138989;7.148319
+4616;1;BOAGBU;;Buchs AG;Station;Station;Stazione;Station;391.0;2650101.0;1248900.0;47.389022;8.102178
+4624;1;MMZOZ;;Zuoz;Station;Station;Stazione;Station;1662.0;2793693.0;1164310.0;46.601961;9.967011
+4640;1;VSVIS;;Visperterminen;Station;Station;Stazione;Station;1352.0;2635896.0;1123602.0;46.262883;7.904203
+4641;1;VSERG;;Ergisch;Station;Station;Stazione;Station;1133.0;2621396.0;1126882.0;46.293008;7.716292
+4643;1;VSCOL;;Les Collons;Station;Station;Stazione;Station;1770.0;2596040.0;1114169.0;46.178975;7.387361
+4644;1;VSSIE;;Sierre;Station;Station;Stazione;Station;535.0;2609073.0;1127492.0;46.298775;7.556386
+4646;1;VSCHO;;Choëx;Station;Station;Stazione;Station;891.0;2563180.0;1120189.0;46.232136;6.961356
+4647;1;VSBSP;;Bourg-St-Pierre;Station;Station;Stazione;Station;1822.0;2581349.0;1086251.0;45.927597;7.198214
+4648;1;GRVIT;;San Vittore ;Station;Station;Stazione;Station;280.0;2728550.0;1122182.0;46.238792;9.105303
+4707;1;MMCPY;;Champéry;Station;Station;Stazione;Station;1058.0;2556089.0;1114319.0;46.178908;6.869981
+4737;1;MMFRS;;Frasco;Station;Station;Stazione;Station;901.0;2705000.0;1133077.0;46.340869;8.802506
+4753;1;MMGTT;;Guttannen;Station;Station;Stazione;Station;1054.0;2665104.0;1167542.0;46.655936;8.289192
+4776;1;MMKSB;;Kirchberg / Schallenberg;Station;Station;Stazione;Station;768.0;2719457.0;1252803.0;47.415194;9.021608
+4789;1;MMLBB;;Langenthal / Bleienbach;Station;Station;Stazione;Station;480.0;2622981.0;1225759.0;47.182383;7.741822
+4801;1;MMLIN;;Linthal;Station;Station;Stazione;Station;663.0;2719050.0;1198007.0;46.922489;9.001758
+4819;1;MMMUM;;Mümliswil;Station;Station;Stazione;Station;560.0;2619694.0;1243474.0;47.341828;7.699233
+4824;1;MMMUE;;Mürren;Station;Station;Stazione;Station;1660.0;2635011.0;1156878.0;46.562264;7.895242
+4826;1;MMNAF;;Näfels;Station;Station;Stazione;Station;445.0;2722943.0;1215943.0;47.083083;9.057719
+4841;1;MMOES;;Oeschinensee;Station;Station;Stazione;Station;1681.0;2619832.0;1150120.0;46.502094;7.696994
+4850;1;MMPRV;;Thusis;Station;Station;Stazione;Station;676.0;2752983.0;1175241.0;46.710817;9.439503
+4857;1;MMRIG;;Riggisberg;Station;Station;Stazione;Station;803.0;2603271.0;1184706.0;46.813497;7.481503
+4862;1;MMROM;;Romont;Station;Station;Stazione;Station;778.0;2560223.0;1171568.0;46.694139;6.918606
+4864;1;MMRSA;;Rossa;Station;Station;Stazione;Station;1076.0;2729802.0;1137264.0;46.374189;9.125742
+4870;1;MMSAA;;Saanen;Station;Station;Stazione;Station;1001.0;2585384.0;1148476.0;46.487439;7.248283
+4871;1;MMSAF;;Saas Fee;Station;Station;Stazione;Station;1786.0;2637425.0;1105858.0;46.103186;7.922622
+4872;1;MMSAS;;Saas, Prättigau;Station;Station;Stazione;Station;1000.0;2780393.0;1198400.0;46.9122;9.806944
+4880;1;MMSVG;;Savognin;Station;Station;Stazione;Station;1168.0;2764915.0;1162900.0;46.597006;9.591058
+4916;1;MMTRG;;Triengen;Station;Station;Stazione;Station;485.0;2648430.0;1230884.0;47.227106;8.078108
+4941;1;MMWAA;;Wasserauen;Station;Station;Stazione;Station;868.0;2750512.0;1239186.0;47.286394;9.428408
+4964;1;MMZWE;;Zweisimmen;Station;Station;Stazione;Station;933.0;2595686.0;1155358.0;46.549492;7.382389
+4968;1;SGWIL;;Wil;Station;Station;Stazione;Station;535.0;2722056.0;1256733.0;47.450056;9.057117
+4970;1;SGWID;;Widnau;Station;Station;Stazione;Station;406.0;2765199.0;1252914.0;47.406303;9.627544
+4972;1;AGATT;;Attelwil;Station;Station;Stazione;Station;475.0;2646308.0;1235106.0;47.265233;8.050519
+4973;1;VSCHM;;Chamoson, Le Tséné;Station;Station;Stazione;Station;1530.0;2582549.0;1119380.0;46.225639;7.212458
+4974;1;VSCHC;;Chamoson / Chamosentse;Station;Station;Stazione;Station;2005.0;2578563.0;1119522.0;46.2268;7.160783
+4975;1;VSMAD;;Stausee Mattmark / Damm;Station;Station;Stazione;Station;2200.0;2640599.0;1099960.0;46.049944;7.963164
+4976;1;VSMAC;;Stausee Mattmark / Chrizegge;Station;Station;Stazione;Station;2010.0;2640339.0;1100810.0;46.057608;7.959878
+4977;1;VSZER;;Stausee Mattmark / Zermeiggern;Station;Station;Stazione;Station;1740.0;2640099.0;1103525.0;46.082044;7.957008
+4978;1;VSVOL;;Vollèges, Le Merdenson;Station;Station;Stazione;Station;1505.0;2580379.0;1106455.0;46.109311;7.184872
+4979;1;VSZIN;;Zinal, Bonnard;Station;Station;Stazione;Station;2890.0;2616774.0;1109400.0;46.135875;7.655694
+4980;1;BEBUV;;Burgdorf / Viehmarktplatz;Station;Station;Stazione;Station;539.0;2614565.0;1211436.0;47.053792;7.630333
+4981;1;BEBUE;;Burgdorf / Einschlag;Station;Station;Stazione;Station;545.0;2614450.0;1210254.0;47.043161;7.628783
+4982;1;BEBUD;;Burgdorf / Buchmatt;Station;Station;Stazione;Station;524.0;2612703.0;1212702.0;47.065217;7.605864
+5003;1;RGNOT;;Nottwil / SPZ;Station;Station;Stazione;Station;510.0;2652543.0;1221426.0;47.141722;8.131308
+5005;1;AGSTE;;Stetten;Station;Station;Stazione;Station;355.0;2665027.0;1249877.0;47.396503;8.299992
+5022;1;RGFRG;;Fribourg / Hôpital cantonal;Station;Station;Stazione;Station;700.0;2577023.0;1183414.0;46.801489;7.137644
+5023;1;RGBER;;Bern / Inselspital;Station;Station;Stazione;Station;548.0;2598924.0;1199633.0;46.947781;7.424506
+5024;1;RGSTG;;St. Gallen / Kantonsspital;Station;Station;Stazione;Station;660.0;2746993.0;1255154.0;47.430758;9.387142
+5025;1;RGBRT;;Bressaucourt;Station;Station;Stazione;Station;567.0;2569371.0;1249342.0;47.394186;7.03295
+5026;1;RGBLE;;La Blécherette ;Station;Station;Stazione;Station;621.0;2537066.0;1155460.0;46.547469;6.618075
+5031;1;SNPVTR;;Val Trupchun;Station;Station;Stazione;Station;2135.0;2802427.0;1163944.0;46.596081;10.080775
+5032;1;TIAIR;;Airolo;Station;Station;Stazione;Station;1157.0;2690021.0;1153641.0;46.528006;8.611969
+5124;1;MEE;;Meiringen;Station;Station;Stazione;Station;577.0;2652182.0;1176911.0;46.741344;8.121453
+10101;1;ZHEGG;;Egg, Sihlsee;Station;Station;Stazione;Station;890.0;2701851.0;1223450.0;47.154175;8.7817
+10102;1;VSSAB;;Saas Balen;Station;Station;Stazione;Station;1535.0;2637836.0;1110929.0;46.148778;7.928353
+10103;1;VSJEI;;Jeizinen;Station;Station;Stazione;Station;1556.0;2621858.0;1130817.0;46.328389;7.722472
+10104;1;VSBAS;;Baltschiedertal;Station;Station;Stazione;Station;1318.0;2633928.0;1132421.0;46.342317;7.879325
+10105;1;VSMAT;;Mattsand;Station;Station;Stazione;Station;1230.0;2627249.0;1110279.0;46.143439;7.791289
+10106;1;VSVER;;Vercorin;Station;Station;Stazione;Station;1650.0;2609075.0;1120732.0;46.237964;7.556281
+10107;1;VSANZ;;Anzère;Station;Station;Stazione;Station;1614.0;2597607.0;1128205.0;46.305244;7.407569
+10108;1;VSSAL;;Saleina;Station;Station;Stazione;Station;1600.0;2573290.0;1092777.0;45.986031;7.093961
+10109;1;VSCHY;;Champéry;Station;Station;Stazione;Station;1055.0;2555392.0;1112526.0;46.162733;6.861122
+10110;1;TGFRA;;Frauenfeld;Station;Station;Stazione;Station;391.0;2709513.0;1270190.0;47.573272;8.894142
+10111;1;TGKRE;;Kreuzlingen;Station;Station;Stazione;Station;400.0;2731539.0;1278848.0;47.647083;9.189364
+10113;1;TGNUS;;Nussbaumen;Station;Station;Stazione;Station;480.0;2704219.0;1275708.0;47.623753;8.825092
+10114;1;TGERM;;Ermatingen;Station;Station;Stazione;Station;415.0;2723563.0;1280979.0;47.667794;9.083831
+10115;1;TGLOM;;Lommis;Station;Station;Stazione;Station;469.0;2717574.0;1264875.0;47.524083;8.999847
+10116;1;TGDUS;;Dussnang;Station;Station;Stazione;Station;590.0;2714973.0;1254165.0;47.428239;8.962558
+10117;1;TGLAN;;Lanzenneunforn;Station;Station;Stazione;Station;575.0;2712468.0;1275918.0;47.624278;8.934858
+10118;1;TGAMR;;Amriswil;Station;Station;Stazione;Station;485.0;2741041.0;1266790.0;47.536686;9.311956
+10119;1;TGALL;;Allenwinden;Station;Station;Stazione;Station;945.0;2714226.0;1249135.0;47.383136;8.951372
+10120;1;TGRIC;;Rickenbach;Station;Station;Stazione;Station;545.0;2722081.0;1256250.0;47.445708;9.057314
+10121;1;TGDIE;;Diessenhofen;Station;Station;Stazione;Station;421.0;2698976.0;1281905.0;47.680289;8.756739
+10122;1;TGOTT;;Ottenberg;Station;Station;Stazione;Station;665.0;2727271.0;1271500.0;47.581847;9.130469
+10123;1;TGEGN;;Egnach;Station;Station;Stazione;Station;415.0;2746451.0;1266570.0;47.533522;9.383711
+10124;1;TGNOL;;Nollen;Station;Station;Stazione;Station;733.0;2726839.0;1261520.0;47.492194;9.121883
+10125;1;TGARE;;Arenenberg;Station;Station;Stazione;Station;470.0;2721759.0;1281301.0;47.671028;9.059908
+10126;1;TGWIG;;Wigoltingen;Station;Station;Stazione;Station;420.0;2719428.0;1273034.0;47.597114;9.02665
+10131;1;BOGE01;;Genf Flughafen;Station;Station;Stazione;Station;416.0;2498292.0;1121808.0;46.240017;6.119978
+10132;1;LUEMM;;Emmen;Station;Station;Stazione;Station;426.0;2666801.0;1215725.0;47.089161;8.318417
+10133;1;LUMAL;;Malters;Station;Station;Stazione;Station;496.0;2656761.0;1210150.0;47.039953;8.185497
+10134;1;LUROO;;Root;Station;Station;Stazione;Station;426.0;2672061.0;1218910.0;47.117256;8.388192
+10135;1;LUSEM;;Sempach;Station;Station;Stazione;Station;511.0;2656881.0;1219360.0;47.122781;8.188233
+10136;1;LUSUR;;Sursee;Station;Station;Stazione;Station;511.0;2649931.0;1225040.0;47.174433;8.097275
+10137;1;LUHOC;;Hochdorf;Station;Station;Stazione;Station;471.0;2663851.0;1225520.0;47.17755;8.28095
+10138;1;LULAN;;Langnau;Station;Station;Stazione;Station;471.0;2640361.0;1231200.0;47.230492;7.971592
+10139;1;LUWIL;;Willisau;Station;Station;Stazione;Station;541.0;2642651.0;1220780.0;47.136625;8.000844
+10140;1;LUWOL;;Wolhusen;Station;Station;Stazione;Station;611.0;2648091.0;1212490.0;47.061686;8.071669
+10141;1;LUSCH;;Schüpfheim;Station;Station;Stazione;Station;761.0;2644501.0;1200940.0;46.958044;8.023281
+10142;1;AXPCUR;;Curnera;Station;Station;Stazione;Station;1960.0;2697455.0;1165715.0;46.635561;8.7114
+10143;1;AXPMAP;;Mapragg;Station;Station;Stazione;Station;871.0;2755491.0;1201705.0;46.948211;9.4813
+10144;1;AXPARB;;D'Arbola;Station;Station;Stazione;Station;1158.0;2737824.0;1131541.0;46.321122;9.228269
+10145;1;AXPROG;;Rocciasca;Station;Station;Stazione;Station;957.0;2733403.0;1118465.0;46.204417;9.167142
+10146;1;AXPLIM;;Limmernsee;Station;Station;Stazione;Station;1873.0;2720211.0;1189495.0;46.845725;9.01475
+10147;1;AXPGIG;;Gigerwald;Station;Station;Stazione;Station;1338.0;2748786.0;1197725.0;46.913958;9.391953
+10148;1;AXPNAL;;Nalps;Station;Station;Stazione;Station;1950.0;2701605.0;1166225.0;46.639531;8.765703
+10149;1;AXPRUN;;Runcahez;Station;Station;Stazione;Station;1282.0;2716955.0;1171090.0;46.680775;8.967378
+10150;1;AXPMAR;;Sta. Maria;Station;Station;Stazione;Station;1915.0;2704675.0;1160604.0;46.588508;8.804514
+10152;1;AXPTAV;;Tavanasa;Station;Station;Stazione;Station;830.0;2722701.0;1178900.0;46.749983;9.044544
+10153;1;AXPKLO;;Klöntalersee;Station;Station;Stazione;Station;853.0;2718786.0;1210700.0;47.036686;9.001611
+10154;1;AXPMAT;;Mattmark (Im Lärch);Station;Station;Stazione;Station;2000.0;2640354.0;1100800.0;46.057517;7.960069
+10155;1;AXPISO;;Isola;Station;Station;Stazione;Station;1613.0;2734641.0;1145299.0;46.445503;9.190944
+10156;1;AXPMAU;;Mauvoisin;Station;Station;Stazione;Station;1844.0;2592549.0;1094600.0;46.002914;7.342461
+10157;1;AXPPAN;;Panix;Station;Station;Stazione;Station;1456.0;2727626.0;1187430.0;46.825772;9.111364
+10158;1;TIBED;;Bedretto;Station;Station;Stazione;Station;1390.0;2682250.0;1151020.0;46.505431;8.510228
+10159;1;TIBIG;;Cavergno Bignasco;Station;Station;Stazione;Station;455.0;2690100.0;1133069.0;46.342964;8.608997
+10161;1;TICVM;;Campo Vallemaggia;Station;Station;Stazione;Station;1303.0;2681580.0;1126819.0;46.287833;8.497244
+10162;1;TICAR;;Carena;Station;Station;Stazione;Station;942.0;2727231.0;1114229.0;46.167514;9.086042
+10163;1;TICHI;;Chironico;Station;Station;Stazione;Station;1460.0;2705195.0;1141434.0;46.416006;8.806933
+10164;1;TICOL;;Colla;Station;Station;Stazione;Station;1140.0;2725000.0;1106399.0;46.097511;9.055086
+10165;1;TIFUS;;Fusio;Station;Station;Stazione;Station;1300.0;2694090.0;1144380.0;46.444147;8.663111
+10166;1;TIISO;;Isone;Station;Station;Stazione;Station;810.0;2720180.0;1110319.0;46.133644;8.993778
+10167;1;TINOV;;Novaggio;Station;Station;Stazione;Station;625.0;2709959.0;1096155.0;46.007997;8.858231
+10168;1;TIOLI;;Olivone diga Luzzone;Station;Station;Stazione;Station;1617.0;2716691.0;1158210.0;46.564981;8.960653
+10169;1;TISON;;Sonogno;Station;Station;Stazione;Station;911.0;2703635.0;1133894.0;46.348433;8.784964
+10170;1;ZEZGFB;;Fänn;Station;Station;Stazione;Station;425.0;2677083.0;1218577.0;47.113694;8.454303
+10171;1;ZEZGLB;;Lissibachbrücke;Station;Station;Stazione;Station;487.0;2683762.0;1229459.0;47.210756;8.544319
+10177;1;BESCB;;Schallenberg;Station;Station;Stazione;Station;1170.0;2627275.0;1186212.0;46.826494;7.7961
+10179;1;AXPZER;;Zermeiggern;Station;Station;Stazione;Station;1740.0;2640104.0;1103515.0;46.081953;7.957072
+10182;1;WSLSCB;;Schänis Bestand;Station;Station;Stazione;Station;710.0;2723440.0;1225134.0;47.165644;9.066769
+10183;1;WSLSCF;;Schänis Freiland;Station;Station;Stazione;Station;627.0;2722926.0;1223520.0;47.151231;9.059556
+10184;1;TIGRA;;Grancia;Station;Station;Stazione;Station;310.0;2715196.0;1092724.0;45.976267;8.924986
+10186;1;MMHIR;;Hinterrhein;Station;Station;Stazione;Station;1611.0;2733907.0;1153977.0;46.523689;9.183908
+10188;1;ZEOWZT;;Zmatt;Station;Station;Stazione;Station;438.0;2665472.0;1202208.0;46.967714;8.298961
+10190;1;ZEOWSA;;Sarner Aa;Station;Station;Stazione;Station;462.0;2663093.0;1196368.0;46.915414;8.266892
+10192;1;ZEOWGN;;Giswil Nord;Station;Station;Stazione;Station;473.0;2658021.0;1188235.0;46.842722;8.199278
+10193;1;ZEOWBB;;Buchholzbrücke;Station;Station;Stazione;Station;537.0;2656843.0;1186336.0;46.825742;8.183597
+10194;1;ZEOWBR;;Brünig;Station;Station;Stazione;Station;998.0;2653564.0;1178965.0;46.759711;8.139775
+10195;1;ZENWST;;Stans;Station;Station;Stazione;Station;445.0;2670876.0;1202077.0;46.965981;8.369944
+10196;1;ZENWBR;;Beckenried;Station;Station;Stazione;Station;493.0;2680127.0;1201629.0;46.9609;8.491414
+10216;1;SOHIM;;Himmelried;Station;Station;Stazione;Station;645.0;2611905.0;1252070.0;47.419333;7.596403
+10217;1;SOMAT;;Matzendorf;Station;Station;Stazione;Station;510.0;2614150.0;1239015.0;47.301867;7.625739
+10218;1;SOERS;;Erschwil;Station;Station;Stazione;Station;583.0;2608930.0;1247760.0;47.380614;7.556894
+10219;1;TIBIC;;Biasca A2;Station;Station;Stazione;Station;293.0;2717000.0;1135124.0;46.3573;8.958858
+10232;1;BOGEAE;;Genève Aéroport Echo;Station;Station;Stazione;Station;422.0;2497434.0;1121624.0;46.238233;6.1089
+10233;1;BOGEAY;;Genève Aéroport Yankee;Station;Station;Stazione;Station;422.0;2496771.0;1121001.0;46.232528;6.100447
+10234;1;BOZHF2;;Flughafen Zürich_16.6;Station;Station;Stazione;Station;420.0;2684118.0;1256009.0;47.449486;8.554
+10235;1;BOZHF3;;Flughafen Zürich_28.7;Station;Station;Stazione;Station;420.0;2684958.0;1256845.0;47.456897;8.565297
+10236;1;BELUA;;Lüderenalp;Station;Station;Stazione;Station;1180.0;2628675.0;1205310.0;46.998225;7.81565
+10237;1;BEMBE;;Marbachegg;Station;Station;Stazione;Station;1335.0;2635550.0;1186385.0;46.827661;7.904561
+10238;1;BEMOE;;Moosegg;Station;Station;Stazione;Station;965.0;2619560.0;1199730.0;46.948364;7.695569
+10239;1;BOGLMA;;Ziegelbrücke / Marché;Station;Station;Stazione;Station;425.0;2721994.0;1222586.0;47.142997;9.047017
+10240;1;BOSGAS;;Altstätten / Isenriet;Station;Station;Stazione;Station;415.0;2761578.0;1248406.0;47.366672;9.577961
+10241;1;BOSGMU;;Murg;Station;Station;Stazione;Station;456.0;2734594.0;1219430.0;47.112172;9.212142
+10271;1;GECHE;;Chevrier;Station;Station;Stazione;Station;430.0;2506184.0;1119470.0;46.220136;6.222758
+10273;1;AGREH;;Reinach;Station;Station;Stazione;Station;516.0;2655394.0;1234929.0;47.262942;8.170553
+10274;1;AGAAB;;Aarburg;Station;Station;Stazione;Station;402.0;2634731.0;1240304.0;47.312697;7.897953
+10275;1;AGWOH;;Wohlen;Station;Station;Stazione;Station;408.0;2661500.0;1246800.0;47.369169;8.252853
+10276;1;AGWDS;;Windisch;Station;Station;Stazione;Station;332.0;2659899.0;1260036.0;47.488356;8.233433
+10277;1;AGLUP;;Lupfig;Station;Station;Stazione;Station;384.0;2658390.0;1255955.0;47.451789;8.212875
+10278;1;AGKST;;Kaisten;Station;Station;Stazione;Station;301.0;2644789.0;1266832.0;47.550678;8.033631
+10279;1;AGTGI;;Turgi;Station;Station;Stazione;Station;348.0;2662517.0;1259908.0;47.486961;8.26815
+10280;1;AGFRI;;Frick;Station;Station;Stazione;Station;337.0;2643650.0;1262700.0;47.513594;8.018094
+10285;1;SOMET;;Metzerlen;Station;Station;Stazione;Station;490.0;2601007.0;1256825.0;47.462208;7.451997
+10286;1;GEARE;;Vernier / Aïre;Station;Station;Stazione;Station;379.0;2495941.0;1117137.0;46.19765;6.090547
+10287;1;GEBAC;;Lancy / Bachet-De-Pesay;Station;Station;Stazione;Station;403.0;2499136.0;1114219.0;46.171889;6.132564
+10290;1;GECRN;;Meyrin / CERN;Station;Station;Stazione;Station;432.0;2493029.0;1121244.0;46.234133;6.051892
+10291;1;GEDDU;;Genève / David-Dufour;Station;Station;Stazione;Station;374.0;2499163.0;1117404.0;46.200539;6.132225
+10292;1;GEERM;;Genève / L'Ermitage;Station;Station;Stazione;Station;401.0;2499073.0;1122772.0;46.248808;6.129894
+10293;1;GEFOR;;Jussy / Maison de la foret;Station;Station;Stazione;Station;501.0;2511681.0;1120651.0;46.231503;6.293758
+10295;1;GELAN;;Landecy;Station;Station;Stazione;Station;488.0;2499083.0;1110931.0;46.142308;6.132586
+10296;1;GELCX;;Laconnex;Station;Station;Stazione;Station;432.0;2491422.0;1112661.0;46.156672;6.033061
+10298;1;GESAV;;Sauverny;Station;Station;Stazione;Station;454.0;2499487.0;1129387.0;46.308364;6.133844
+10299;1;BOGEVE;;Versoix;Station;Station;Stazione;Station;420.0;2500185.0;1126346.0;46.281119;6.143553
+10300;1;BOFRFE;;Fégir;Station;Station;Stazione;Station;830.0;2559371.0;1151640.0;46.514831;6.909219
+10301;1;BOFRWU;;Wünnewil;Station;Station;Stazione;Station;640.0;2587023.0;1191578.0;46.875197;7.268411
+10302;1;BOVDBR;;Arrissoules;Station;Station;Stazione;Station;633.0;2551240.0;1183917.0;46.804625;6.799856
+10303;1;BONEPC;;Pont Corcelles;Station;Station;Stazione;Station;500.0;2544020.0;1189448.0;46.853811;6.704594
+10304;1;BONEFO;;Fontainemelon;Station;Station;Stazione;Station;950.0;2557731.0;1211883.0;47.056628;6.882289
+10305;1;BOVSAV;;Avancon;Station;Station;Stazione;Station;410.0;2565744.0;1121567.0;46.244667;6.994489
+10306;1;BOVSGA;;Gamsen;Station;Station;Stazione;Station;660.0;2638800.0;1128070.0;46.302911;7.942242
+10307;1;BOSZBE;;Bernerhöhe;Station;Station;Stazione;Station;540.0;2685001.0;1211000.0;47.044578;8.557197
+10308;1;BOSGBC;;Büchel;Station;Station;Stazione;Station;450.0;2758372.0;1238054.0;47.274372;9.531881
+10309;1;BOSGOB;;Oberberg;Station;Station;Stazione;Station;680.0;2739001.0;1252000.0;47.404133;9.280261
+10310;1;BOSGWI;;Wil;Station;Station;Stazione;Station;520.0;2720001.0;1256000.0;47.443842;9.029675
+10312;1;BOVDMR;;Morges;Station;Station;Stazione;Station;380.0;2527383.0;1151513.0;46.510978;6.492456
+10313;1;BOVDSO;;Sorges;Station;Station;Stazione;Station;500.0;2532362.0;1158916.0;46.578089;6.556242
+10314;1;BOVDCX;;Chexbres;Station;Station;Stazione;Station;600.0;2548574.0;1148782.0;46.488381;6.768856
+10315;1;BOFRCH;;Chupiailles;Station;Station;Stazione;Station;860.0;2562048.0;1160979.0;46.598997;6.943333
+10316;1;BOFRLO;;Löwenberg;Station;Station;Stazione;Station;480.0;2577631.0;1198578.0;46.937914;7.144867
+10317;1;BOVDVO;;Viaduc d'Orbe;Station;Station;Stazione;Station;450.0;2532340.0;1175933.0;46.731156;6.55345
+10320;1;BOVSPD;;Pont de Drance;Station;Station;Stazione;Station;450.0;2570044.0;1109451.0;46.135883;7.051014
+10321;1;BOBLEB;;Ebenrain;Station;Station;Stazione;Station;370.0;2627160.0;1257365.0;47.466503;7.798861
+10322;1;BOURSU;;Sulzegg;Station;Station;Stazione;Station;450.0;2690201.0;1197100.0;46.918869;8.622856
+10323;1;BOURAL;;Allmend;Station;Station;Stazione;Station;450.0;2689901.0;1193900.0;46.890131;8.618283
+10324;1;BOURSC;;Schöni;Station;Station;Stazione;Station;1050.0;2688300.0;1170100.0;46.676275;8.592697
+10325;1;BOGLGA;;Gäsi;Station;Station;Stazione;Station;428.0;2727234.0;1220724.0;47.125264;9.115556
+10327;1;BOTIRE;;Revoira;Station;Station;Stazione;Station;346.0;2717582.0;1112071.0;46.149858;8.960603
+10328;1;BOTICR;;Cramosina;Station;Station;Stazione;Station;360.0;2711050.0;1138799.0;46.391364;8.882444
+10329;1;BOSGAU;;Auen;Station;Station;Stazione;Station;423.0;2761349.0;1242089.0;47.309931;9.572658
+10330;1;BOJUSU;;St. Ursanne;Station;Station;Stazione;Station;423.0;2580122.0;1246640.0;47.370294;7.175472
+10331;1;BOURTE;;Teufelsbrücke;Station;Station;Stazione;Station;1378.0;2688200.0;1166904.0;46.647542;8.590778
+10332;1;ZHHIR;;Hirzel;Station;Station;Stazione;Station;680.0;2688826.0;1230807.0;47.222217;8.611419
+10333;1;VDBAU;;Baulmes;Station;Station;Stazione;Station;585.0;2531850.0;1182916.0;46.793917;6.546003
+10334;1;VDBER;;Bercher;Station;Station;Stazione;Station;613.0;2543530.0;1171701.0;46.694128;6.700358
+10335;1;VDCHX;;Château d'Oex;Station;Station;Stazione;Station;900.0;2576150.0;1146190.0;46.466614;7.128136
+10336;1;VDCOR;;Corcelles-sur-Chavronay;Station;Station;Stazione;Station;558.0;2535880.0;1172771.0;46.703061;6.600203
+10337;1;VDCRA;;Crans-près-Céligny;Station;Station;Stazione;Station;430.0;2504874.0;1135186.0;46.361306;6.202575
+10338;1;VDCRI;;Crissier;Station;Station;Stazione;Station;476.0;2534710.0;1155835.0;46.550617;6.587306
+10339;1;VDCUL;;Cully;Station;Station;Stazione;Station;385.0;2546110.0;1149060.0;46.490689;6.736733
+10340;1;VDFEC;;Féchy;Station;Station;Stazione;Station;470.0;2518324.0;1148681.0;46.484461;6.374947
+10341;1;VDFOL;;Forel;Station;Station;Stazione;Station;684.0;2549230.0;1154035.0;46.535683;6.776822
+10342;1;VDGEN;;Genolier;Station;Station;Stazione;Station;570.0;2505689.0;1143661.0;46.43765;6.211442
+10343;1;VDGOU;;Goumoëns;Station;Station;Stazione;Station;614.0;2535460.0;1168531.0;46.664883;6.595306
+10345;1;VDLMT;;Le Mont-sur-Lausanne;Station;Station;Stazione;Station;750.0;2539440.0;1156010.0;46.552636;6.648953
+10346;1;VDLSP;;Le Sentier;Station;Station;Stazione;Station;1006.0;2508230.0;1162131.0;46.604131;6.240822
+10347;1;VDLUC;;Lucens;Station;Station;Stazione;Station;495.0;2554540.0;1172830.0;46.705131;6.844183
+10348;1;VDMOI;;Moillettaz;Station;Station;Stazione;Station;490.0;2568140.0;1199475.0;46.945597;7.020161
+10349;1;VDMOL;;Mollens;Station;Station;Stazione;Station;715.0;2517810.0;1158681.0;46.574344;6.366461
+10350;1;VDPEU;;La Peufaire;Station;Station;Stazione;Station;730.0;2570825.0;1123950.0;46.266342;7.060208
+10351;1;VDPON;;Pont;Station;Station;Stazione;Station;743.0;2554950.0;1159650.0;46.5866;6.850833
+10352;1;VDPPI;;Villeneuve, Le Pissot;Station;Station;Stazione;Station;500.0;2561790.0;1138170.0;46.393806;6.94185
+10353;1;VDREV;;Reverolle;Station;Station;Stazione;Station;595.0;2523030.0;1155006.0;46.541911;6.435161
+10354;1;VDROL;;Rolle;Station;Station;Stazione;Station;374.0;2515359.0;1145071.0;46.451622;6.336997
+10355;1;VDROM;;Romairon;Station;Station;Stazione;Station;810.0;2539210.0;1189160.0;46.8508;6.641567
+10356;1;VDSEP;;Le Sépey;Station;Station;Stazione;Station;1000.0;2570520.0;1134420.0;46.360514;7.055589
+10357;1;VDVAL;;Valeyres-sous-Montagny;Station;Station;Stazione;Station;500.0;2537240.0;1183741.0;46.801867;6.616483
+10358;1;VDVAU;;Vaulion;Station;Station;Stazione;Station;885.0;2522290.0;1172181.0;46.696311;6.422617
+10359;1;FLSAA;;Schaanwald;Station;Station;Stazione;Station;513.0;2760851.0;1230750.0;47.2081;9.562006
+10360;1;FLTRB;;Triesenberg;Station;Station;Stazione;Station;1065.0;2759703.0;1221566.0;47.1258;9.543606
+10361;1;FLTRI;;Triesen / Wang;Station;Station;Stazione;Station;1710.0;2761181.0;1217125.0;47.085508;9.561494
+10364;1;VDREN;;Rennaz;Station;Station;Stazione;Station;375.0;2560930.0;1136625.0;46.379858;6.9308
+10365;1;VDNOC;;Orny / Nozon;Station;Station;Stazione;Station;440.0;2531030.0;1170391.0;46.681169;6.537147
+10370;1;BOGRSP;;Splügen;Station;Station;Stazione;Station;1473.0;2743764.0;1156808.0;46.547106;9.313211
+10371;1;BOGRSO;;Soazza;Station;Station;Stazione;Station;569.0;2737604.0;1136185.0;46.362933;9.226789
+10372;1;BOGRSB;;San Bernardino;Station;Station;Stazione;Station;1631.0;2734345.0;1147155.0;46.462244;9.187631
+10373;1;BOGRAN;;Andeer;Station;Station;Stazione;Station;1014.0;2752596.0;1162661.0;46.597783;9.430264
+10374;1;BOGRLA;;Landquart;Station;Station;Stazione;Station;521.0;2760819.0;1204461.0;46.971722;9.552239
+10375;1;BOGRKL;;Klosters;Station;Station;Stazione;Station;1086.0;2784332.0;1195231.0;46.882625;9.857344
+10379;1;FLMAI;;Maienfeld / Guscha;Station;Station;Stazione;Station;1160.0;2758769.0;1213538.0;47.053839;9.528486
+10428;1;TGBOH;;Braunau / Oberhof;Station;Station;Stazione;Station;665.0;2723388.0;1263780.0;47.513175;9.076725
+10429;1;TGILL;;Illighausen;Station;Station;Stazione;Station;565.0;2733083.0;1274158.0;47.604594;9.208508
+10430;1;TGUSH;;Unterstammheim ;Station;Station;Stazione;Station;422.0;2700524.0;1277305.0;47.638694;8.776311
+10431;1;TGWEI;;Weinfelden;Station;Station;Stazione;Station;423.0;2723891.0;1269553.0;47.564994;9.085008
+10432;1;BOJUVC;;Viaduc des neufs Champs;Station;Station;Stazione;Station;496.0;2587389.0;1243752.0;47.344497;7.271764
+10433;1;BOJUVG;;Viaduc des Grands Combes;Station;Station;Stazione;Station;445.0;2566539.0;1259291.0;47.483528;6.994694
+10434;1;BOJUDC;;Chevenez;Station;Station;Stazione;Station;499.0;2568482.0;1250302.0;47.402778;7.021108
+10435;1;BOJUVT;;Viaduc de Tayment;Station;Station;Stazione;Station;440.0;2594013.0;1244577.0;47.352019;7.359406
+10496;1;BOGLTW;;Tiefenwinkel;Station;Station;Stazione;Station;435.0;2732616.0;1219632.0;47.114389;9.186147
+10500;1;TICAB;;Cabbio;Station;Station;Stazione;Station;612.0;2724643.0;1084026.0;45.896372;9.044553
+10513;1;BOSGFL;;Flumserberg;Station;Station;Stazione;Station;1277.0;2741074.0;1217103.0;47.089897;9.296769
+10514;1;BOSGMO;;Oberriet / Moos;Station;Station;Stazione;Station;427.0;2759569.0;1242155.0;47.310956;9.54915
+10515;1;BOSGSW;;Sennwald;Station;Station;Stazione;Station;445.0;2755871.0;1235277.0;47.249997;9.497864
+10675;1;WAR;;Wartau;Station;Station;Stazione;Station;468.0;2756873.0;1218250.0;47.096661;9.505172
+10762;1;BONESE;;Serrière;Station;Station;Stazione;Station;435.0;2559357.0;1203484.0;46.981181;6.904442
+10764;1;BOSGFR;;Freienbach;Station;Station;Stazione;Station;647.0;2758139.0;1241978.0;47.309708;9.530183
+10765;1;BOSGKR;;Kriessern;Station;Station;Stazione;Station;415.0;2764548.0;1248600.0;47.367681;9.617336
+10766;1;BOVSUE;;Rothwald / Undru Egge;Station;Station;Stazione;Station;1680.0;2646647.0;1126074.0;46.284458;8.043892
+10767;1;BOVSSI;;Simplonpass / Niwa;Station;Station;Stazione;Station;1950.0;2644947.0;1120966.0;46.238625;8.021339
+10768;1;BOTITA;;Taverne Nord;Station;Station;Stazione;Station;360.0;2715258.0;1103402.0;46.072292;8.928403
+10770;1;SOAET;;Aetigkofen;Station;Station;Stazione;Station;621.0;2601870.0;1219372.0;47.125333;7.463286
+10775;1;BOSHRH;;Schaffhausen / Rheinbrücke;Station;Station;Stazione;Station;394.0;2689100.0;1283040.0;47.691914;8.625464
+10776;1;NABBRM;;Beromünster;Station;Station;Stazione;Station;797.0;2655843.0;1226777.0;47.189583;8.175472
+10778;1;INNLUZ;;Luzern ;Station;Station;Stazione;Station;441.0;2665790.0;1210898.0;47.045844;8.3044
+10779;1;INNSWZ;;Schwyz ;Station;Station;Stazione;Station;470.0;2691912.0;1208039.0;47.017025;8.647528
+10780;1;INNZUG;;Zug ;Station;Station;Stazione;Station;420.0;2681626.0;1224641.0;47.167689;8.515253
+10781;1;INNRED;;Reiden ;Station;Station;Stazione;Station;462.0;2639561.0;1232110.0;47.238725;7.961108
+10782;1;GRGRO;;Grono;Station;Station;Stazione;Station;333.0;2731840.0;1123214.0;46.247436;9.148239
+10786;1;BOSGEG;;Eggersriet;Station;Station;Stazione;Station;823.0;2752542.0;1256371.0;47.440439;9.461083
+10787;1;BOSGGT;;Kronbühl / Galgentobel;Station;Station;Stazione;Station;660.0;2747812.0;1256966.0;47.446867;9.398594
+10788;1;BOSGOS;;Obersteinach;Station;Station;Stazione;Station;420.0;2750217.0;1262201.0;47.493392;9.432233
+10789;1;TIPIO;;Quinto / Piora;Station;Station;Stazione;Station;1960.0;2697966.0;1155861.0;46.546856;8.715978
+10790;1;BOBELH;;La Heutte;Station;Station;Stazione;Station;600.0;2584148.0;1226259.0;47.187086;7.229486
+10791;1;BOBEPP;;Pierre Pertuis;Station;Station;Stazione;Station;770.0;2581700.0;1229251.0;47.213936;7.197069
+10792;1;AGSUA;;Schupfart;Station;Station;Stazione;Station;482.0;2639303.0;1263434.0;47.520472;7.960453
+10793;1;AGAAR;;Aarau;Station;Station;Stazione;Station;398.0;2646141.0;1248741.0;47.387881;8.049717
+10794;1;GRCHB;;Chur / Bahnhof RhB;Station;Station;Stazione;Station;595.0;2759646.0;1191105.0;46.851908;9.532144
+10795;1;URANT;;Andermatt / ARA;Station;Station;Stazione;Station;1435.0;2688200.0;1166290.0;46.642019;8.590658
+10796;1;URRET;;Realp / Tiefenbach;Station;Station;Stazione;Station;2119.0;2678390.0;1160750.0;46.593414;8.461597
+10797;1;URREE;;Realp / Ebnen;Station;Station;Stazione;Station;1840.0;2680555.0;1158364.0;46.571694;8.489431
+10798;1;URBUE;;Bürglen / Selez;Station;Station;Stazione;Station;1736.0;2695011.0;1196110.0;46.909297;8.685786
+10799;1;URREA;;Realp / Bahnhof DFB;Station;Station;Stazione;Station;1553.0;2681453.0;1160923.0;46.594603;8.501594
+10802;1;AGSIN;;Sins;Station;Station;Stazione;Station;397.0;2672912.0;1228032.0;47.199208;8.400881
+10877;1;ZHOPB;;Opfikon / Balsberg;Station;Station;Stazione;Station;430.0;2685352.0;1254830.0;47.438725;8.570133
+10878;1;ZHWIV;;Winterthur / Veltheim;Station;Station;Stazione;Station;437.0;2696558.0;1262724.0;47.508164;8.720369
+10879;1;SGSTU;;St. Gallen / Stuelegg;Station;Station;Stazione;Station;915.0;2747606.0;1252495.0;47.406714;9.394386
+10880;1;SGBLU;;St. Gallen / Blumenbergplatz;Station;Station;Stazione;Station;675.0;2746012.0;1254720.0;47.427075;9.374003
+10881;1;ZHSCH;;Zürich / Schimmelstrasse;Station;Station;Stazione;Station;413.0;2681942.0;1247245.0;47.370947;8.523544
+10882;1;ZHSTA;;Zürich / Stampfenbachstrasse;Station;Station;Stazione;Station;442.0;2683146.0;1249020.0;47.386758;8.539811
+10883;1;ZHROS;;Zürich / Rosengartenstrasse;Station;Station;Stazione;Station;433.0;2682100.0;1249940.0;47.395161;8.526128
+10884;1;GLFEU;;Glarus / Feuerwehrstützpunkt;Station;Station;Stazione;Station;493.0;2723399.0;1212289.0;47.050136;9.062728
+10885;1;ZHWAL;;Wald / Höhenklinik;Station;Station;Stazione;Station;911.0;2713778.0;1237406.0;47.277739;8.942469
+10887;1;NEBEV;;Bevaix;Station;Station;Stazione;Station;494.0;2553241.0;1198441.0;46.935417;6.824578
+10888;1;NECER;;Cernier;Station;Station;Stazione;Station;777.0;2559710.0;1211909.0;47.056983;6.908333
+10889;1;NELSE;;La Sagne;Station;Station;Stazione;Station;1015.0;2551005.0;1209287.0;47.032814;6.794044
+10890;1;NECOU;;Couvet;Station;Station;Stazione;Station;728.0;2540601.0;1198348.0;46.933569;6.658606
+10891;1;NELOC;;Le Locle;Station;Station;Stazione;Station;931.0;2548581.0;1212843.0;47.064606;6.76175
+10893;1;VSGIE;;Choëx / Les Giettes;Station;Station;Stazione;Station;1152.0;2563266.0;1119297.0;46.224117;6.962539
+10894;1;VSMAS;;Massongex;Station;Station;Stazione;Station;398.0;2564940.0;1121275.0;46.241997;6.984086
+10895;1;VSEGG;;Eggerberg;Station;Station;Stazione;Station;844.0;2634047.0;1128450.0;46.306589;7.880581
+10896;1;VSBRB;;Brig / Brigerbad;Station;Station;Stazione;Station;652.0;2636790.0;1127555.0;46.298392;7.916114
+10897;1;BSBAS;;Basel / St. Johann;Station;Station;Stazione;Station;258.0;2610795.0;1268366.0;47.565908;7.582089
+10899;1;BLSIS;;Sissach;Station;Station;Stazione;Station;371.0;2628416.0;1257193.0;47.464903;7.815511
+10901;1;BLMUZ;;Muttenz / Schweizerhalle;Station;Station;Stazione;Station;281.0;2616776.0;1264491.0;47.530933;7.661406
+10914;1;WSLUIB;;Uitikon Bestand;Station;Station;Stazione;Station;543.0;2676733.0;1246286.0;47.36295;8.454414
+10915;1;WSLUIF;;Uitikon Freiland;Station;Station;Stazione;Station;545.0;2676765.0;1246211.0;47.362269;8.454831
+10916;1;WSLHOB;;Hölstein Bestand;Station;Station;Stazione;Station;530.0;2625701.0;1254400.0;47.439894;7.779342
+10919;1;WSLLAE;;Lägern Turm;Station;Station;Stazione;Station;689.0;2669778.0;1259028.0;47.478314;8.364353
+10923;1;TILAV;;Lavertezzo;Station;Station;Stazione;Station;635.0;2707125.0;1124614.0;46.264417;8.828158
+10924;1;BOGRGI;;Pian San Giacomo;Station;Station;Stazione;Station;1216.0;2737391.0;1143079.0;46.424978;9.226064
+10925;1;BOGRCR;;Crestawald;Station;Station;Stazione;Station;1225.0;2751591.0;1160105.0;46.575022;9.416311
+10926;1;BOGRRE;;Reichenau;Station;Station;Stazione;Station;600.0;2750781.0;1185800.0;46.806272;9.414192
+10927;1;BOGRKU;;Küblis;Station;Station;Stazione;Station;785.0;2776616.0;1198780.0;46.916631;9.757533
+10950;1;KSHIG;;Alt St. Johann / Hintergräppelen;Station;Station;Stazione;Station;1290.0;2739324.0;1230161.0;47.207692;9.277758
+10951;1;KSSMS;;Brülisau / Sämtisersee;Station;Station;Stazione;Station;1214.0;2752213.0;1237354.0;47.269528;9.450261
+10952;1;KSCDA;;La Chaux-d'Abel;Station;Station;Stazione;Station;998.0;2562693.0;1225234.0;47.177008;6.946494
+10954;1;RGWIN;;Winterthur;Station;Station;Stazione;Station;444.0;2697156.0;1262605.0;47.507006;8.728281
+10955;1;AGSUL;;Sulz;Station;Station;Stazione;Station;352.0;2649607.0;1266007.0;47.542914;8.097542
+19992;1;RGZUE;;Zürich / Universitätsspital;Station;Station;Stazione;Station;446.0;2684018.0;1247938.0;47.376917;8.551156
+19999;1;WNSPLA;;Champéry / Planachaux;Station;Station;Stazione;Station;1943.0;2553795.0;1114135.0;46.177097;6.840297
+20221;1;TIGAN;;Gambarogno / Alpe di Neggia;Station;Station;Stazione;Station;1395.0;2708764.0;1107528.0;46.110478;8.845436
+20223;1;AGZOF;;Zofingen;Station;Station;Stazione;Station;444.0;2638608.0;1237315.0;47.285597;7.948975
+20391;1;FLTRL;;Triesen / Lawena;Station;Station;Stazione;Station;1532.0;2761007.0;1215114.0;47.067469;9.558494
+20429;1;TISOV;;Sonvico;Station;Station;Stazione;Station;578.0;2719576.0;1102086.0;46.059706;8.983864
+20430;1;BOGRCA;;Thusis / Calabriabrücke;Station;Station;Stazione;Station;859.0;2758180.0;1172613.0;46.685978;9.506539
+20431;1;BOGRSI;;Silvaplana;Station;Station;Stazione;Station;1916.0;2780955.0;1148715.0;46.465311;9.794725
+20445;1;GEESS;;Dardagny / Essertines ;Station;Station;Stazione;Station;458.0;2487827.0;1118121.0;46.205194;5.985217
+20466;1;BOBEKA;;Kandersteg / Bühl;Station;Station;Stazione;Station;1129.0;2618410.0;1151254.0;46.512336;7.678514
+20467;1;BOBEKV;;Kandersteg / Autoverlad;Station;Station;Stazione;Station;1177.0;2618072.0;1150155.0;46.502458;7.674067
+20468;1;BOBEDE;;Deisswil;Station;Station;Stazione;Station;524.0;2600633.0;1209143.0;47.033322;7.446964
+20469;1;BOBEVB;;Schüpfen / Viadukt Bundkofen;Station;Station;Stazione;Station;495.0;2593822.0;1210857.0;47.048711;7.357336
+20470;1;BOBERB;;Rubigen;Station;Station;Stazione;Station;520.0;2608367.0;1190694.0;46.867319;7.548375
+20471;1;BOBEBO;;Bönigen;Station;Station;Stazione;Station;599.0;2636327.0;1170712.0;46.686636;7.913497
+20472;1;BOBEBR;;Brienz;Station;Station;Stazione;Station;573.0;2646678.0;1176574.0;46.738722;8.049394
+20473;1;BOBEBJ;;Bienne / Boujean;Station;Station;Stazione;Station;436.0;2588323.0;1222910.0;47.157053;7.284658
+20474;1;BOBE30;;Colombier / Viaduc;Station;Station;Stazione;Station;433.0;2556690.0;1201730.0;46.965231;6.869558
+20475;1;BOBEBP;;Brünigpass;Station;Station;Stazione;Station;1008.0;2653337.0;1178598.0;46.756431;8.136756
+20476;1;BOSHKE;;Thayngen / Kesslerloch;Station;Station;Stazione;Station;443.0;2694375.0;1289003.0;47.744794;8.696989
+20477;1;BOSHSB;;Schaffhausen / Schweizersbild;Station;Station;Stazione;Station;469.0;2689946.0;1286579.0;47.723622;8.63745
+20585;1;GRSTR;;St. Moritz;Station;Station;Stazione;Station;1772.0;2784052.0;1151197.0;46.486783;9.836011
+20627;1;ZGGRE;;Greppen;Station;Station;Stazione;Station;435.0;2675282.0;1212747.0;47.061467;8.429608
+20628;1;ZGART;;Arth;Station;Station;Stazione;Station;417.0;2682536.0;1214618.0;47.077431;8.525425
+20629;1;ZGZUG;;Zug;Station;Station;Stazione;Station;418.0;2681015.0;1225340.0;47.174053;8.507322
+20632;1;BOGRBI;;Bivio;Station;Station;Stazione;Station;1801.0;2770404.0;1148166.0;46.463142;9.657222
+20634;1;BOBEBW;;Brienzwiler;Station;Station;Stazione;Station;572.0;2649398.0;1177213.0;46.744275;8.085053
+20635;1;AGWEG;;Wildegg;Station;Station;Stazione;Station;353.0;2654712.0;1252140.0;47.417794;8.163644
+20636;1;KSSGS;;Gündlischwand / Sägistalsee;Station;Station;Stazione;Station;1938.0;2641297.0;1170089.0;46.680744;7.978406
+20805;1;VSCHA;;Chanrion;Station;Station;Stazione;Station;2473.0;2595498.0;1087533.0;45.939369;7.380592
+20823;1;AGBBA;;Baden;Station;Station;Stazione;Station;396.0;2665320.0;1258000.0;47.469528;8.305061
+20843;1;ZELUAD;;Adligenswil;Station;Station;Stazione;Station;546.0;2670983.0;1213646.0;47.070028;8.373167
+20844;1;ZELUAL;;Altbüron;Station;Station;Stazione;Station;518.0;2632265.0;1226857.0;47.191872;7.864381
+20846;1;ZENWBU;;Buochs;Station;Station;Stazione;Station;495.0;2674986.0;1202681.0;46.970964;8.42405
+20847;1;ZELUES;;Ebersecken;Station;Station;Stazione;Station;507.0;2639571.0;1225260.0;47.177111;7.960644
+20848;1;ZELUEI;;Eich;Station;Station;Stazione;Station;508.0;2653674.0;1223824.0;47.1632;8.146506
+20849;1;ZELUHI;;Flühli / Hirsegg;Station;Station;Stazione;Station;1009.0;2643862.0;1188985.0;46.850553;8.013742
+20850;1;ZELUGU;;Gunzwil;Station;Station;Stazione;Station;678.0;2654365.0;1227026.0;47.191944;8.156006
+20851;1;ZELUTA;;Hildisrieden / Traselingen;Station;Station;Stazione;Station;675.0;2661588.0;1222862.0;47.153858;8.250739
+20852;1;ZELUIN;;Inwil;Station;Station;Stazione;Station;425.0;2671030.0;1219578.0;47.123375;8.374717
+20853;1;ZELULU;;Luthern;Station;Station;Stazione;Station;750.0;2636438.0;1213176.0;47.0686;7.918342
+20854;1;ZELURA;;Malters / Ränggloch;Station;Station;Stazione;Station;503.0;2660785.0;1210367.0;47.041547;8.238472
+20855;1;ZEZGRU;;Rotkreuz / Rütihof;Station;Station;Stazione;Station;428.0;2675012.0;1222538.0;47.149561;8.427678
+20856;1;ZELUSL;;Schlierbach;Station;Station;Stazione;Station;685.0;2650784.0;1230425.0;47.222803;8.109136
+20857;1;ZELUSZ;;Schwarzenbach;Station;Station;Stazione;Station;659.0;2658071.0;1230580.0;47.223594;8.205361
+20858;1;BOVSTP;;Sembrancher / Trappistes;Station;Station;Stazione;Station;690.0;2576259.0;1103091.0;46.078917;7.131753
+20859;1;BOVSDU;;Orsières  / La Douay;Station;Station;Stazione;Station;800.0;2577631.0;1100319.0;46.054028;7.149619
+20860;1;BOVSSP;;Bourg-St-Pierre;Station;Station;Stazione;Station;1680.0;2582235.0;1088343.0;45.946436;7.209556
+20861;1;BOVSGP;;Gampel;Station;Station;Stazione;Station;630.0;2623608.0;1128266.0;46.305383;7.745072
+20862;1;BOVSMI;;Goppenstein / Mittal;Station;Station;Stazione;Station;1030.0;2624312.0;1132499.0;46.343436;7.754431
+20863;1;BOSGFE;;Henau / Felsegg;Station;Station;Stazione;Station;511.0;2726677.0;1258067.0;47.461181;9.118756
+20864;1;BOSGAN;;Ganterschwil / Anzenwil;Station;Station;Stazione;Station;598.0;2727130.0;1248407.0;47.374228;9.122014
+20865;1;BOSGES;;Eschenbach;Station;Station;Stazione;Station;507.0;2709808.0;1233407.0;47.242447;8.889031
+20866;1;BOSGER;;Ernetschwil;Station;Station;Stazione;Station;571.0;2718043.0;1233312.0;47.240175;8.99775
+20867;1;BOSGAM;;Amden;Station;Station;Stazione;Station;894.0;2728927.0;1223488.0;47.149794;9.138656
+20874;1;KSMIB;;Alt St. Johann / Mittelberg;Station;Station;Stazione;Station;1365.0;2739705.0;1230261.0;47.208514;9.282822
+20875;1;TIAGE;;Dalpe / Alpe Géra;Station;Station;Stazione;Station;1396.0;2702386.0;1145932.0;46.456894;8.771394
+20876;1;ZHHEU;;Zürich / Heubeeribüel;Station;Station;Stazione;Station;615.0;2685136.0;1248465.0;47.381514;8.566058
+22888;1;AGULH;;Unterlunkhofen;Station;Station;Stazione;Station;383.0;2670919.0;1241189.0;47.317758;8.376656
+22909;1;LUVIT;;Vitznau / Hinterbergen;Station;Station;Stazione;Station;1114.0;2681055.0;1207638.0;47.014833;8.504678
+22913;1;TIPAR;;Lumino / Parusciana;Station;Station;Stazione;Station;1265.0;2724674.0;1122519.0;46.24255;9.055161
+22937;1;MLJ;;Le Moléson / Les Joux;Station;Station;Stazione;Station;1275.0;2567625.0;1156739.0;46.561147;7.016419
+22939;1;AGWET;;Wettingen;Station;Station;Stazione;Station;385.0;2666155.0;1256761.0;47.458303;8.31595
+22940;1;AMAES;;Aesch, BL;Station;Station;Stazione;Station;382.0;2610298.0;1257351.0;47.466853;7.575222
+22941;1;AMAIG;;Aigle;Station;Station;Stazione;Station;442.0;2564630.0;1129341.0;46.314536;6.97945
+22942;1;AMANI;;Anières;Station;Station;Stazione;Station;412.0;2506326.0;1125278.0;46.272394;6.223428
+22943;1;AMANT;;Antagnes;Station;Station;Stazione;Station;490.0;2567092.0;1124859.0;46.274344;7.011728
+22944;1;AMARN;;Arnex-sur-Orbe;Station;Station;Stazione;Station;500.0;2530705.0;1172751.0;46.702369;6.532547
+22945;1;AMART;;Arth;Station;Station;Stazione;Station;475.0;2683407.0;1213546.0;47.067681;8.536697
+22946;1;AMAUB;;Aubonne;Station;Station;Stazione;Station;430.0;2520391.0;1148202.0;46.480406;6.401939
+22947;1;AMAUV;;Auvernier;Station;Station;Stazione;Station;444.0;2557365.0;1203025.0;46.976922;6.878308
+22948;1;AMBAA;;Baar;Station;Station;Stazione;Station;441.0;2683120.0;1229037.0;47.207042;8.535769
+22949;1;AMRAG;;Bad Ragaz;Station;Station;Stazione;Station;493.0;2756020.0;1210604.0;47.028111;9.491308
+22950;1;AMBEG;;Begnins;Station;Station;Stazione;Station;562.0;2509462.0;1144399.0;46.444811;6.260381
+22951;1;AMBER;;Berg, SG;Station;Station;Stazione;Station;431.0;2748884.0;1262282.0;47.494428;9.414583
+22952;1;AMBEO;;Berneck / Obstbau;Station;Station;Stazione;Station;442.0;2764574.0;1255563.0;47.430281;9.620239
+22953;1;AMBEW;;Berneck / Weinbau;Station;Station;Stazione;Station;404.0;2764543.0;1255592.0;47.430547;9.619839
+22954;1;AMBEN;;Bernex;Station;Station;Stazione;Station;480.0;2493898.0;1114056.0;46.169617;6.064783
+22955;1;AMBES;;Besazio;Station;Station;Stazione;Station;430.0;2717777.0;1081055.0;45.870878;8.955369
+22956;1;AMBEL;;Bex / Le Chable;Station;Station;Stazione;Station;520.0;2567519.0;1122703.0;46.254972;7.017419
+22957;1;AMBEX;;Bex / Tutine;Station;Station;Stazione;Station;418.0;2565256.0;1123836.0;46.26505;6.987989
+22958;1;AMBIA;;Biasca;Station;Station;Stazione;Station;310.0;2717329.0;1136025.0;46.365342;8.963353
+22959;1;AMBIE;;Biel-Benken, BL;Station;Station;Stazione;Station;388.0;2605297.0;1262266.0;47.511119;7.508953
+22960;1;AMBIR;;Birmenstorf, AG;Station;Station;Stazione;Station;470.0;2661529.0;1257623.0;47.466503;8.254728
+22961;1;AMBLO;;Blonay;Station;Station;Stazione;Station;482.0;2557468.0;1145365.0;46.458264;6.885006
+22962;1;AMBOU;;Bourg-en-Lavaux;Station;Station;Stazione;Station;519.0;2544528.0;1149600.0;46.495414;6.716069
+22963;1;AMBRU;;Bruson;Station;Station;Stazione;Station;1085.0;2583657.0;1100920.0;46.059608;7.227458
+22964;1;AMBUC;;Buchrain;Station;Station;Stazione;Station;450.0;2669898.0;1216875.0;47.099186;8.359381
+22965;1;AMBUR;;Burtigny;Station;Station;Stazione;Station;732.0;2510214.0;1146085.0;46.460078;6.269839
+22966;1;AMCAD;;Cademario;Station;Station;Stazione;Station;398.0;2713219.0;1097355.0;46.018253;8.900594
+22967;1;AMCAM;;Camorino;Station;Station;Stazione;Station;335.0;2721462.0;1113845.0;46.165125;9.011272
+22968;1;AMCAZ;;Cazis;Station;Station;Stazione;Station;648.0;2752271.0;1177895.0;46.73485;9.431078
+22969;1;AMCHL;;Chalais;Station;Station;Stazione;Station;610.0;2604876.0;1123317.0;46.261261;7.501878
+22970;1;AMCHZ;;Cham;Station;Station;Stazione;Station;441.0;2677762.0;1226879.0;47.188286;8.464683
+22971;1;AMCHM;;Chamoson;Station;Station;Stazione;Station;535.0;2584853.0;1116788.0;46.202375;7.2424
+22972;1;AMCHA;;Champagne;Station;Station;Stazione;Station;490.0;2540536.0;1187689.0;46.837683;6.659147
+22973;1;AMCHD;;Chardonne;Station;Station;Stazione;Station;442.0;2551686.0;1147080.0;46.4733;6.809567
+22974;1;AMCHR;;Charrat;Station;Station;Stazione;Station;460.0;2575913.0;1108069.0;46.123683;7.127025
+22975;1;AMCHN;;Chateauneuf;Station;Station;Stazione;Station;485.0;2590638.0;1118823.0;46.220786;7.317306
+22976;1;AMDEZ;;Chexbres / Le Dézaley;Station;Station;Stazione;Station;420.0;2548461.0;1147694.0;46.478583;6.767511
+22977;1;AMCHI;;Chiasso;Station;Station;Stazione;Station;203.0;2721988.0;1075898.0;45.823753;9.008256
+22978;1;AMCOL;;Coldrerio / Mezzana;Station;Station;Stazione;Station;340.0;2721051.0;1079168.0;45.853331;8.997039
+22980;1;AMCON;;Concise;Station;Station;Stazione;Station;441.0;2545911.0;1189802.0;46.85715;6.72935
+22981;1;AMCFO;;Conthey / Les Fougères;Station;Station;Stazione;Station;480.0;2589732.0;1117795.0;46.211528;7.305586
+22982;1;AMCOR;;Cortaillod;Station;Station;Stazione;Station;535.0;2554301.0;1198257.0;46.933831;6.838519
+22983;1;AMCOT;;Corteglia;Station;Station;Stazione;Station;460.0;2720537.0;1080091.0;45.861722;8.990658
+22984;1;AMCOU;;Courtételle / Courtemelon;Station;Station;Stazione;Station;450.0;2591075.0;1244800.0;47.353989;7.320511
+22985;1;AMCRE;;Cressier, NE;Station;Station;Stazione;Station;440.0;2569714.0;1211429.0;47.053194;7.040039
+22986;1;AMCUG;;Cugnasco;Station;Station;Stazione;Station;212.0;2714115.0;1114492.0;46.172228;8.916328
+22987;1;AMDAR;;Dardagny;Station;Station;Stazione;Station;488.0;2487460.0;1116661.0;46.192003;5.980814
+22988;1;AMDEL;;Delley;Station;Station;Stazione;Station;495.0;2564135.0;1196307.0;46.916894;6.967808
+22989;1;AMDET;;Dettighofen;Station;Station;Stazione;Station;505.0;2713621.0;1275455.0;47.619919;8.950075
+22990;1;AMDOZ;;Dozwil;Station;Station;Stazione;Station;460.0;2741391.0;1270339.0;47.568525;9.317736
+22991;1;AMDUD;;Düdingen;Station;Station;Stazione;Station;655.0;2582146.0;1186418.0;46.828667;7.204639
+22992;1;AMELL;;Ellighausen;Station;Station;Stazione;Station;514.0;2727629.0;1274930.0;47.612622;9.136214
+22993;1;AMEND;;Endingen;Station;Station;Stazione;Station;420.0;2664890.0;1265177.0;47.534117;8.300403
+22994;1;AMETO;;Etoy;Station;Station;Stazione;Station;424.0;2521723.0;1148080.0;46.479464;6.419303
+22995;1;AMETT;;Ettingen;Station;Station;Stazione;Station;360.0;2608837.0;1258735.0;47.479322;7.555872
+22996;1;AMFLA;;Fläsch;Station;Station;Stazione;Station;510.0;2757361.0;1210894.0;47.0304;9.509044
+22997;1;AMFLW;;Flawil;Station;Station;Stazione;Station;621.0;2731971.0;1253488.0;47.418964;9.187594
+22998;1;AMFOU;;Founex;Station;Station;Stazione;Station;408.0;2503903.0;1132349.0;46.335653;6.190542
+22999;1;AMFRI;;Frick;Station;Station;Stazione;Station;390.0;2644256.0;1263222.0;47.518247;8.026192
+23000;1;AMFRU;;Frümsen;Station;Station;Stazione;Station;456.0;2753363.0;1234470.0;47.243331;9.464475
+23001;1;AMFUB;;Fully / Branson;Station;Station;Stazione;Station;478.0;2573500.0;1108942.0;46.131447;7.095758
+23002;1;AMFUL;;Fully / Lettaz;Station;Station;Stazione;Station;459.0;2574883.0;1108688.0;46.129214;7.113667
+23003;1;AMGEL;;Gelfingen;Station;Station;Stazione;Station;541.0;2663646.0;1228590.0;47.205183;8.278683
+23004;1;AMGIO;;Giornico;Station;Station;Stazione;Station;390.0;2710717.0;1139359.0;46.39645;8.878244
+23005;1;AMGOR;;Gorgier;Station;Station;Stazione;Station;472.0;2550711.0;1195299.0;46.906967;6.791697
+23006;1;AMGOU;;Goumoens;Station;Station;Stazione;Station;610.0;2535984.0;1167555.0;46.656158;6.602292
+23007;1;AMGRA;;Grabs;Station;Station;Stazione;Station;469.0;2751906.0;1229175.0;47.196056;9.44345
+23008;1;AMGRN;;Gränichen;Station;Station;Stazione;Station;469.0;2651263.0;1243349.0;47.339006;8.116936
+23009;1;AMGRI;;Grimisuat;Station;Station;Stazione;Station;838.0;2595474.0;1122402.0;46.253033;7.379944
+23011;1;AMGUT;;Güttingen;Station;Station;Stazione;Station;437.0;2738466.0;1273865.0;47.60085;9.279975
+23012;1;AMHAG;;Häggenschwil;Station;Station;Stazione;Station;561.0;2743440.0;1262283.0;47.495647;9.342361
+23013;1;AMHLL;;Hallau;Station;Station;Stazione;Station;425.0;2676266.0;1283808.0;47.700439;8.454664
+23014;1;AMHER;;Herisau;Station;Station;Stazione;Station;783.0;2741616.0;1250960.0;47.394231;9.314569
+23015;1;AMHOH;;Hohenrain;Station;Station;Stazione;Station;610.0;2666816.0;1226294.0;47.184219;8.320181
+23016;1;AMHUE;;Hünenberg;Station;Station;Stazione;Station;451.0;2675652.0;1225411.0;47.175328;8.436597
+23017;1;AMINS;;Ins;Station;Station;Stazione;Station;450.0;2575855.0;1205292.0;46.998244;7.121189
+23018;1;AMJEN;;Jenins;Station;Station;Stazione;Station;560.0;2760664.0;1207130.0;46.995764;9.551147
+23019;1;AMJON;;Jona;Station;Station;Stazione;Station;408.0;2706401.0;1230787.0;47.219444;8.843419
+23020;1;AMKOT;;Kottwil;Station;Station;Stazione;Station;594.0;2646922.0;1223987.0;47.165181;8.057481
+23021;1;AMKRI;;Kriessern;Station;Station;Stazione;Station;415.0;2763095.0;1247095.0;47.354514;9.597556
+23022;1;AMKUN;;Künten;Station;Station;Stazione;Station;447.0;2667054.0;1250099.0;47.398297;8.326872
+23023;1;AMKUS;;Küssnacht am Rigi;Station;Station;Stazione;Station;523.0;2675823.0;1213473.0;47.067936;8.43685
+23024;1;AMLNV;;La Neuveville;Station;Station;Stazione;Station;460.0;2574989.0;1213505.0;47.072089;7.10935
+23025;1;AMLAP;;La Plaine;Station;Station;Stazione;Station;360.0;2489449.0;1115611.0;46.182886;6.006822
+23026;1;AMLTP;;La Tour-de-Peilz;Station;Station;Stazione;Station;430.0;2557240.0;1144720.0;46.452447;6.882097
+23027;1;AMLAN;;Landquart;Station;Station;Stazione;Station;525.0;2761696.0;1203669.0;46.964392;9.563478
+23028;1;AMAMC;;Le Chenit / Combe des Amburnex;Station;Station;Stazione;Station;1285.0;2506345.0;1154525.0;46.535461;6.217772
+23029;1;AMAMB;;Le Chenit / Les Amburnex;Station;Station;Stazione;Station;1321.0;2506231.0;1154705.0;46.537064;6.21625
+23030;1;AMLEN;;Lens / Flanthey;Station;Station;Stazione;Station;615.0;2600386.0;1123496.0;46.262889;7.443644
+23031;1;AMLEU;;Leuggern;Station;Station;Stazione;Station;397.0;2658372.0;1268450.0;47.564164;8.214275
+23032;1;AMLEK;;Leuk;Station;Station;Stazione;Station;690.0;2614395.0;1129616.0;46.317789;7.625528
+23033;1;AMLEY;;Leytron;Station;Station;Stazione;Station;505.0;2583127.0;1114980.0;46.186072;7.220103
+23034;1;AMLIE;;Liebensberg;Station;Station;Stazione;Station;535.0;2705322.0;1265742.0;47.533961;8.8374
+23035;1;AMLIN;;Lindau;Station;Station;Stazione;Station;551.0;2693651.0;1255762.0;47.445981;8.680331
+23036;1;AMLUL;;Lullier;Station;Station;Stazione;Station;454.0;2508629.0;1119650.0;46.222092;6.254403
+23037;1;AMLUY;;Lully;Station;Station;Stazione;Station;435.0;2494823.0;1113793.0;46.167397;6.076817
+23038;1;AMLUP;;Lupfig;Station;Station;Stazione;Station;390.0;2657298.0;1255195.0;47.44505;8.1983
+23039;1;AMMAI;;Maienfeld;Station;Station;Stazione;Station;535.0;2758621.0;1209060.0;47.013611;9.524972
+23040;1;AMMAO;;Malans / Obstbau;Station;Station;Stazione;Station;550.0;2762666.0;1205435.0;46.980036;9.576853
+23041;1;AMMAW;;Malans / Weinbau;Station;Station;Stazione;Station;550.0;2762668.0;1205450.0;46.980169;9.576883
+23042;1;AMMVA;;Malvaglia;Station;Station;Stazione;Station;375.0;2718340.0;1141150.0;46.411258;8.977794
+23043;1;AMMAM;;Mammern;Station;Station;Stazione;Station;410.0;2710869.0;1277574.0;47.639444;8.914006
+23044;1;AMMAR;;Marcelin;Station;Station;Stazione;Station;436.0;2526738.0;1152462.0;46.519447;6.483908
+23045;1;AMMAB;;Martigny / Belluart;Station;Station;Stazione;Station;458.0;2570866.0;1107451.0;46.117925;7.061772
+23046;1;AMMAC;;Martigny / Combe;Station;Station;Stazione;Station;608.0;2570449.0;1104892.0;46.094889;7.056539
+23047;1;AMMEG;;Meggen;Station;Station;Stazione;Station;514.0;2672725.0;1212403.0;47.058658;8.395897
+23048;1;AMMEI;;Meinier;Station;Station;Stazione;Station;436.0;2506263.0;1122125.0;46.244028;6.223244
+23049;1;AMMSR;;Mont-sur-Rolle;Station;Station;Stazione;Station;460.0;2514422.0;1146645.0;46.465664;6.324506
+23050;1;AMMOU;;Moudon;Station;Station;Stazione;Station;565.0;2551553.0;1169855.0;46.678158;6.805444
+23051;1;AMMUR;;Muri;Station;Station;Stazione;Station;460.0;2667309.0;1235775.0;47.269444;8.3281
+23052;1;AMNEU;;Neukirch-Egnach;Station;Station;Stazione;Station;447.0;2745127.0;1265538.0;47.524542;9.365803
+23053;1;AMNOF;;Noflen;Station;Station;Stazione;Station;630.0;2608302.0;1183778.0;46.805108;7.547397
+23054;1;AMCGI;;Nyon / Changins;Station;Station;Stazione;Station;440.0;2507099.0;1139254.0;46.398211;6.230664
+23055;1;AMOFL;;Oberflachs;Station;Station;Stazione;Station;423.0;2651965.0;1255141.0;47.445006;8.127592
+23056;1;AMOKI;;Oberkirch;Station;Station;Stazione;Station;509.0;2651664.0;1222905.0;47.155094;8.119894
+23057;1;AMOBF;;Obfelden;Station;Station;Stazione;Station;418.0;2673673.0;1235712.0;47.268197;8.412181
+23058;1;AMOES;;Oeschberg;Station;Station;Stazione;Station;483.0;2613152.0;1219716.0;47.128297;7.611975
+23059;1;AMOLS;;Olsberg;Station;Station;Stazione;Station;385.0;2625792.0;1263784.0;47.524286;7.781094
+23060;1;AMOPH;;Opfershofen;Station;Station;Stazione;Station;448.0;2730499.0;1270227.0;47.569772;9.172994
+23061;1;AMOTE;;Otelfingen;Station;Station;Stazione;Station;471.0;2672689.0;1257258.0;47.462083;8.402675
+23062;1;AMPEI;;Peissy;Station;Station;Stazione;Station;450.0;2489974.0;1118093.0;46.205297;6.013036
+23063;1;AMPER;;Perroy;Station;Station;Stazione;Station;395.0;2516522.0;1146572.0;46.465272;6.351856
+23064;1;AMPOM;;Pomy;Station;Station;Stazione;Station;563.0;2541558.0;1178819.0;46.757989;6.673675
+23065;1;AMPRA;;Praz;Station;Station;Stazione;Station;460.0;2573716.0;1200313.0;46.953378;7.093353
+23066;1;AMPUY;;Pully;Station;Station;Stazione;Station;458.0;2540821.0;1151512.0;46.512294;6.667542
+23067;1;AMRAN;;Rances;Station;Station;Stazione;Station;515.0;2530598.0;1178865.0;46.757353;6.530222
+23068;1;AMREM;;Remigen;Station;Station;Stazione;Station;400.0;2656659.0;1262516.0;47.510947;8.190758
+23069;1;AMRID;;Riddes;Station;Station;Stazione;Station;468.0;2582529.0;1112417.0;46.163;7.212453
+23070;1;AMRIE;;Riedholz;Station;Station;Stazione;Station;520.0;2609350.0;1231486.0;47.234231;7.562111
+23071;1;AMSAI;;Saillon;Station;Station;Stazione;Station;585.0;2580060.0;1113588.0;46.173467;7.180439
+23072;1;AMSAL;;Salez;Station;Station;Stazione;Station;436.0;2755524.0;1233220.0;47.231586;9.492575
+23073;1;AMSAG;;Salgesch;Station;Station;Stazione;Station;623.0;2610494.0;1129314.0;46.315144;7.574875
+23074;1;AMSAR;;Sargans;Station;Station;Stazione;Station;495.0;2752574.0;1213485.0;47.054819;9.446961
+23075;1;AMSAT;;Satigny;Station;Station;Stazione;Station;442.0;2491845.0;1119772.0;46.2207;6.036883
+23076;1;AMSAV;;Saxon / Le Vorgier;Station;Station;Stazione;Station;480.0;2580872.0;1111172.0;46.151756;7.191053
+23077;1;AMSAX;;Saxon / Les Marais Neufs;Station;Station;Stazione;Station;465.0;2577978.0;1110624.0;46.146739;7.153619
+23078;1;AMSEG;;Seegräben;Station;Station;Stazione;Station;560.0;2700783.0;1244818.0;47.346508;8.772408
+23079;1;AMSNG;;Seengen;Station;Station;Stazione;Station;395.0;2658583.0;1240826.0;47.315703;8.213456
+23080;1;AMSES;;Sessa;Station;Station;Stazione;Station;384.0;2707287.0;1095101.0;45.998947;8.8235
+23081;1;AMSIE;;Siebnen;Station;Station;Stazione;Station;455.0;2708003.0;1226624.0;47.181744;8.863569
+23082;1;AMSRE;;Sierre;Station;Station;Stazione;Station;510.0;2604972.0;1124310.0;46.270192;7.503133
+23083;1;AMSOA;;Soral;Station;Station;Stazione;Station;462.0;2492322.0;1111014.0;46.142006;6.045081
+23084;1;AMSOR;;Sorens;Station;Station;Stazione;Station;827.0;2570399.0;1167926.0;46.661908;7.051875
+23085;1;AMSPI;;Spiez;Station;Station;Stazione;Station;626.0;2618944.0;1171163.0;46.691414;7.686292
+23086;1;AMSTF;;Stäfa;Station;Station;Stazione;Station;429.0;2699025.0;1232504.0;47.236031;8.746433
+23087;1;AMSTB;;Steinebrunn;Station;Station;Stazione;Station;369.0;2743689.0;1266926.0;47.537339;9.347161
+23088;1;AMSTM;;Steinmaur;Station;Station;Stazione;Station;470.0;2676955.0;1261785.0;47.502311;8.460028
+23089;1;AMSTL;;St-Leonard;Station;Station;Stazione;Station;499.0;2599559.0;1122262.0;46.251789;7.432919
+23090;1;AMSTS;;St-Saphorin;Station;Station;Stazione;Station;390.0;2550366.0;1147190.0;46.474192;6.792369
+23091;1;AMSTU;;Studen, BE;Station;Station;Stazione;Station;435.0;2589980.0;1218446.0;47.116928;7.306606
+23092;1;AMTAN;;Tannay;Station;Station;Stazione;Station;434.0;2501361.0;1129649.0;46.311;6.158106
+23093;1;AMTEG;;Tegerfelden;Station;Station;Stazione;Station;385.0;2662970.0;1268682.0;47.565825;8.2754
+23094;1;AMTHA;;Thal;Station;Station;Stazione;Station;412.0;2760488.0;1259945.0;47.470686;9.567678
+23095;1;AMTHE;;Therwil;Station;Station;Stazione;Station;307.0;2607583.0;1261304.0;47.502444;7.539281
+23096;1;AMTHD;;Thundorf;Station;Station;Stazione;Station;548.0;2715424.0;1267735.0;47.550186;8.97205
+23097;1;AMTRO;;Troinex;Station;Station;Stazione;Station;435.0;2500520.0;1112865.0;46.159914;6.150764
+23098;1;AMTWA;;Twann;Station;Station;Stazione;Station;460.0;2580139.0;1217061.0;47.104247;7.176994
+23099;1;AMUES;;Uesslingen;Station;Station;Stazione;Station;410.0;2703982.0;1271300.0;47.584156;8.820906
+23100;1;AMUHW;;Uhwiesen;Station;Station;Stazione;Station;460.0;2690738.0;1279956.0;47.663958;8.646647
+23101;1;AMURS;;Urswil;Station;Station;Stazione;Station;498.0;2664995.0;1222522.0;47.150475;8.295614
+23102;1;AMUVR;;Uvrier;Station;Station;Stazione;Station;495.0;2597071.0;1121730.0;46.246997;7.400658
+23103;1;AMVEN;;Venthône;Station;Station;Stazione;Station;695.0;2606051.0;1127187.0;46.296064;7.517167
+23104;1;AMVER;;Verscio;Station;Station;Stazione;Station;250.0;2699933.0;1115282.0;46.181586;8.732889
+23105;1;AMVET;;Vétroz;Station;Station;Stazione;Station;540.0;2586970.0;1119213.0;46.224233;7.269758
+23106;1;AMVIL;;Villeneuve, VD;Station;Station;Stazione;Station;430.0;2561103.0;1138967.0;46.400933;6.932858
+23107;1;AMVIT;;Visperterminen;Station;Station;Stazione;Station;725.0;2634378.0;1125525.0;46.280261;7.884664
+23108;1;AMWAU;;Wädenswil / Au;Station;Station;Stazione;Station;426.0;2691447.0;1233772.0;47.248528;8.646625
+23109;1;AMWAE;;Wädenswil / Obstbau;Station;Station;Stazione;Station;490.0;2693829.0;1230813.0;47.221581;8.677469
+23110;1;AMWSA;;Wädenswil / Sandhof;Station;Station;Stazione;Station;490.0;2693052.0;1230663.0;47.220342;8.667181
+23111;1;AMWAW;;Wädenswil / Weinbau;Station;Station;Stazione;Station;426.0;2693808.0;1231201.0;47.225075;8.677272
+23112;1;AMWAS;;Walenstadt;Station;Station;Stazione;Station;484.0;2740822.0;1221435.0;47.128911;9.294806
+23113;1;AMWAB;;Wallbach;Station;Station;Stazione;Station;285.0;2634621.0;1268889.0;47.569792;7.898719
+23114;1;AMWEF;;Weinfelden;Station;Station;Stazione;Station;434.0;2724268.0;1271493.0;47.582364;9.090561
+23115;1;AMWEI;;Weite;Station;Station;Stazione;Station;466.0;2757304.0;1217757.0;47.092125;9.510681
+23116;1;AMWIL;;Wil, SG;Station;Station;Stazione;Station;580.0;2720528.0;1258980.0;47.470544;9.037469
+23117;1;AMWIZ;;Wil, ZH;Station;Station;Stazione;Station;443.0;2680540.0;1273817.0;47.610083;8.509783
+23118;1;AMWBH;;Wintersingen / Breitenhof;Station;Station;Stazione;Station;579.0;2628222.0;1260792.0;47.497278;7.813169
+23119;1;AMWUF;;Wülflingen;Station;Station;Stazione;Station;491.0;2695045.0;1263406.0;47.514522;8.700439
+23120;1;AMYVO;;Yvorne;Station;Station;Stazione;Station;490.0;2562945.0;1131816.0;46.336711;6.957378
+23121;1;AMZAW;;Zäziwil;Station;Station;Stazione;Station;758.0;2616258.0;1194933.0;46.905303;7.652022
+23122;1;AMZIH;;Zihlschlacht;Station;Station;Stazione;Station;527.0;2737268.0;1265775.0;47.528361;9.26155
+23123;1;AMZIZ;;Zizers;Station;Station;Stazione;Station;564.0;2761946.0;1198898.0;46.921431;9.565064
+195000;2;;1950;Sion;Zentrum Postleitzahl;Centre code postal;Centro codice postale;Postal code center;504.0;2593845.0;1119910.0;46.230603;7.358856
+254000;2;;2540;Grenchen;Zentrum Postleitzahl;Centre code postal;Centro codice postale;Postal code center;458.0;2596671.0;1226907.0;47.1931;7.394708
+450000;2;;4500;Solothurn;Zentrum Postleitzahl;Centre code postal;Centro codice postale;Postal code center;435.0;2607075.0;1228655.0;47.208794;7.532022
+650000;2;;6500;Bellinzona;Zentrum Postleitzahl;Centre code postal;Centro codice postale;Postal code center;233.0;2722259.0;1117087.0;46.194139;9.022436
+800500;2;;8005;Zürich;Zentrum Postleitzahl;Centre code postal;Centro codice postale;Postal code center;404.0;2681724.0;1249080.0;47.387475;8.520992
