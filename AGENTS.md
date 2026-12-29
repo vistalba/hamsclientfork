@@ -38,7 +38,9 @@ release commit.
    naming what changed, not a bare `KeyError`; network and HTTP errors
    stay `aiohttp.ClientError` or `requests` exceptions.
 6. **One change per commit**, with a message that says what was wrong
-   and why the change is right, and a test that fails without it.
+   and why the change is right, and a test that fails without it.  No
+   attribution to AI tools in commits and pull requests: no
+   `Co-Authored-By` or session trailers, no "Generated with" lines.
 7. **Tests are quality assurance.**  When a test fails, find out whether
    the code or the test is wrong.  Change an expectation only for an
    intended change of behaviour and say so in the commit message.  Never
